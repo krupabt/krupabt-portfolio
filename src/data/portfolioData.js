@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "KRUPA B T",
-  brandName: "KRUPA BT",
+  brandName: "KRUPA B T",
   field: "Information Science Engineering",
   educationLabel: "INFORMATION SCIENCE ENGINEERING",
   education: "B.E. Information Science Engineering",
@@ -19,39 +19,24 @@ export const personalInfo = {
 
 export const skillsData = [
   {
-    category: "PROGRAMMING",
-    description: "Core languages for algorithmic logic, system scripting, and query engineering.",
-    skills: ["Python", "Java (Core)", "JavaScript", "SQL"]
+    category: "Programming Languages",
+    skills: ["Python", "SQL", "JavaScript"]
   },
   {
-    category: "WEB",
-    description: "Modern client-side engineering, responsive component architecture, and semantics.",
-    skills: ["HTML", "CSS", "React.js"]
+    category: "Databases",
+    skills: ["MySQL", "PostgreSQL", "SQLite"]
   },
   {
-    category: "DATA",
-    description: "Data manipulation, analytical pipelines, vector matrices, and predictive modeling.",
-    skills: ["NumPy", "Pandas", "Scikit-learn"]
+    category: "Web Technologies & Frameworks",
+    skills: ["HTML5", "CSS3", "React.js", "Flask", "Django", "FastAPI"]
   },
   {
-    category: "BACKEND",
-    description: "RESTful API architectures, server-side business logic, and web services.",
-    skills: ["Node.js", "Express.js", "Flask", "REST APIs"]
+    category: "Core Concepts",
+    skills: ["Data Structures and Algorithms", "Object-Oriented Programming (OOP)", "REST APIs"]
   },
   {
-    category: "DATABASE",
-    description: "Structured storage, schema design, relational queries, and ACID persistence.",
-    skills: ["MySQL", "SQLite"]
-  },
-  {
-    category: "FOUNDATIONS",
-    description: "Computational problem solving, space-time efficiency, and software architecture.",
-    skills: ["Data Structures & Algorithms (DSA)", "Object-Oriented Programming (OOP)"]
-  },
-  {
-    category: "TOOLS",
-    description: "Source code management, collaborative version control, and modern development environments.",
-    skills: ["Git", "GitHub", "VS Code"]
+    category: "Tools",
+    skills: ["Git", "GitHub", "VS Code", "Microsoft Excel", "Microsoft PowerPoint"]
   }
 ];
 
@@ -62,12 +47,13 @@ export const experienceData = [
     period: "2026 – Present",
     location: "Virtual / Remote",
     type: "Internship",
+    shortDesc: "Developing BugFlow, an intelligent software defect tracking system with resolution assistance and role-based access control.",
     bullets: [
       "Developing **BugFlow — Intelligent Software Defect Tracking System with Resolution Assistance**, a full-stack application using Python, Flask, React.js, and PostgreSQL to report, assign, manage, and track software defects.",
       "Implementing JWT authentication, role-based access control, REST APIs, and role-specific dashboards for secure access and efficient issue management.",
       "Developing resolution-assistance features to support software defect handling and improve issue-tracking workflows."
     ],
-    technologies: ["Python", "NumPy", "Pandas", "Matplotlib", "Data Processing", "Data Visualization"]
+    technologies: ["Python", "Flask", "React.js", "PostgreSQL", "JWT", "REST APIs", "NumPy", "Pandas"]
   },
   {
     role: "Python Full Stack Development Intern",
@@ -75,6 +61,7 @@ export const experienceData = [
     period: "Jan 2026 – Apr 2026",
     location: "Bengaluru, India",
     type: "Internship",
+    shortDesc: "Engineered a Python-based Expense Tracker application featuring robust CRUD operations, MySQL data pipelines, and automated debugging.",
     bullets: [
       "Developed a Python-based Expense Tracker application with CRUD functionality and CSV-based data management.",
       "Implemented data handling and application logic using Python, SQL, and MySQL to organize and manage structured data.",
@@ -250,11 +237,11 @@ export const openSourceData = [
 
 export const educationData = [
   {
-    degree: "Bachelor of Engineering (B.E.) – Information Science Engineering",
+    degree: "Bachelor of Engineering (B.E.) — Information Science Engineering (Pursuing)",
     institution: "Garden City University",
     location: "Bengaluru, India",
-    period: "Oct 2023 – Present",
-    score: "9.22 / 10 CGPA",
+    period: "October 2023 – Present",
+    score: "GPA: 9.22 / 10",
     highlights: "Focus areas: Python Programming, Data Structures & Algorithms, Artificial Intelligence, Database Management Systems, Computer Networks, and Software Engineering."
   },
   {

@@ -48,6 +48,8 @@ export default {
         mono: ['"Times New Roman"', 'Times', 'serif'],
         serif: ['"Times New Roman"', 'Times', 'serif'],
         clean: ['system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+        manrope: ['"Manrope"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+        inter: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
       },
       boxShadow: {
         'soft': '0 4px 20px -2px rgba(41, 37, 34, 0.05)',

@@ -40,9 +40,9 @@ export default function ProfilePhoto({ parallaxOffset = { x: 0, y: 0 } }) {
             {/* Subtle background glow */}
             <div className="absolute w-32 h-32 bg-cinematic-purple/20 rounded-full blur-2xl pointer-events-none" />
 
-            <div className="relative w-24 h-24 rounded-full bg-cinematic-800 border border-white/[0.12] flex items-center justify-center text-cinematic-lavender mb-5 shadow-inner group-hover:scale-105 transition-transform duration-500">
-              <span className="text-2xl font-bold font-sans text-cinematic-warmWhite tracking-tight">
-                KB
+            <div className="relative px-4 py-2 rounded-full bg-cinematic-800 border border-white/[0.12] flex items-center justify-center text-cinematic-lavender mb-5 shadow-inner group-hover:scale-105 transition-transform duration-500">
+              <span className="text-sm font-bold font-serif text-cinematic-warmWhite tracking-wider">
+                Krupa B T
               </span>
             </div>
 

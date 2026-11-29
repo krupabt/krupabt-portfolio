@@ -137,7 +137,7 @@ export default function CinematicIntro({ onStartEnter }) {
         opacity: isExiting ? 0 : 1,
       }}
       role="region"
-      aria-label="Welcome to Krupa BT's Portfolio"
+      aria-label="Welcome to Krupa B T's Portfolio"
     >
       {/* ─────────────────────────────────────────────────────────────
           TOP RIGHT THEME TOGGLE ON DEDICATED INTRO SCREEN

@@ -115,11 +115,12 @@ export default function ContactSection() {
           {/* Email: Primary Action */}
           <a
             href={`mailto:${personalInfo.email}`}
-            className="btn-hover-effect group inline-flex items-center gap-3 px-8 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.16em] uppercase text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] hover:text-[#292522] dark:hover:text-[#141210] border border-[#292522] dark:border-[#C4A67B] hover:border-[#A8875A] dark:hover:border-[#D8BC93] shadow-[0_4px_22px_rgba(41,37,34,0.18)] dark:shadow-[0_4px_22px_rgba(0,0,0,0.4)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F7F3ED] dark:focus-visible:ring-offset-[#141210]"
+            data-magnetic="true"
+            className="btn-hover-effect group inline-flex items-center gap-3 px-8 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.16em] uppercase text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] hover:text-[#292522] dark:hover:text-[#141210] border border-[#292522] dark:border-[#C4A67B] hover:border-[#A8875A] dark:hover:border-[#D8BC93] shadow-[0_4px_22px_rgba(41,37,34,0.18)] dark:shadow-[0_4px_22px_rgba(0,0,0,0.4)] transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
           >
-            <Mail className="w-4 h-4 text-inherit" />
+            <Mail className="w-4 h-4 text-inherit transition-transform duration-200 group-hover:scale-110" />
             <span>EMAIL ME</span>
-            <ArrowUpRight className="w-4 h-4 text-inherit transition-transform duration-250 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <ArrowUpRight className="w-4 h-4 text-inherit transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
 
           {/* LinkedIn */}
@@ -127,11 +128,12 @@ export default function ContactSection() {
             href={personalInfo.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-hover-effect group inline-flex items-center gap-2.5 px-7 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#292522] dark:hover:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+            data-magnetic="true"
+            className="btn-hover-effect group inline-flex items-center gap-2.5 px-7 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#0A66C2] dark:hover:text-[#0A66C2] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#0A66C2]/60 dark:hover:border-[#0A66C2]/60 shadow-sm transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0A66C2]"
           >
-            <LinkedinIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
+            <LinkedinIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#0A66C2] group-hover:scale-110" />
             <span>LINKEDIN</span>
-            <ArrowUpRight className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] transition-transform duration-250 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
 
           {/* GitHub */}
@@ -139,11 +141,12 @@ export default function ContactSection() {
             href={personalInfo.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-hover-effect group inline-flex items-center gap-2.5 px-7 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#292522] dark:hover:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+            data-magnetic="true"
+            className="btn-hover-effect group inline-flex items-center gap-2.5 px-7 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#24292E] dark:hover:text-[#F0F6FC] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#24292E]/50 dark:hover:border-[#F0F6FC]/50 shadow-sm transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
           >
-            <GithubIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
+            <GithubIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#24292E] dark:group-hover:text-[#F0F6FC] group-hover:scale-110" />
             <span>GITHUB</span>
-            <ArrowUpRight className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] transition-transform duration-250 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
 
           {/* LeetCode */}
@@ -151,11 +154,12 @@ export default function ContactSection() {
             href={personalInfo.leetcode}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-hover-effect group inline-flex items-center gap-2.5 px-7 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#292522] dark:hover:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+            data-magnetic="true"
+            className="btn-hover-effect group inline-flex items-center gap-2.5 px-7 py-4 rounded-xl font-bold text-xs sm:text-sm tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#FFA116] dark:hover:text-[#FFA116] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#FFA116]/60 dark:hover:border-[#FFA116]/60 shadow-sm transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFA116]"
           >
-            <LeetcodeIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
+            <LeetcodeIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#FFA116] group-hover:scale-110" />
             <span>LEETCODE</span>
-            <ArrowUpRight className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] transition-transform duration-250 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </div>
 

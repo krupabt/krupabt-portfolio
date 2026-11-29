@@ -1,14 +1,13 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Terminal, Layers, Database, Cpu, Wrench, Code2, Globe } from 'lucide-react';
+import { Code2, Database, Globe, Cpu, Wrench } from 'lucide-react';
 import { skillsData } from '../data/portfolioData';
+import { getSkillLogo } from './TechLogos';
 
 export default function SkillsSection() {
-  const [activeCategory, setActiveCategory] = useState('ALL');
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef(null);
 
   useEffect(() => {
-    // Triggers reliably when entering viewport across desktop and mobile
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -24,31 +23,24 @@ export default function SkillsSection() {
     return () => observer.disconnect();
   }, []);
 
-  const categories = ['ALL', ...skillsData.map((s) => s.category)];
-
-  const displayedSkills = activeCategory === 'ALL'
-    ? skillsData
-    : skillsData.filter((s) => s.category === activeCategory);
-
   const getCategoryIcon = (category) => {
-    switch (category) {
-      case 'PROGRAMMING':
-        return <Code2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
-      case 'WEB':
-        return <Globe className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
-      case 'DATA':
-        return <Layers className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
-      case 'BACKEND':
-        return <Terminal className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
-      case 'DATABASE':
-        return <Database className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
-      case 'FOUNDATIONS':
-        return <Cpu className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
-      case 'TOOLS':
-        return <Wrench className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
-      default:
-        return <Code2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    const norm = (category || '').toLowerCase();
+    if (norm.includes('programming')) {
+      return <Code2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
     }
+    if (norm.includes('database')) {
+      return <Database className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    }
+    if (norm.includes('web')) {
+      return <Globe className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    }
+    if (norm.includes('concept')) {
+      return <Cpu className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    }
+    if (norm.includes('tool')) {
+      return <Wrench className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    }
+    return <Code2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
   };
 
   return (
@@ -57,14 +49,12 @@ export default function SkillsSection() {
       ref={sectionRef}
       className="relative scroll-mt-20 sm:scroll-mt-24 py-24 sm:py-32 lg:py-36 bg-[#EDE4D8] dark:bg-[#1A1815] text-[#292522] dark:text-[#F5EFEB] overflow-hidden transition-colors duration-300"
       role="region"
-      aria-label="Technical Skills Ecosystem"
+      aria-label="Technical Skills"
     >
       {/* Subtle Top Section Transition Divider */}
       <div className="section-divider absolute top-0 left-0 right-0" />
 
-      {/* ─────────────────────────────────────────────────────────────
-          ATMOSPHERIC BRONZE & CHAMPAGNE LIGHT SOURCE BEHIND SKILLS SECTION
-      ───────────────────────────────────────────────────────────── */}
+      {/* Atmospheric light glows */}
       <div
         className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] sm:w-[900px] h-[550px] rounded-full blur-[180px] pointer-events-none dark:opacity-25"
         style={{
@@ -73,15 +63,15 @@ export default function SkillsSection() {
         aria-hidden="true"
       />
 
-      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
+      <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
         {/* Section Header */}
         <div
-          className="mb-16 sm:mb-20"
+          className="mb-14 sm:mb-16"
           style={{
             transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible ? 1 : 0,
-            transform: isVisible ? 'translateY(0px)' : 'translateY(30px)',
+            transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
           <div className="inline-flex items-center gap-2.5 mb-4 px-3.5 py-1.5 rounded-full bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
@@ -92,71 +82,66 @@ export default function SkillsSection() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-[#292522] dark:text-[#F5EFEB] max-w-2xl">
-            TECHNICAL ECOSYSTEM.
+            TECHNICAL SKILLS.
           </h2>
           <p className="mt-4 text-[#5F5750] dark:text-[#D1C8C0] text-base sm:text-lg font-normal max-w-xl leading-relaxed">
             Core competencies engineered through practical projects, continuous algorithmic study, and software development fundamentals.
           </p>
         </div>
 
-        {/* Category Tabs / Filter */}
-        <div className="flex flex-wrap items-center gap-2.5 mb-14 border-b border-[#DED3C5] dark:border-[#38332E] pb-6">
-          {categories.map((cat) => {
-            const isActive = activeCategory === cat;
-            return (
-              <button
-                key={cat}
-                onClick={() => setActiveCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-serif font-bold tracking-[0.14em] uppercase transition-all duration-250 focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] ${
-                  isActive
-                    ? 'bg-[#292522] dark:bg-[#C4A67B] text-[#F7F3ED] dark:text-[#141210] border border-[#292522] dark:border-[#C4A67B] shadow-[0_4px_18px_rgba(41,37,34,0.18)] dark:shadow-[0_4px_18px_rgba(0,0,0,0.4)] -translate-y-0.5'
-                    : 'bg-[#FFFCF7] dark:bg-[#24201D] text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] hover:-translate-y-0.5'
-                }`}
-              >
-                {cat}
-              </button>
-            );
-          })}
-        </div>
+        {/* Skill Categories Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+          {skillsData.map((group, idx) => {
+            const staggerDelay = 100 + idx * 80;
 
-        {/* Skill Clusters Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {displayedSkills.map((group) => (
-            <div
-              key={group.category}
-              className="p-7 rounded-[20px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] card-hover-subtle shadow-[0_6px_24px_-4px_rgba(41,37,34,0.06)] dark:shadow-[0_6px_24px_-4px_rgba(0,0,0,0.3)] flex flex-col justify-between group"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <div className="flex items-center gap-2.5">
-                    {getCategoryIcon(group.category)}
-                    <span className="text-xs font-serif tracking-[0.18em] font-bold uppercase text-[#292522] dark:text-[#F5EFEB]">
-                      {group.category}
+            return (
+              <div
+                key={group.category}
+                className="p-6 sm:p-7 rounded-[20px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] card-hover-subtle transition-all duration-300 shadow-[0_6px_24px_-4px_rgba(41,37,34,0.06)] dark:shadow-[0_6px_24px_-4px_rgba(0,0,0,0.3)] flex flex-col justify-between group"
+                style={{
+                  transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
+                  transitionDelay: `${staggerDelay}ms`,
+                  opacity: isVisible ? 1 : 0,
+                  transform: isVisible ? 'translateY(0px)' : 'translateY(20px)',
+                }}
+              >
+                <div>
+                  {/* Category Title & Badge */}
+                  <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#DED3C5] dark:border-[#38332E]">
+                    <div className="flex items-center gap-2.5">
+                      <div className="p-1.5 rounded-lg bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E]">
+                        {getCategoryIcon(group.category)}
+                      </div>
+                      <h3 className="text-sm font-serif font-bold text-[#292522] dark:text-[#F5EFEB] uppercase tracking-[0.14em]">
+                        {group.category}
+                      </h3>
+                    </div>
+                    <span className="text-[11px] font-serif text-[#7D736A] dark:text-[#9E9389] px-2 py-0.5 rounded-full bg-[#EDE4D8]/60 dark:bg-[#1C1917]">
+                      {group.skills.length}
                     </span>
                   </div>
-                  <span className="text-xs font-serif text-[#7D736A] dark:text-[#9E9389] font-medium">
-                    {group.skills.length} TECH
-                  </span>
+
+                  {/* Skills Grid/Pills with Official Colored Logos */}
+                  <div className="flex flex-wrap gap-2.5 pt-1">
+                    {group.skills.map((skill) => {
+                      const logo = getSkillLogo(skill, "w-4 h-4 flex-shrink-0 transition-transform duration-200 ease-out group-hover/pill:scale-110");
+                      return (
+                        <div
+                          key={skill}
+                          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#EDE4D8]/80 dark:bg-[#1C1917] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] text-xs font-serif text-[#292522] dark:text-[#F5EFEB] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xs cursor-default shadow-2xs group/pill"
+                        >
+                          {logo}
+                          <span className="group-hover/pill:text-[#A8875A] dark:group-hover/pill:text-[#C4A67B] transition-colors duration-200">
+                            {skill}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
-
-                <p className="text-sm text-[#5F5750] dark:text-[#D1C8C0] font-normal leading-relaxed mb-6">
-                  {group.description}
-                </p>
               </div>
-
-              {/* Skill Nodes */}
-              <div className="flex flex-wrap gap-2 pt-3 border-t border-[#DED3C5] dark:border-[#38332E]">
-                {group.skills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="px-3 py-1.5 rounded-lg bg-[#EDE4D8] dark:bg-[#1C1917] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] text-xs font-serif text-[#292522] dark:text-[#F5EFEB] font-medium pill-hover-effect cursor-default"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
       </div>

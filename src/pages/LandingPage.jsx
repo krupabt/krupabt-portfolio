@@ -11,6 +11,7 @@ import ExperienceSection from '../components/ExperienceSection';
 import EducationSection from '../components/EducationSection';
 import CertificationsSection from '../components/CertificationsSection';
 import ContactSection from '../components/ContactSection';
+import CustomCursor from '../components/CustomCursor';
 
 export default function LandingPage() {
   const [hasEntered, setHasEntered] = useState(() => {
@@ -111,6 +112,9 @@ export default function LandingPage() {
 
   return (
     <div className="min-h-screen bg-[#F7F3ED] dark:bg-[#141210] text-[#5F5750] dark:text-[#D1C8C0] selection:bg-[#A8875A]/25 dark:selection:bg-[#C4A67B]/30 selection:text-[#292522] dark:selection:text-[#F5EFEB] relative overflow-x-hidden font-sans transition-colors duration-300">
+      {/* Premium Ambient Custom Cursor */}
+      <CustomCursor />
+
       {!hasEntered ? (
         /* Dedicated First Screen (Intro Page) */
         <CinematicIntro onStartEnter={handleEnterClick} />

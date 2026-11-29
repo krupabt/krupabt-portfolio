@@ -14,9 +14,10 @@ export default function Header() {
 
   const navLinks = [
     { label: 'ABOUT', targetId: 'about' },
-    { label: 'WORK', targetId: 'work' },
-    { label: 'OPEN SOURCE CONTRIBUTIONS', targetId: 'open-source' },
+    { label: 'PROJECTS', targetId: 'projects' },
+    { label: 'OPEN SOURCE', targetId: 'open-source' },
     { label: 'EXPERIENCE', targetId: 'experience' },
+    { label: 'SKILLS', targetId: 'skills' },
     { label: 'EDUCATION', targetId: 'education' },
     { label: 'CERTIFICATIONS', targetId: 'certifications' },
     { label: 'CONTACT', targetId: 'contact' },
@@ -98,13 +99,13 @@ export default function Header() {
       }`}
       role="banner"
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 flex items-center justify-between">
         
         {/* Left: Brand Signature */}
         <a
           href="#home"
           onClick={(e) => scrollToSection(e, 'home')}
-          className="group flex items-center tracking-tight transition-all duration-250 hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] rounded-lg py-1 pr-2"
+          className="group flex items-center tracking-tight transition-all duration-250 hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] rounded-lg py-1 pr-2 flex-shrink-0"
           aria-label="Return to home"
         >
           <span className="text-base sm:text-lg font-bold tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-250">
@@ -113,8 +114,8 @@ export default function Header() {
         </a>
 
         {/* Right: Desktop Navigation + Theme Toggle + Subtle Socials */}
-        <div className="hidden lg:flex items-center gap-4 xl:gap-6">
-          <nav className="flex items-center gap-3.5 xl:gap-5" aria-label="Main Navigation">
+        <div className="hidden lg:flex items-center gap-2.5 xl:gap-4 2xl:gap-6">
+          <nav className="flex items-center gap-2 lg:gap-2.5 xl:gap-3.5 2xl:gap-4.5" aria-label="Main Navigation">
             {navLinks.map((link) => {
               const isActive = activeSection === link.targetId;
               return (
@@ -122,7 +123,7 @@ export default function Header() {
                   key={link.label}
                   href={`#${link.targetId}`}
                   onClick={(e) => scrollToSection(e, link.targetId)}
-                  className={`text-xs xl:text-sm font-semibold tracking-[0.08em] xl:tracking-[0.11em] whitespace-nowrap transition-all duration-250 relative py-1.5 px-1 rounded hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] group ${
+                  className={`text-[11px] xl:text-xs 2xl:text-sm font-semibold tracking-[0.06em] xl:tracking-[0.09em] whitespace-nowrap transition-all duration-250 relative py-1.5 px-0.5 xl:px-1 rounded hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] group ${
                     isActive
                       ? 'text-[#292522] dark:text-[#F5EFEB]'
                       : 'text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB]'
@@ -140,39 +141,39 @@ export default function Header() {
             })}
           </nav>
 
-          <div className="w-[1px] h-4 bg-[#DED3C5] dark:bg-[#38332E]" />
+          <div className="hidden xl:block w-[1px] h-4 bg-[#DED3C5] dark:bg-[#38332E]" />
 
-          {/* Social Icons */}
-          <div className="flex items-center gap-1.5">
+          {/* Social Icons - Shown on xl+ desktops to keep header perfectly spacious */}
+          <div className="hidden xl:flex items-center gap-1">
             <a
               href={personalInfo.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:hover:border-[#38332E] p-2 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#24292E] dark:hover:text-[#F0F6FC] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:hover:border-[#38332E] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
               title="GitHub Profile"
               aria-label="GitHub Profile"
             >
-              <GithubIcon className="w-4 h-4" />
+              <GithubIcon className="w-3.5 h-3.5" />
             </a>
             <a
               href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:hover:border-[#38332E] p-2 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#0A66C2] dark:hover:text-[#0A66C2] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:hover:border-[#38332E] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
               title="LinkedIn Profile"
               aria-label="LinkedIn Profile"
             >
-              <LinkedinIcon className="w-4 h-4" />
+              <LinkedinIcon className="w-3.5 h-3.5" />
             </a>
             <a
               href={personalInfo.leetcode}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:hover:border-[#38332E] p-2 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#FFA116] dark:hover:text-[#FFA116] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:hover:border-[#38332E] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
               title="LeetCode Profile"
               aria-label="LeetCode Profile"
             >
-              <LeetcodeIcon className="w-4 h-4" />
+              <LeetcodeIcon className="w-3.5 h-3.5" />
             </a>
           </div>
 
