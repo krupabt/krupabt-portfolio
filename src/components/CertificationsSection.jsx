@@ -60,7 +60,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
         onClick={(e) => e.stopPropagation()}
       >
         {currentIndex !== -1 && (
-          <span className="text-xs font-serif font-bold text-[#DED3C5] px-3 py-1.5 rounded-full bg-[#FFFCF7]/10 border border-[#DED3C5]/20">
+          <span className="text-xs font-bold text-[#DED3C5] px-3 py-1.5 rounded-full bg-[#FFFCF7]/10 border border-[#DED3C5]/20">
             {currentIndex + 1} / {certList.length}
           </span>
         )}
@@ -208,28 +208,18 @@ export default function CertificationsSection() {
 
       <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
-        {/* Section Header */}
+        {/* Section Header: Single Main Heading (28-32px, semibold) */}
         <div
-          className="mb-14 sm:mb-16 text-center flex flex-col items-center"
+          className="mb-10 sm:mb-12 text-center flex flex-col items-center"
           style={{
             transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible ? 1 : 0,
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <div className="inline-flex items-center gap-2.5 mb-4 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
-            <span className="text-xs font-serif tracking-[0.22em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
-              CREDENTIALS & VALIDATIONS
-            </span>
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-[#292522] dark:text-[#F5EFEB]">
-            CERTIFICATIONS.
+          <h2 className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+            Certifications
           </h2>
-          <p className="mt-4 text-[#5F5750] dark:text-[#D1C8C0] text-base sm:text-lg font-normal max-w-xl leading-relaxed text-center">
-            Completed technical programs and practical job simulations through recognized institutions.
-          </p>
         </div>
 
         {/* Compact Certifications Grid (4 initially, up to 8 when expanded) */}
@@ -257,7 +247,7 @@ export default function CertificationsSection() {
                         <IconComponent className="w-4 h-4" />
                       </div>
                       <div>
-                        <span className="text-xs font-serif font-bold text-[#A8875A] dark:text-[#C4A67B] uppercase tracking-wider block">
+                        <span className="text-xs font-bold text-[#A8875A] dark:text-[#C4A67B] uppercase tracking-wider block">
                           {cert.issuer}
                         </span>
                         <span className="text-[11px] text-[#7D736A] dark:text-[#9E9389] font-sans">
@@ -267,7 +257,7 @@ export default function CertificationsSection() {
                     </div>
 
                     {/* Date Pill */}
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif text-[#292522] dark:text-[#F5EFEB] shadow-2xs whitespace-nowrap">
+                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs text-[#292522] dark:text-[#F5EFEB] shadow-2xs whitespace-nowrap">
                       <Calendar className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
                       <span className="font-semibold">{cert.date}</span>
                     </div>
@@ -301,7 +291,7 @@ export default function CertificationsSection() {
                       />
                       {/* Hover Overlay */}
                       <div className="absolute inset-0 bg-[#292522]/35 dark:bg-[#141210]/45 backdrop-blur-[2px] opacity-0 group-hover/img:opacity-100 transition-opacity duration-250 flex items-center justify-center">
-                        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFFCF7] dark:bg-[#24201D] text-[#292522] dark:text-[#F5EFEB] text-xs font-serif font-semibold shadow-lg border border-[#DED3C5] dark:border-[#38332E]">
+                        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFFCF7] dark:bg-[#24201D] text-[#292522] dark:text-[#F5EFEB] text-xs font-semibold shadow-lg border border-[#DED3C5] dark:border-[#38332E]">
                           <Maximize2 className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
                           <span>View Certificate</span>
                         </span>
@@ -311,7 +301,7 @@ export default function CertificationsSection() {
                 </div>
 
                 {/* Footer Details: Verified Pill & Link */}
-                <div className="mt-5 pt-3.5 border-t border-[#DED3C5] dark:border-[#38332E] flex items-center justify-between text-xs font-serif">
+                <div className="mt-5 pt-3.5 border-t border-[#DED3C5] dark:border-[#38332E] flex items-center justify-between text-xs">
                   <span className="text-[#7D736A] dark:text-[#9E9389]">
                     {cert.issuerType === 'Organization' ? 'Organization' : 'Platform'}: <strong className="font-semibold text-[#292522] dark:text-[#F5EFEB]">{cert.issuer}</strong>
                   </span>
@@ -331,7 +321,7 @@ export default function CertificationsSection() {
           <div className="mt-12 text-center">
             <button
               onClick={() => setShowAll((prev) => !prev)}
-              className="btn-hover-effect inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-xs font-serif font-bold tracking-[0.16em] uppercase text-[#292522] dark:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-sm transition-all duration-200 cursor-pointer"
+              className="btn-hover-effect inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-xs font-bold tracking-[0.16em] uppercase text-[#292522] dark:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-sm transition-all duration-200 cursor-pointer"
               aria-expanded={showAll}
             >
               <span>{showAll ? 'Show Fewer Certifications' : `View All Certifications (${certificationsData.length})`}</span>

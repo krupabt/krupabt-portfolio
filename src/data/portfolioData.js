@@ -1,8 +1,8 @@
 export const personalInfo = {
-  name: "KRUPA B T",
-  brandName: "KRUPA B T",
+  name: "Krupa B T",
+  brandName: "Krupa B T",
   field: "Information Science Engineering",
-  educationLabel: "INFORMATION SCIENCE ENGINEERING",
+  educationLabel: "Information Science Engineering Student",
   education: "B.E. Information Science Engineering",
   institution: "Garden City University",
   period: "Oct 2023 – Present",

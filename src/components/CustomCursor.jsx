@@ -171,7 +171,7 @@ export default function CustomCursor() {
         style={{ willChange: 'transform' }}
       >
         {isProject && (
-          <span className="font-inter text-[11px] font-semibold tracking-wider uppercase text-center px-2 select-none">
+          <span className="text-[11px] font-semibold tracking-wider uppercase text-center px-2 select-none">
             View Project
           </span>
         )}

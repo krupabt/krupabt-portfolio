@@ -154,56 +154,56 @@ export default function FirstScreenHero() {
             >
               <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
-                <span className="text-xs font-serif uppercase tracking-[0.20em] text-[#A8875A] dark:text-[#C4A67B] font-bold">
-                  INFORMATION SCIENCE ENGINEERING
+                <span className="text-xs uppercase tracking-[0.16em] text-[#A8875A] dark:text-[#C4A67B] font-semibold">
+                  Information Science Engineering Student
                 </span>
               </div>
             </div>
 
-            {/* Main Name KRUPA B T (Strictly ONE LINE on desktop) */}
+            {/* Main Name Krupa B T (44-56px responsive hierarchy, semibold) */}
             <div
               style={{
                 transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
                 opacity: animState >= 1 ? 1 : 0,
-                transform: animState >= 1 ? 'translateY(0px)' : 'translateY(40px)',
+                transform: animState >= 1 ? 'translateY(0px)' : 'translateY(30px)',
               }}
             >
-              <h1 className="text-4xl min-[400px]:text-5xl sm:text-6xl md:text-6xl lg:text-7xl xl:text-[76px] font-bold tracking-[-0.03em] leading-[1.02] text-[#292522] dark:text-[#F5EFEB] lg:whitespace-nowrap">
-                KRUPA B T
+              <h1 className="text-3xl min-[400px]:text-4xl sm:text-[44px] md:text-[48px] lg:text-[52px] xl:text-[56px] font-semibold tracking-tight leading-[1.12] text-[#292522] dark:text-[#F5EFEB] lg:whitespace-nowrap">
+                Krupa B T
               </h1>
             </div>
 
-            {/* Description: appears 150-250ms after the name */}
+            {/* Description: 15-16px comfortable line spacing */}
             <p
-              className="text-[#5F5750] dark:text-[#D1C8C0] text-base sm:text-lg font-normal leading-relaxed max-w-xl"
+              className="text-[#5F5750] dark:text-[#D1C8C0] text-[15px] sm:text-base font-normal leading-relaxed max-w-xl"
               style={{
                 transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
                 opacity: animState >= 2 ? 1 : 0,
-                transform: animState >= 2 ? 'translateY(0px)' : 'translateY(30px)',
+                transform: animState >= 2 ? 'translateY(0px)' : 'translateY(25px)',
               }}
             >
               {personalInfo.supportingStatement}
             </p>
 
-            {/* Academic Context with Normal Bengaluru Font */}
+            {/* Academic Context */}
             <div
-              className="space-y-2 pt-1 text-sm text-[#5F5750] dark:text-[#D1C8C0] font-normal"
+              className="space-y-1.5 pt-1 text-sm text-[#5F5750] dark:text-[#D1C8C0] font-normal"
               style={{
                 transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1)',
                 opacity: animState >= 3 ? 1 : 0,
-                transform: animState >= 3 ? 'translateY(0px)' : 'translateY(25px)',
+                transform: animState >= 3 ? 'translateY(0px)' : 'translateY(20px)',
               }}
             >
               <div className="flex items-center gap-2">
                 <GraduationCap className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] flex-shrink-0" />
-                <span className="font-semibold text-[#292522] dark:text-[#F5EFEB]">{personalInfo.education}</span>
+                <span className="font-medium text-[#292522] dark:text-[#F5EFEB]">{personalInfo.education}</span>
               </div>
-              <div className="flex items-center gap-2 text-xs font-serif text-[#5F5750] dark:text-[#D1C8C0] pl-6">
+              <div className="flex items-center gap-2 text-xs text-[#5F5750] dark:text-[#D1C8C0] pl-6">
                 <span>{personalInfo.institution}</span>
                 <span className="text-[#DED3C5] dark:text-[#38332E]">·</span>
-                <span className="text-[#A8875A] dark:text-[#C4A67B] font-semibold">{personalInfo.gpa}</span>
+                <span className="text-[#A8875A] dark:text-[#C4A67B] font-medium">{personalInfo.gpa}</span>
               </div>
-              <div className="flex items-center gap-2 pl-6 text-xs text-[#7D736A] dark:text-[#9E9389] font-clean tracking-normal">
+              <div className="flex items-center gap-2 pl-6 text-xs text-[#7D736A] dark:text-[#9E9389] tracking-normal">
                 <MapPin className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] flex-shrink-0" />
                 <span>Bengaluru, India</span>
               </div>
@@ -211,24 +211,45 @@ export default function FirstScreenHero() {
 
             {/* Action Buttons */}
             <div
-              className="flex flex-wrap items-center gap-3.5 pt-3"
+              className="flex flex-wrap items-center gap-3 pt-3"
               style={{
                 transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1)',
                 opacity: animState >= 4 ? 1 : 0,
-                transform: animState >= 4 ? 'translateY(0px) scale(1)' : 'translateY(25px) scale(0.96)',
+                transform: animState >= 4 ? 'translateY(0px) scale(1)' : 'translateY(20px) scale(0.97)',
               }}
             >
               {/* Primary Action: VIEW MY WORK */}
               <button
                 onClick={scrollToProjects}
                 data-magnetic="true"
-                className="btn-hover-effect group relative inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-bold text-xs tracking-[0.16em] uppercase text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] hover:text-[#292522] dark:hover:text-[#141210] border border-[#292522] dark:border-[#C4A67B] hover:border-[#A8875A] dark:hover:border-[#D8BC93] shadow-[0_4px_20px_rgba(41,37,34,0.18)] dark:shadow-[0_4px_20px_rgba(0,0,0,0.4)] transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F7F3ED] dark:focus-visible:ring-offset-[#141210]"
+                className="btn-hover-effect group relative inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl font-medium text-xs tracking-[0.14em] uppercase text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] hover:text-[#292522] dark:hover:text-[#141210] border border-[#292522] dark:border-[#C4A67B] hover:border-[#A8875A] dark:hover:border-[#D8BC93] shadow-[0_4px_16px_rgba(41,37,34,0.14)] dark:shadow-[0_4px_16px_rgba(0,0,0,0.35)] transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
               >
                 <span>VIEW MY WORK</span>
-                <span className="inline-block transition-transform duration-250 ease-out group-hover:translate-y-0.5 font-bold">
+                <span className="inline-block transition-transform duration-200 ease-out group-hover:translate-y-0.5 font-medium">
                   ↓
                 </span>
-                <span className="absolute -inset-0.5 rounded-xl bg-[#A8875A]/20 dark:bg-[#C4A67B]/30 blur opacity-0 group-hover:opacity-100 transition-opacity duration-250 pointer-events-none" />
+                <span className="absolute -inset-0.5 rounded-xl bg-[#A8875A]/20 dark:bg-[#C4A67B]/30 blur opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none" />
+              </button>
+
+              {/* Action: RESUME */}
+              <button
+                onClick={(e) => {
+                  e.preventDefault();
+                  const target = document.getElementById('experience');
+                  if (target) {
+                    const headerOffset = 76;
+                    const targetPos = target.getBoundingClientRect().top + window.pageYOffset - headerOffset;
+                    window.scrollTo({ top: Math.max(0, targetPos), behavior: 'smooth' });
+                  }
+                }}
+                data-magnetic="true"
+                className="btn-hover-effect group inline-flex items-center gap-2 px-5 py-3 rounded-xl font-medium text-xs tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#A8875A] dark:hover:text-[#C4A67B] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
+                aria-label="View Resume and Experience"
+              >
+                <span>RESUME</span>
+                <span className="inline-block transition-transform duration-200 ease-out group-hover:translate-y-0.5 font-medium">
+                  ↓
+                </span>
               </button>
 
               {/* GITHUB */}
@@ -237,12 +258,12 @@ export default function FirstScreenHero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-magnetic="true"
-                className="btn-hover-effect group inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-bold text-xs tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#24292E] dark:hover:text-[#F0F6FC] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#24292E]/50 dark:hover:border-[#F0F6FC]/50 shadow-sm transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
+                className="btn-hover-effect group inline-flex items-center gap-2 px-4.5 py-3 rounded-xl font-medium text-xs tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#24292E] dark:hover:text-[#F0F6FC] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#24292E]/50 dark:hover:border-[#F0F6FC]/50 shadow-2xs transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
                 aria-label="GitHub Profile"
               >
-                <GithubIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#24292E] dark:group-hover:text-[#F0F6FC] group-hover:scale-110" />
+                <GithubIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#24292E] dark:group-hover:text-[#F0F6FC] group-hover:scale-105" />
                 <span>GITHUB</span>
-                <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-250 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
 
               {/* LINKEDIN */}
@@ -251,12 +272,12 @@ export default function FirstScreenHero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-magnetic="true"
-                className="btn-hover-effect group inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-bold text-xs tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#0A66C2] dark:hover:text-[#0A66C2] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#0A66C2]/60 dark:hover:border-[#0A66C2]/60 shadow-sm transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0A66C2]"
+                className="btn-hover-effect group inline-flex items-center gap-2 px-4.5 py-3 rounded-xl font-medium text-xs tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#0A66C2] dark:hover:text-[#0A66C2] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#0A66C2]/60 dark:hover:border-[#0A66C2]/60 shadow-2xs transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0A66C2]"
                 aria-label="LinkedIn Profile"
               >
-                <LinkedinIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#0A66C2] group-hover:scale-110" />
+                <LinkedinIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#0A66C2] group-hover:scale-105" />
                 <span>LINKEDIN</span>
-                <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-250 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
 
               {/* LEETCODE */}
@@ -265,12 +286,12 @@ export default function FirstScreenHero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-magnetic="true"
-                className="btn-hover-effect group inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-bold text-xs tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#FFA116] dark:hover:text-[#FFA116] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#FFA116]/60 dark:hover:border-[#FFA116]/60 shadow-sm transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFA116]"
+                className="btn-hover-effect group inline-flex items-center gap-2 px-4.5 py-3 rounded-xl font-medium text-xs tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#FFA116] dark:hover:text-[#FFA116] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#FFA116]/60 dark:hover:border-[#FFA116]/60 shadow-2xs transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFA116]"
                 aria-label="LeetCode Profile"
               >
-                <LeetcodeIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#FFA116] group-hover:scale-110" />
+                <LeetcodeIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] transition-colors duration-200 group-hover:text-[#FFA116] group-hover:scale-105" />
                 <span>LEETCODE</span>
-                <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-250 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>
           </div>
@@ -315,11 +336,11 @@ export default function FirstScreenHero() {
                     <div className="text-xs font-semibold text-[#292522] dark:text-[#F5EFEB] tracking-tight">
                       {personalInfo.name}
                     </div>
-                    <div className="text-[11px] text-[#7D736A] dark:text-[#9E9389] font-clean tracking-normal font-normal">
+                    <div className="text-[11px] text-[#7D736A] dark:text-[#9E9389] tracking-normal font-normal">
                       Bengaluru, India
                     </div>
                   </div>
-                  <div className="flex items-center gap-1.5 text-[11px] font-serif text-[#A8875A] dark:text-[#C4A67B] font-medium">
+                  <div className="flex items-center gap-1.5 text-[11px] text-[#A8875A] dark:text-[#C4A67B] font-medium">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
                     <span>Active</span>
                   </div>
@@ -352,7 +373,7 @@ export default function FirstScreenHero() {
           }}
           aria-label="Scroll to explore"
         >
-          <span className="text-xs font-clean tracking-wide text-[#7D736A] dark:text-[#9E9389] group-hover:text-[#292522] dark:group-hover:text-[#F5EFEB] transition-colors duration-250 whitespace-nowrap">
+          <span className="text-xs tracking-wide text-[#7D736A] dark:text-[#9E9389] group-hover:text-[#292522] dark:group-hover:text-[#F5EFEB] transition-colors duration-250 whitespace-nowrap">
             SCROLL TO EXPLORE
           </span>
           <div className="w-[1px] h-6 bg-gradient-to-b from-[#A8875A]/70 dark:from-[#C4A67B]/70 to-transparent animate-pulse group-hover:h-8 transition-all duration-250" />

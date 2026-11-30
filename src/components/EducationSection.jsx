@@ -55,28 +55,18 @@ export default function EducationSection() {
 
       <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
-        {/* Section Header */}
+        {/* Section Header: Single Main Heading (28-32px, semibold) */}
         <div
-          className="mb-16 sm:mb-20 text-center flex flex-col items-center"
+          className="mb-10 sm:mb-12 text-center flex flex-col items-center"
           style={{
             transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible ? 1 : 0,
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <div className="inline-flex items-center gap-2.5 mb-4 px-3.5 py-1.5 rounded-full bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
-            <span className="text-xs font-serif tracking-[0.22em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
-              ACADEMIC FOUNDATION
-            </span>
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-[#292522] dark:text-[#F5EFEB]">
-            EDUCATION.
+          <h2 className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+            Education
           </h2>
-          <p className="mt-4 text-[#5F5750] dark:text-[#D1C8C0] text-base sm:text-lg font-normal max-w-xl leading-relaxed text-center">
-            Formal university engineering training and foundational computational coursework.
-          </p>
         </div>
 
         {/* Slide Items */}
@@ -97,13 +87,13 @@ export default function EducationSection() {
               >
                 <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
                   <div className="space-y-2">
-                    <div className="text-xs font-serif text-[#A8875A] dark:text-[#C4A67B] uppercase tracking-wider font-bold">
+                    <div className="text-xs text-[#A8875A] dark:text-[#C4A67B] uppercase tracking-wider font-bold">
                       {edu.period}
                     </div>
                     <h3 className="text-xl sm:text-2xl font-bold text-[#292522] dark:text-[#F5EFEB] tracking-tight">
                       {edu.degree}
                     </h3>
-                    <div className="text-sm text-[#5F5750] dark:text-[#D1C8C0] font-normal flex items-center gap-2 font-serif">
+                    <div className="text-sm text-[#5F5750] dark:text-[#D1C8C0] font-normal flex items-center gap-2">
                       <GraduationCap className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] flex-shrink-0" />
                       <span>{edu.institution}</span>
                       <span className="text-[#DED3C5] dark:text-[#38332E]">·</span>
@@ -113,7 +103,7 @@ export default function EducationSection() {
                   </div>
 
                   {edu.score && (
-                    <div className="self-start px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-[#A8875A] dark:text-[#C4A67B] text-xs font-serif font-bold whitespace-nowrap shadow-sm">
+                    <div className="self-start px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-[#A8875A] dark:text-[#C4A67B] text-xs font-bold whitespace-nowrap shadow-sm">
                       {edu.score}
                     </div>
                   )}

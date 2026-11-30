@@ -88,7 +88,7 @@ export default function AdminLoginPage() {
           <div className="text-center mb-8">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] shadow-xs mb-4">
               <Shield className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
-              <span className="text-[11px] font-serif font-bold uppercase tracking-[0.2em] text-[#A8875A] dark:text-[#C4A67B]">
+              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#A8875A] dark:text-[#C4A67B]">
                 AUTHENTICATION GATEWAY
               </span>
             </div>
@@ -127,7 +127,7 @@ export default function AdminLoginPage() {
           <form onSubmit={handleSubmit} className="space-y-5">
             {/* Username Field */}
             <div>
-              <label className="block text-xs font-serif font-bold uppercase tracking-wider text-[#5F5750] dark:text-[#D1C8C0] mb-2">
+              <label className="block text-xs font-bold uppercase tracking-wider text-[#5F5750] dark:text-[#D1C8C0] mb-2">
                 Admin Username
               </label>
               <div className="relative">
@@ -147,7 +147,7 @@ export default function AdminLoginPage() {
 
             {/* Password Field */}
             <div>
-              <label className="block text-xs font-serif font-bold uppercase tracking-wider text-[#5F5750] dark:text-[#D1C8C0] mb-2">
+              <label className="block text-xs font-bold uppercase tracking-wider text-[#5F5750] dark:text-[#D1C8C0] mb-2">
                 Master Password
               </label>
               <div className="relative">
@@ -177,7 +177,7 @@ export default function AdminLoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full mt-2 py-3.5 px-6 rounded-xl font-serif font-bold text-xs uppercase tracking-[0.16em] text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] border border-[#292522] dark:border-[#C4A67B] shadow-md transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed group"
+              className="w-full mt-2 py-3.5 px-6 rounded-xl font-bold text-xs uppercase tracking-[0.16em] text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] border border-[#292522] dark:border-[#C4A67B] shadow-md transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed group"
             >
               {loading ? (
                 <>

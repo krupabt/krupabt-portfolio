@@ -116,7 +116,7 @@ export default function OwnerVisitorsPage() {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="font-serif font-bold text-base tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+                <span className="font-bold text-base tracking-tight text-[#292522] dark:text-[#F5EFEB]">
                   Owner Visitor Tracking
                 </span>
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">
@@ -135,7 +135,7 @@ export default function OwnerVisitorsPage() {
             <button
               onClick={() => fetchVisitors(filterDate, true)}
               disabled={refreshing || loading}
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif font-semibold text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] text-xs font-semibold text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] transition-colors cursor-pointer"
               title="Refresh Visitor Data"
             >
               <RefreshCw className={`w-3.5 h-3.5 ${refreshing ? 'animate-spin text-[#A8875A]' : ''}`} />
@@ -154,7 +154,7 @@ export default function OwnerVisitorsPage() {
             {/* Logout */}
             <button
               onClick={handleLogout}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif font-bold text-[#7D736A] dark:text-[#9E9389] hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] text-xs font-bold text-[#7D736A] dark:text-[#9E9389] hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
               title="Log Out"
             >
               <LogOut className="w-3.5 h-3.5" />
@@ -173,7 +173,7 @@ export default function OwnerVisitorsPage() {
         <div className="flex items-center gap-3 border-b border-[#DED3C5] dark:border-[#38332E] pb-3">
           <button
             onClick={() => setActiveTab('all')}
-            className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-serif font-bold transition-all duration-200 cursor-pointer ${
+            className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer ${
               activeTab === 'all'
                 ? 'bg-[#292522] dark:bg-[#C4A67B] text-[#F7F3ED] dark:text-[#141210] shadow-sm'
                 : 'text-[#7D736A] dark:text-[#9E9389] hover:text-[#292522] dark:hover:text-[#F5EFEB]'
@@ -185,7 +185,7 @@ export default function OwnerVisitorsPage() {
 
           <button
             onClick={() => setActiveTab('recruiters')}
-            className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-serif font-bold transition-all duration-200 cursor-pointer relative ${
+            className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer relative ${
               activeTab === 'recruiters'
                 ? 'bg-[#292522] dark:bg-[#C4A67B] text-[#F7F3ED] dark:text-[#141210] shadow-sm'
                 : 'text-[#7D736A] dark:text-[#9E9389] hover:text-[#292522] dark:hover:text-[#F5EFEB]'
@@ -205,7 +205,7 @@ export default function OwnerVisitorsPage() {
             SECTION 1: VISITOR OVERVIEW (4 TILES)
         ───────────────────────────────────────────────────────────── */}
         <div>
-          <h2 className="text-xs font-serif font-bold uppercase tracking-wider text-[#A8875A] dark:text-[#C4A67B] mb-3">
+          <h2 className="text-xs font-bold uppercase tracking-wider text-[#A8875A] dark:text-[#C4A67B] mb-3">
             Visitor Overview
           </h2>
 
@@ -213,7 +213,7 @@ export default function OwnerVisitorsPage() {
             {/* 1. Total Visitors */}
             <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
               <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-serif font-semibold text-[#7D736A] dark:text-[#9E9389]">
+                <span className="text-xs font-semibold text-[#7D736A] dark:text-[#9E9389]">
                   Total Visitors
                 </span>
                 <Users className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
@@ -221,7 +221,7 @@ export default function OwnerVisitorsPage() {
               <div className="text-3xl font-bold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
                 {loading ? '—' : data?.overview?.totalVisitors || 0}
               </div>
-              <p className="mt-1 text-[11px] text-[#7D736A] dark:text-[#9E9389] font-serif">
+              <p className="mt-1 text-[11px] text-[#7D736A] dark:text-[#9E9389]">
                 {data?.overview?.returningVisitors > 0
                   ? `${data.overview.returningVisitors} returning visits`
                   : 'Total unique visitors'}
@@ -231,7 +231,7 @@ export default function OwnerVisitorsPage() {
             {/* 2. Today's Visitors */}
             <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
               <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-serif font-semibold text-[#7D736A] dark:text-[#9E9389]">
+                <span className="text-xs font-semibold text-[#7D736A] dark:text-[#9E9389]">
                   Today's Visitors
                 </span>
                 <Calendar className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
@@ -239,7 +239,7 @@ export default function OwnerVisitorsPage() {
               <div className="text-3xl font-bold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
                 {loading ? '—' : data?.overview?.visitorsToday || 0}
               </div>
-              <p className="mt-1 text-[11px] text-emerald-600 dark:text-emerald-400 font-serif">
+              <p className="mt-1 text-[11px] text-emerald-600 dark:text-emerald-400">
                 Active today
               </p>
             </div>
@@ -247,7 +247,7 @@ export default function OwnerVisitorsPage() {
             {/* 3. This Week's Visitors */}
             <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
               <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-serif font-semibold text-[#7D736A] dark:text-[#9E9389]">
+                <span className="text-xs font-semibold text-[#7D736A] dark:text-[#9E9389]">
                   This Week's Visitors
                 </span>
                 <Calendar className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
@@ -255,7 +255,7 @@ export default function OwnerVisitorsPage() {
               <div className="text-3xl font-bold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
                 {loading ? '—' : data?.overview?.visitorsThisWeek || 0}
               </div>
-              <p className="mt-1 text-[11px] text-[#7D736A] dark:text-[#9E9389] font-serif">
+              <p className="mt-1 text-[11px] text-[#7D736A] dark:text-[#9E9389]">
                 Past 7 days
               </p>
             </div>
@@ -263,7 +263,7 @@ export default function OwnerVisitorsPage() {
             {/* 4. Currently Active Visitors */}
             <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
               <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-serif font-semibold text-[#7D736A] dark:text-[#9E9389]">
+                <span className="text-xs font-semibold text-[#7D736A] dark:text-[#9E9389]">
                   Currently Active
                 </span>
                 <Activity className="w-4 h-4 text-emerald-500 animate-pulse" />
@@ -271,7 +271,7 @@ export default function OwnerVisitorsPage() {
               <div className="text-3xl font-bold tracking-tight text-emerald-600 dark:text-emerald-400">
                 {loading ? '—' : data?.overview?.activeVisitors || 0}
               </div>
-              <p className="mt-1 text-[11px] text-emerald-600 dark:text-emerald-400 font-serif">
+              <p className="mt-1 text-[11px] text-emerald-600 dark:text-emerald-400">
                 Estimated in last 15 min
               </p>
             </div>
@@ -301,7 +301,7 @@ export default function OwnerVisitorsPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
                 <div className="p-4 rounded-xl bg-[#EDE4D8]/50 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E]">
-                  <span className="text-xs font-serif text-[#7D736A] dark:text-[#9E9389] block">
+                  <span className="text-xs text-[#7D736A] dark:text-[#9E9389] block">
                     Total LinkedIn Visits
                   </span>
                   <span className="text-2xl font-bold text-[#292522] dark:text-[#F5EFEB] mt-1 block">
@@ -310,7 +310,7 @@ export default function OwnerVisitorsPage() {
                 </div>
 
                 <div className="p-4 rounded-xl bg-[#EDE4D8]/50 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E]">
-                  <span className="text-xs font-serif text-[#7D736A] dark:text-[#9E9389] block">
+                  <span className="text-xs text-[#7D736A] dark:text-[#9E9389] block">
                     Voluntary Contact Submissions
                   </span>
                   <span className="text-2xl font-bold text-[#292522] dark:text-[#F5EFEB] mt-1 block">
@@ -319,7 +319,7 @@ export default function OwnerVisitorsPage() {
                 </div>
 
                 <div className="p-4 rounded-xl bg-[#EDE4D8]/50 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E]">
-                  <span className="text-xs font-serif text-[#7D736A] dark:text-[#9E9389] block">
+                  <span className="text-xs text-[#7D736A] dark:text-[#9E9389] block">
                     Top Projects Evaluated
                   </span>
                   <span className="text-xs font-bold text-[#A8875A] dark:text-[#C4A67B] mt-1 block truncate">
@@ -340,7 +340,7 @@ export default function OwnerVisitorsPage() {
             {/* Voluntary Recruiter Contact Submissions */}
             {data?.recruiterInterest?.voluntaryInquiries?.length > 0 && (
               <div className="p-6 sm:p-8 rounded-[24px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
-                <h3 className="text-sm font-serif font-bold uppercase tracking-wider text-[#A8875A] dark:text-[#C4A67B] mb-4 flex items-center gap-2">
+                <h3 className="text-sm font-bold uppercase tracking-wider text-[#A8875A] dark:text-[#C4A67B] mb-4 flex items-center gap-2">
                   <UserCheck className="w-4 h-4" />
                   <span>Voluntary Inquiries from Recruiters & Companies</span>
                 </h3>
@@ -349,7 +349,7 @@ export default function OwnerVisitorsPage() {
                   {data.recruiterInterest.voluntaryInquiries.map((inq) => (
                     <div
                       key={inq.id}
-                      className="p-4 rounded-xl bg-[#EDE4D8]/40 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                      className="p-4 rounded-xl bg-[#EDE4D8]/40 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                     >
                       <div>
                         <div className="flex items-center gap-2 font-bold text-sm text-[#292522] dark:text-[#F5EFEB]">
@@ -400,7 +400,7 @@ export default function OwnerVisitorsPage() {
 
             {/* Date Filter Controls */}
             <div className="flex flex-wrap items-center gap-2">
-              <div className="inline-flex items-center p-1 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif font-semibold">
+              <div className="inline-flex items-center p-1 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-semibold">
                 {[
                   { id: 'all', label: 'All Dates' },
                   { id: 'today', label: 'Today' },
@@ -437,7 +437,7 @@ export default function OwnerVisitorsPage() {
 
           {/* Table */}
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs sm:text-sm font-serif">
+            <table className="w-full text-left text-xs sm:text-sm">
               <thead>
                 <tr className="border-b border-[#DED3C5] dark:border-[#38332E] text-[#7D736A] dark:text-[#9E9389]">
                   <th className="py-3 px-3 font-bold uppercase tracking-wider text-[11px]">Visit Time</th>

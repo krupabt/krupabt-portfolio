@@ -65,28 +65,18 @@ export default function SkillsSection() {
 
       <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
-        {/* Section Header */}
+        {/* Subsection Header: Technical Skills (28-32px, semibold) */}
         <div
-          className="mb-14 sm:mb-16"
+          className="mb-10 sm:mb-12"
           style={{
             transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible ? 1 : 0,
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <div className="inline-flex items-center gap-2.5 mb-4 px-3.5 py-1.5 rounded-full bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
-            <span className="text-xs font-serif tracking-[0.25em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
-              CAPABILITIES
-            </span>
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-[#292522] dark:text-[#F5EFEB] max-w-2xl">
-            TECHNICAL SKILLS.
+          <h2 className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+            Technical Skills
           </h2>
-          <p className="mt-4 text-[#5F5750] dark:text-[#D1C8C0] text-base sm:text-lg font-normal max-w-xl leading-relaxed">
-            Core competencies engineered through practical projects, continuous algorithmic study, and software development fundamentals.
-          </p>
         </div>
 
         {/* Skill Categories Grid */}
@@ -112,11 +102,11 @@ export default function SkillsSection() {
                       <div className="p-1.5 rounded-lg bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E]">
                         {getCategoryIcon(group.category)}
                       </div>
-                      <h3 className="text-sm font-serif font-bold text-[#292522] dark:text-[#F5EFEB] uppercase tracking-[0.14em]">
+                      <h3 className="text-sm font-bold text-[#292522] dark:text-[#F5EFEB] uppercase tracking-[0.14em]">
                         {group.category}
                       </h3>
                     </div>
-                    <span className="text-[11px] font-serif text-[#7D736A] dark:text-[#9E9389] px-2 py-0.5 rounded-full bg-[#EDE4D8]/60 dark:bg-[#1C1917]">
+                    <span className="text-[11px] text-[#7D736A] dark:text-[#9E9389] px-2 py-0.5 rounded-full bg-[#EDE4D8]/60 dark:bg-[#1C1917]">
                       {group.skills.length}
                     </span>
                   </div>
@@ -128,7 +118,7 @@ export default function SkillsSection() {
                       return (
                         <div
                           key={skill}
-                          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#EDE4D8]/80 dark:bg-[#1C1917] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] text-xs font-serif text-[#292522] dark:text-[#F5EFEB] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xs cursor-default shadow-2xs group/pill"
+                          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#EDE4D8]/80 dark:bg-[#1C1917] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] text-xs text-[#292522] dark:text-[#F5EFEB] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xs cursor-default shadow-2xs group/pill"
                         >
                           {logo}
                           <span className="group-hover/pill:text-[#A8875A] dark:group-hover/pill:text-[#C4A67B] transition-colors duration-200">

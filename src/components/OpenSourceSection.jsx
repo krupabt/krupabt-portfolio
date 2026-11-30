@@ -61,29 +61,18 @@ export default function OpenSourceSection() {
 
       <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
-        {/* Section Header */}
+        {/* Section Header: Single Main Heading (28-32px, semibold) */}
         <div
-          className="mb-14 sm:mb-20"
+          className="mb-10 sm:mb-14"
           style={{
             transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible ? 1 : 0,
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <div className="inline-flex items-center gap-2.5 mb-4 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
-            <span className="text-xs font-serif tracking-[0.25em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
-              OPEN SOURCE CONTRIBUTIONS
-            </span>
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-[#292522] dark:text-[#F5EFEB] max-w-3xl">
-            COLLABORATIVE DEVELOPMENT.
+          <h2 className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+            Open Source Contributions
           </h2>
-
-          <p className="mt-4 text-[#5F5750] dark:text-[#D1C8C0] text-base sm:text-lg font-normal max-w-2xl leading-relaxed">
-            Public open-source engineering, merged upstream contributions, and community tool enhancements.
-          </p>
         </div>
 
         {/* Contributions Cards List */}
@@ -104,7 +93,7 @@ export default function OpenSourceSection() {
                 {/* Top Meta Row: Type Badge + Repo + Merged Status */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#DED3C5] dark:border-[#38332E] pb-6">
                   <div className="flex flex-wrap items-center gap-3">
-                    <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif text-[#A8875A] dark:text-[#C4A67B] font-bold uppercase tracking-wider shadow-2xs">
+                    <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs text-[#A8875A] dark:text-[#C4A67B] font-bold uppercase tracking-wider shadow-2xs">
                       <GitFork className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
                       <span>{item.type}</span>
                     </div>
@@ -115,7 +104,7 @@ export default function OpenSourceSection() {
                   </div>
 
                   {/* Clear Merged Status Badge */}
-                  <div className="inline-flex items-center gap-2 self-start sm:self-auto px-4 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#A8875A]/40 dark:border-[#C4A67B]/40 text-[#292522] dark:text-[#F5EFEB] text-xs font-serif font-bold shadow-xs">
+                  <div className="inline-flex items-center gap-2 self-start sm:self-auto px-4 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#A8875A]/40 dark:border-[#C4A67B]/40 text-[#292522] dark:text-[#F5EFEB] text-xs font-bold shadow-xs">
                     <span className="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400" />
                     <GitMerge className="w-3.5 h-3.5 text-[#8957E5] dark:text-[#A371F7]" />
                     <span>Merged Pull Request</span>
@@ -124,7 +113,7 @@ export default function OpenSourceSection() {
 
                 {/* Title */}
                 <div>
-                  <h3 className="text-2xl sm:text-3xl font-bold font-serif text-[#292522] dark:text-[#F5EFEB] tracking-tight group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-250">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-[#292522] dark:text-[#F5EFEB] tracking-tight group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-250">
                     {item.project}
                   </h3>
                 </div>
@@ -140,7 +129,7 @@ export default function OpenSourceSection() {
                     {item.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="px-3 py-1.5 text-xs font-serif text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-lg pill-hover-effect hover:border-[#A8875A] dark:hover:border-[#C4A67B] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824]"
+                        className="px-3 py-1.5 text-xs text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-lg pill-hover-effect hover:border-[#A8875A] dark:hover:border-[#C4A67B] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824]"
                       >
                         {tech}
                       </span>
@@ -153,7 +142,7 @@ export default function OpenSourceSection() {
                   <div className="pt-2">
                     <button
                       onClick={() => toggleExpand(item.id)}
-                      className="inline-flex items-center gap-2 text-xs font-serif font-bold tracking-wider uppercase text-[#A8875A] dark:text-[#C4A67B] hover:text-[#292522] dark:hover:text-[#F5EFEB] transition-colors duration-200 cursor-pointer"
+                      className="inline-flex items-center gap-2 text-xs font-bold tracking-wider uppercase text-[#A8875A] dark:text-[#C4A67B] hover:text-[#292522] dark:hover:text-[#F5EFEB] transition-colors duration-200 cursor-pointer"
                       aria-expanded={isExpanded}
                     >
                       <span>{isExpanded ? 'Hide Implementation Highlights' : 'View Implementation Highlights'}</span>

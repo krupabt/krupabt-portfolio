@@ -60,47 +60,28 @@ export default function ContactSection() {
 
       <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 text-center flex flex-col items-center font-sans">
         
-        {/* Eyebrow */}
-        <div
-          className="inline-flex items-center gap-2.5 mb-6 px-3.5 py-1.5 rounded-full bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm"
-          style={{
-            transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1)',
-            opacity: isVisible ? 1 : 0,
-            transform: isVisible ? 'translateY(0px)' : 'translateY(20px)',
-          }}
-        >
-          <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
-          <span className="text-xs font-serif tracking-[0.22em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
-            GET IN TOUCH
-          </span>
-        </div>
-
-        {/* Grand Headline: LET'S BUILD SOMETHING MEANINGFUL. */}
+        {/* Primary Headline: Contact (28-32px, semibold) */}
         <h2
-          className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] text-[#292522] dark:text-[#F5EFEB] max-w-3xl text-balance mb-8"
+          className="text-[28px] sm:text-[32px] font-semibold tracking-tight leading-[1.25] text-[#292522] dark:text-[#F5EFEB] max-w-3xl text-balance mb-4"
           style={{
-            transition: 'opacity 1100ms cubic-bezier(0.22, 1, 0.36, 1) 100ms, transform 1100ms cubic-bezier(0.22, 1, 0.36, 1) 100ms, filter 1100ms cubic-bezier(0.22, 1, 0.36, 1) 100ms',
+            transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1) 100ms, transform 800ms cubic-bezier(0.22, 1, 0.36, 1) 100ms',
             opacity: isVisible ? 1 : 0,
-            transform: isVisible ? 'scale(1)' : 'scale(0.90)',
-            filter: isVisible ? 'blur(0px)' : 'blur(6px)',
+            transform: isVisible ? 'translateY(0px)' : 'translateY(16px)',
           }}
         >
-          <span className="block text-[#292522] dark:text-[#F5EFEB]">LET'S</span>
-          <span className="block text-[#292522] dark:text-[#F5EFEB]">BUILD</span>
-          <span className="block text-[#292522] dark:text-[#F5EFEB]">SOMETHING</span>
-          <span className="block text-[#A8875A] dark:text-[#C4A67B]">MEANINGFUL.</span>
+          Contact
         </h2>
 
         {/* Subtitle */}
         <p
-          className="text-base sm:text-xl text-[#5F5750] dark:text-[#D1C8C0] font-normal max-w-xl leading-relaxed mb-12 text-balance"
+          className="text-[15px] sm:text-base text-[#5F5750] dark:text-[#D1C8C0] font-normal max-w-lg leading-relaxed mb-10 text-balance"
           style={{
-            transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1) 350ms, transform 800ms cubic-bezier(0.22, 1, 0.36, 1) 350ms',
+            transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1) 200ms, transform 800ms cubic-bezier(0.22, 1, 0.36, 1) 200ms',
             opacity: isVisible ? 1 : 0,
-            transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
+            transform: isVisible ? 'translateY(0px)' : 'translateY(20px)',
           }}
         >
-          Have an idea, opportunity, or project in mind? Open to impactful full-stack, Python, and AI software engineering conversations.
+          Have an idea, opportunity, or question? Feel free to reach out directly.
         </p>
 
         {/* Primary Contact Channels */}
@@ -165,7 +146,7 @@ export default function ContactSection() {
 
         {/* BOTTOM MINIMAL FOOTER */}
         <div
-          className="w-full pt-8 border-t border-[#DED3C5] dark:border-[#38332E] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#7D736A] dark:text-[#9E9389] font-medium font-serif"
+          className="w-full pt-8 border-t border-[#DED3C5] dark:border-[#38332E] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#7D736A] dark:text-[#9E9389] font-medium"
           style={{
             transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1) 650ms',
             opacity: isVisible ? 1 : 0,

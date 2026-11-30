@@ -126,7 +126,7 @@ export default function AdminAnalyticsPage() {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="font-serif font-bold text-sm sm:text-base tracking-wide text-[#292522] dark:text-[#F5EFEB]">
+                <span className="font-bold text-sm sm:text-base tracking-wide text-[#292522] dark:text-[#F5EFEB]">
                   Portfolio Intelligence
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">
@@ -143,7 +143,7 @@ export default function AdminAnalyticsPage() {
           {/* Action Bar */}
           <div className="flex items-center gap-2 sm:gap-3">
             {/* Range Selector */}
-            <div className="hidden sm:inline-flex items-center p-1 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif font-semibold">
+            <div className="hidden sm:inline-flex items-center p-1 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-semibold">
               {[
                 { id: '24h', label: '24h' },
                 { id: '7d', label: '7 Days' },
@@ -196,7 +196,7 @@ export default function AdminAnalyticsPage() {
             <button
               onClick={handleLogout}
               title="Log Out"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif font-bold text-[#7D736A] dark:text-[#9E9389] hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-900 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] text-xs font-bold text-[#7D736A] dark:text-[#9E9389] hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-900 transition-colors cursor-pointer"
             >
               <LogOut className="w-3.5 h-3.5" />
               <span className="hidden sm:inline">Logout</span>
@@ -210,7 +210,7 @@ export default function AdminAnalyticsPage() {
       ───────────────────────────────────────────────────────────── */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-8 sm:space-y-10">
         {/* Mobile Range Selector */}
-        <div className="sm:hidden flex items-center justify-between p-1 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif font-semibold">
+        <div className="sm:hidden flex items-center justify-between p-1 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-semibold">
           {[
             { id: '24h', label: '24h' },
             { id: '7d', label: '7 Days' },
@@ -252,7 +252,7 @@ export default function AdminAnalyticsPage() {
           {/* Card 1: Total Visitors */}
           <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm hover:border-[#A8875A] dark:hover:border-[#C4A67B] transition-all duration-300">
             <div className="flex items-center justify-between mb-4">
-              <span className="text-xs font-serif font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
                 Total Visitors
               </span>
               <div className="w-9 h-9 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] flex items-center justify-center text-[#A8875A] dark:text-[#C4A67B]">
@@ -263,7 +263,7 @@ export default function AdminAnalyticsPage() {
               <span className="text-3xl sm:text-4xl font-bold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
                 {loading ? '—' : (data?.overview?.totalVisitors || 0).toLocaleString()}
               </span>
-              <span className="text-xs text-[#7D736A] dark:text-[#9E9389] font-serif">
+              <span className="text-xs text-[#7D736A] dark:text-[#9E9389]">
                 unique individuals
               </span>
             </div>
@@ -278,7 +278,7 @@ export default function AdminAnalyticsPage() {
           {/* Card 2: Visitors Today */}
           <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm hover:border-[#A8875A] dark:hover:border-[#C4A67B] transition-all duration-300">
             <div className="flex items-center justify-between mb-4">
-              <span className="text-xs font-serif font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
                 Visitors Today
               </span>
               <div className="w-9 h-9 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] flex items-center justify-center text-[#A8875A] dark:text-[#C4A67B]">
@@ -289,7 +289,7 @@ export default function AdminAnalyticsPage() {
               <span className="text-3xl sm:text-4xl font-bold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
                 {loading ? '—' : data?.overview?.visitorsToday || 0}
               </span>
-              <span className="text-xs text-emerald-600 dark:text-emerald-400 font-serif flex items-center gap-0.5">
+              <span className="text-xs text-emerald-600 dark:text-emerald-400 flex items-center gap-0.5">
                 <TrendingUp className="w-3.5 h-3.5" /> Live Today
               </span>
             </div>
@@ -304,7 +304,7 @@ export default function AdminAnalyticsPage() {
           {/* Card 3: This Week & Month */}
           <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm hover:border-[#A8875A] dark:hover:border-[#C4A67B] transition-all duration-300">
             <div className="flex items-center justify-between mb-4">
-              <span className="text-xs font-serif font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
                 Week & Month
               </span>
               <div className="w-9 h-9 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] flex items-center justify-center text-[#A8875A] dark:text-[#C4A67B]">
@@ -315,7 +315,7 @@ export default function AdminAnalyticsPage() {
               <span className="text-3xl sm:text-4xl font-bold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
                 {loading ? '—' : data?.overview?.visitorsThisWeek || 0}
               </span>
-              <span className="text-xs text-[#7D736A] dark:text-[#9E9389] font-serif">
+              <span className="text-xs text-[#7D736A] dark:text-[#9E9389]">
                 last 7 days
               </span>
             </div>
@@ -330,7 +330,7 @@ export default function AdminAnalyticsPage() {
           {/* Card 4: Currently Active Visitors */}
           <div className="p-6 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm hover:border-[#A8875A] dark:hover:border-[#C4A67B] transition-all duration-300 relative overflow-hidden">
             <div className="flex items-center justify-between mb-4">
-              <span className="text-xs font-serif font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389]">
                 Active Now
               </span>
               <div className="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-600 dark:text-emerald-400">
@@ -341,7 +341,7 @@ export default function AdminAnalyticsPage() {
               <span className="text-3xl sm:text-4xl font-bold tracking-tight text-emerald-600 dark:text-emerald-400">
                 {loading ? '—' : data?.overview?.activeVisitors || 1}
               </span>
-              <span className="text-xs text-emerald-600/80 dark:text-emerald-400/80 font-serif">
+              <span className="text-xs text-emerald-600/80 dark:text-emerald-400/80">
                 active in 15m
               </span>
             </div>
@@ -372,7 +372,7 @@ export default function AdminAnalyticsPage() {
               </p>
             </div>
 
-            <div className="flex items-center gap-4 text-xs font-serif">
+            <div className="flex items-center gap-4 text-xs">
               <div className="flex items-center gap-1.5">
                 <span className="w-3 h-3 rounded bg-[#A8875A] dark:bg-[#C4A67B]" />
                 <span className="text-[#5F5750] dark:text-[#D1C8C0]">Visitors</span>
@@ -398,7 +398,7 @@ export default function AdminAnalyticsPage() {
               {/* Tooltip */}
               {hoveredBarIndex !== null && data.timeline[hoveredBarIndex] && (
                 <div
-                  className="absolute top-0 z-20 px-3 py-1.5 rounded-lg bg-[#292522] dark:bg-[#F5EFEB] text-[#F7F3ED] dark:text-[#141210] text-[11px] font-serif shadow-lg pointer-events-none transition-all duration-150 transform -translate-x-1/2"
+                  className="absolute top-0 z-20 px-3 py-1.5 rounded-lg bg-[#292522] dark:bg-[#F5EFEB] text-[#F7F3ED] dark:text-[#141210] text-[11px] shadow-lg pointer-events-none transition-all duration-150 transform -translate-x-1/2"
                   style={{
                     left: `${((hoveredBarIndex + 0.5) / data.timeline.length) * 100}%`
                   }}
@@ -459,7 +459,7 @@ export default function AdminAnalyticsPage() {
                   Traffic Channels & Referrers
                 </h3>
               </div>
-              <span className="text-xs text-[#7D736A] dark:text-[#9E9389] font-serif">
+              <span className="text-xs text-[#7D736A] dark:text-[#9E9389]">
                 Inbound Channels
               </span>
             </div>
@@ -470,7 +470,7 @@ export default function AdminAnalyticsPage() {
                 const pct = Math.round((src.count / total) * 100);
                 return (
                   <div key={src.name} className="space-y-1.5">
-                    <div className="flex items-center justify-between text-xs font-serif">
+                    <div className="flex items-center justify-between text-xs">
                       <span className="font-semibold text-[#292522] dark:text-[#F5EFEB]">
                         {src.name}
                       </span>
@@ -499,7 +499,7 @@ export default function AdminAnalyticsPage() {
                   Most Viewed Pages & Sections
                 </h3>
               </div>
-              <span className="text-xs text-[#7D736A] dark:text-[#9E9389] font-serif">
+              <span className="text-xs text-[#7D736A] dark:text-[#9E9389]">
                 Page Hits
               </span>
             </div>
@@ -508,7 +508,7 @@ export default function AdminAnalyticsPage() {
               {data?.topPages?.map((page, idx) => (
                 <div
                   key={page.name}
-                  className="flex items-center justify-between p-3 rounded-xl bg-[#EDE4D8]/50 dark:bg-[#1C1917] border border-[#DED3C5]/60 dark:border-[#38332E] text-xs font-serif"
+                  className="flex items-center justify-between p-3 rounded-xl bg-[#EDE4D8]/50 dark:bg-[#1C1917] border border-[#DED3C5]/60 dark:border-[#38332E] text-xs"
                 >
                   <div className="flex items-center gap-3">
                     <span className="font-mono text-[11px] text-[#A8875A] dark:text-[#C4A67B] font-bold">
@@ -545,7 +545,7 @@ export default function AdminAnalyticsPage() {
                   key={c.name}
                   className="flex items-center justify-between text-xs py-1 border-b border-[#DED3C5]/40 dark:border-[#38332E]"
                 >
-                  <span className="font-serif text-[#292522] dark:text-[#F5EFEB]">
+                  <span className="text-[#292522] dark:text-[#F5EFEB]">
                     {c.name === 'IN' ? '🇮🇳 India' : c.name === 'US' ? '🇺🇸 United States' : c.name === 'GB' ? '🇬🇧 United Kingdom' : c.name === 'DE' ? '🇩🇪 Germany' : c.name === 'SG' ? '🇸🇬 Singapore' : c.name === 'CA' ? '🇨🇦 Canada' : `🌐 ${c.name}`}
                   </span>
                   <span className="font-mono text-[#7D736A] dark:text-[#9E9389]">
@@ -558,7 +558,7 @@ export default function AdminAnalyticsPage() {
             {/* Top Cities */}
             {data?.cities?.length > 0 && (
               <div className="mt-5 pt-3 border-t border-[#DED3C5] dark:border-[#38332E]">
-                <span className="text-[11px] font-serif font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389] block mb-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389] block mb-2">
                   Top Metros / Cities
                 </span>
                 <div className="flex flex-wrap gap-1.5">
@@ -589,7 +589,7 @@ export default function AdminAnalyticsPage() {
                 const pct = Math.round((dev.count / total) * 100);
                 return (
                   <div key={dev.name} className="space-y-1">
-                    <div className="flex items-center justify-between text-xs font-serif">
+                    <div className="flex items-center justify-between text-xs">
                       <span>{dev.name}</span>
                       <span className="text-[#7D736A] dark:text-[#9E9389]">{pct}%</span>
                     </div>
@@ -606,7 +606,7 @@ export default function AdminAnalyticsPage() {
 
             {/* Operating Systems */}
             <div className="mt-6 pt-3 border-t border-[#DED3C5] dark:border-[#38332E]">
-              <span className="text-[11px] font-serif font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389] block mb-2">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#7D736A] dark:text-[#9E9389] block mb-2">
                 Operating Systems
               </span>
               <div className="space-y-1 text-xs text-[#5F5750] dark:text-[#D1C8C0]">
@@ -634,7 +634,7 @@ export default function AdminAnalyticsPage() {
                 const pct = Math.round((b.count / total) * 100);
                 return (
                   <div key={b.name} className="space-y-1">
-                    <div className="flex items-center justify-between text-xs font-serif">
+                    <div className="flex items-center justify-between text-xs">
                       <span>{b.name}</span>
                       <span className="text-[#7D736A] dark:text-[#9E9389]">{pct}% ({b.count})</span>
                     </div>
@@ -667,13 +667,13 @@ export default function AdminAnalyticsPage() {
                 Live chronological session feed with device, geo, source, and duration.
               </p>
             </div>
-            <span className="text-xs text-[#7D736A] font-serif">
+            <span className="text-xs text-[#7D736A]">
               Showing latest {data?.recentVisits?.length || 0} hits
             </span>
           </div>
 
           <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs font-serif">
+            <table className="w-full text-left text-xs">
               <thead>
                 <tr className="border-b border-[#DED3C5] dark:border-[#38332E] text-[#7D736A] dark:text-[#9E9389]">
                   <th className="pb-3 font-semibold">Time</th>

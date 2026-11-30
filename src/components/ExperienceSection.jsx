@@ -60,28 +60,18 @@ export default function ExperienceSection() {
 
       <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
-        {/* Section Header */}
+        {/* Subsection Header: Experience (28-32px, semibold) */}
         <div
-          className="mb-14 sm:mb-20"
+          className="mb-10 sm:mb-12"
           style={{
             transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible ? 1 : 0,
             transform: isVisible ? 'translateY(0px)' : 'translateY(24px)',
           }}
         >
-          <div className="inline-flex items-center gap-2.5 mb-4 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#A8875A] dark:bg-[#C4A67B] animate-pulse" />
-            <span className="text-xs font-serif tracking-[0.25em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
-              EXPERIENCE
-            </span>
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-[#292522] dark:text-[#F5EFEB] max-w-2xl">
-            PRACTICAL ENGINEERING.
+          <h2 className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+            Experience
           </h2>
-          <p className="mt-4 text-[#5F5750] dark:text-[#D1C8C0] text-base sm:text-lg font-normal max-w-xl leading-relaxed">
-            Applied software development, hands-on application logic, database architecture, and quality testing.
-          </p>
         </div>
 
         {/* Vertical Timeline Container with Visible Growing Line */}
@@ -133,18 +123,18 @@ export default function ExperienceSection() {
                   {/* Meta Row: Role, Company, Period, Location */}
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-[#DED3C5] dark:border-[#38332E] pb-5">
                     <div className="min-w-0 flex-1">
-                      <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-[11px] font-serif text-[#A8875A] dark:text-[#C4A67B] font-bold uppercase tracking-wider mb-2">
+                      <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-[11px] text-[#A8875A] dark:text-[#C4A67B] font-bold uppercase tracking-wider mb-2">
                         <span>{exp.type || 'Internship'}</span>
                       </div>
                       <h3 className="text-xl sm:text-2xl font-bold text-[#292522] dark:text-[#F5EFEB] tracking-tight leading-snug">
                         {exp.role}
                       </h3>
-                      <div className="text-base font-bold text-[#A8875A] dark:text-[#C4A67B] mt-1 font-serif">
+                      <div className="text-base font-bold text-[#A8875A] dark:text-[#C4A67B] mt-1">
                         {exp.company}
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 text-xs font-serif text-[#7D736A] dark:text-[#9E9389] flex-shrink-0 sm:pt-1">
+                    <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 text-xs text-[#7D736A] dark:text-[#9E9389] flex-shrink-0 sm:pt-1">
                       <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] shadow-2xs">
                         <Calendar className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] flex-shrink-0" />
                         <span className="font-semibold text-[#292522] dark:text-[#F5EFEB]">{exp.period}</span>
@@ -164,7 +154,7 @@ export default function ExperienceSection() {
                   {/* Expandable Details Container */}
                   {isExpanded && (
                     <div className="space-y-4 pt-4 border-t border-[#DED3C5] dark:border-[#38332E] animate-in fade-in duration-300">
-                      <div className="text-xs font-serif tracking-[0.18em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
+                      <div className="text-xs tracking-[0.18em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
                         KEY RESPONSIBILITIES & ACCOMPLISHMENTS
                       </div>
 
@@ -192,14 +182,14 @@ export default function ExperienceSection() {
 
                       {/* Complete Tech Pills */}
                       <div className="pt-3">
-                        <div className="text-[11px] font-serif tracking-[0.16em] uppercase text-[#7D736A] dark:text-[#9E9389] mb-2 font-medium">
+                        <div className="text-[11px] tracking-[0.16em] uppercase text-[#7D736A] dark:text-[#9E9389] mb-2 font-medium">
                           TECHNOLOGIES & WORKFLOWS
                         </div>
                         <div className="flex flex-wrap gap-2">
                           {exp.technologies.map((t) => (
                             <span
                               key={t}
-                              className="px-3 py-1 text-xs font-serif text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-lg"
+                              className="px-3 py-1 text-xs text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-lg"
                             >
                               {t}
                             </span>
@@ -213,7 +203,7 @@ export default function ExperienceSection() {
                   <div className="pt-2">
                     <button
                       onClick={() => toggleExpand(idx)}
-                      className="inline-flex items-center gap-2 text-xs font-serif font-bold tracking-wider uppercase text-[#A8875A] dark:text-[#C4A67B] hover:text-[#292522] dark:hover:text-[#F5EFEB] py-1 transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-2 text-xs font-bold tracking-wider uppercase text-[#A8875A] dark:text-[#C4A67B] hover:text-[#292522] dark:hover:text-[#F5EFEB] py-1 transition-colors cursor-pointer"
                       aria-expanded={isExpanded}
                     >
                       <span>{isExpanded ? 'Hide Details' : 'View Complete Responsibilities & Tech'}</span>
@@ -248,7 +238,7 @@ export default function ExperienceSection() {
             <div className="mb-8 sm:mb-10">
               <div className="inline-flex items-center gap-2.5 mb-3 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] shadow-sm">
                 <Sparkles className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
-                <span className="text-xs font-serif tracking-[0.22em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
+                <span className="text-xs tracking-[0.22em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
                   TRAINING & DEVELOPMENT
                 </span>
               </div>
@@ -270,7 +260,7 @@ export default function ExperienceSection() {
                   {/* Meta Row: Type, Title, Organization, Cohort, Track, Status, Period */}
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-[#DED3C5] dark:border-[#38332E] pb-5">
                     <div className="space-y-2 min-w-0 flex-1">
-                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-[11px] font-serif text-[#A8875A] dark:text-[#C4A67B] font-bold uppercase tracking-wider">
+                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-[11px] text-[#A8875A] dark:text-[#C4A67B] font-bold uppercase tracking-wider">
                         <Sparkles className="w-3 h-3 text-[#A8875A] dark:text-[#C4A67B]" />
                         <span>{item.type}</span>
                       </div>
@@ -279,7 +269,7 @@ export default function ExperienceSection() {
                         {item.programme}
                       </h4>
 
-                      <div className="flex flex-wrap items-center gap-2 text-sm text-[#5F5750] dark:text-[#D1C8C0] font-serif">
+                      <div className="flex flex-wrap items-center gap-2 text-sm text-[#5F5750] dark:text-[#D1C8C0]">
                         <span className="font-bold text-[#A8875A] dark:text-[#C4A67B]">{item.organization}</span>
                         <span className="text-[#DED3C5] dark:text-[#38332E]">·</span>
                         <span className="font-semibold text-[#292522] dark:text-[#F5EFEB]">{item.cohort}</span>
@@ -290,11 +280,11 @@ export default function ExperienceSection() {
 
                     {/* Status Pill & Year */}
                     <div className="flex flex-wrap sm:flex-col sm:items-end gap-2.5 flex-shrink-0">
-                      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-serif font-bold text-[#292522] dark:text-[#F5EFEB] shadow-xs">
+                      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs font-bold text-[#292522] dark:text-[#F5EFEB] shadow-xs">
                         <span className="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400 animate-pulse" />
                         <span>{item.status}</span>
                       </div>
-                      <div className="inline-flex items-center gap-1.5 text-xs font-serif text-[#7D736A] dark:text-[#9E9389] px-1">
+                      <div className="inline-flex items-center gap-1.5 text-xs text-[#7D736A] dark:text-[#9E9389] px-1">
                         <Calendar className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
                         <span>{item.period}</span>
                       </div>
@@ -322,7 +312,7 @@ export default function ExperienceSection() {
                       {item.technologies.map((t) => (
                         <span
                           key={t}
-                          className="px-3 py-1.5 text-xs font-serif text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-lg"
+                          className="px-3 py-1.5 text-xs text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-lg"
                         >
                           {t}
                         </span>
@@ -332,7 +322,7 @@ export default function ExperienceSection() {
                     {item.certificateImage && (
                       <a
                         href="#certifications"
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-serif font-bold tracking-wider uppercase text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] hover:text-[#A8875A] dark:hover:text-[#C4A67B] transition-all duration-200 shadow-xs whitespace-nowrap self-start sm:self-auto flex-shrink-0"
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold tracking-wider uppercase text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] hover:text-[#A8875A] dark:hover:text-[#C4A67B] transition-all duration-200 shadow-xs whitespace-nowrap self-start sm:self-auto flex-shrink-0"
                       >
                         <Award className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
                         <span>View Certificate</span>

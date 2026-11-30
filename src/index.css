@@ -3,8 +3,12 @@
 @tailwind utilities;
 
 @layer base {
+  *, *::before, *::after {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
   html, body {
-    font-family: "Times New Roman", Times, serif;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   }
 
   html {
@@ -24,8 +28,9 @@
   body {
     background-color: #F7F3ED;
     color: #5F5750;
-    font-family: "Times New Roman", Times, serif;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     font-weight: 400;
+    font-size: 0.9375rem;
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -40,7 +45,9 @@
 
   p {
     color: #5F5750;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     font-weight: 400;
+    font-size: clamp(0.9375rem, 1.2vw, 1rem);
     line-height: 1.75;
   }
 
@@ -48,52 +55,52 @@
     color: #D1C8C0;
   }
 
-  /* Explicit Typography Utilities for About Me & Modern Sans Elements */
-  .font-inter,
-  .font-inter p,
-  p.font-inter {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
-  }
-
-  .font-manrope,
-  .font-manrope h1,
-  .font-manrope h2,
-  .font-manrope h3,
-  h1.font-manrope,
-  h2.font-manrope,
-  h3.font-manrope {
-    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
-  }
-
-  /* Times New Roman Elegant Heading Hierarchy */
+  /* Universal Manrope Heading Hierarchy */
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Times New Roman", Times, serif;
-    letter-spacing: -0.015em;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    letter-spacing: -0.02em;
     color: #292522;
     text-wrap: balance;
-    font-weight: 700;
-    line-height: 1.2;
+    font-weight: 600;
+    line-height: 1.25;
   }
 
   html.dark h1, html.dark h2, html.dark h3, html.dark h4, html.dark h5, html.dark h6 {
     color: #F5EFEB;
   }
 
+  /* Homepage & Welcome Name: 44-56px clamp on hero */
   h1 {
+    font-size: clamp(2.75rem, 4.2vw, 3.5rem);
     letter-spacing: -0.025em;
-    line-height: 1.08;
-    font-weight: 700;
+    line-height: 1.12;
+    font-weight: 600;
   }
 
+  /* Section Headings: 28-32px clamp */
   h2 {
+    font-size: clamp(1.75rem, 2.4vw, 2rem);
     letter-spacing: -0.02em;
-    line-height: 1.15;
-    font-weight: 700;
+    line-height: 1.25;
+    font-weight: 600;
   }
 
+  /* Project Titles: 20-22px clamp */
   h3 {
-    letter-spacing: -0.01em;
-    line-height: 1.25;
+    font-size: clamp(1.25rem, 1.6vw, 1.375rem);
+    letter-spacing: -0.015em;
+    line-height: 1.35;
+    font-weight: 600;
+  }
+
+  /* Navigation and Button Standards: 14px, medium weight */
+  nav a, button {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  button {
     font-weight: 600;
   }
 
@@ -112,7 +119,7 @@
 @layer utilities {
   /* Clean modern sans font utility that overrides serif where explicitly requested */
   .font-clean {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
   }
 
   /* Subtle Section Divider with soft bronze edge falloff */

@@ -140,11 +140,14 @@ export default function LandingPage() {
             {/* Stage 4: Open Source Contributions */}
             <OpenSourceSection />
 
-            {/* Stage 5: Capabilities */}
-            <SkillsSection />
+            {/* Stage 5: Coordinated Experience & Technical Skills */}
+            <div className="relative">
+              {/* Subsection 1: Experience */}
+              <ExperienceSection />
 
-            {/* Stage 5: Professional Experience */}
-            <ExperienceSection />
+              {/* Subsection 2: Technical Skills */}
+              <SkillsSection />
+            </div>
 
             {/* Stage 6: Education */}
             <EducationSection />
