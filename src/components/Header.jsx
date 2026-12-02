@@ -35,7 +35,7 @@ export default function Header() {
       targetId: 'experience',
       sectionIds: ['experience', 'skills', 'education'],
       subItems: [
-        { label: 'Experience & Resume', targetId: 'experience' },
+        { label: 'Experience', targetId: 'experience' },
         { label: 'Technical Skills', targetId: 'skills' },
         { label: 'Education', targetId: 'education' },
       ],

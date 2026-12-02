@@ -192,19 +192,6 @@ export default function FirstScreenHero() {
                 </span>
               </button>
 
-              {/* Secondary Action: View Resume */}
-              <button
-                onClick={(e) => scrollToSection(e, 'experience')}
-                data-magnetic="true"
-                className="btn-hover-effect group inline-flex items-center gap-2 px-5 py-3 rounded-xl font-medium text-[15px] text-[#292522] dark:text-[#F5EFEB] hover:text-[#A8875A] dark:hover:text-[#C4A67B] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-2xs transition-all duration-250 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
-                aria-label="View Resume and Experience"
-              >
-                <span>View Resume</span>
-                <span className="inline-block transition-transform duration-200 ease-out group-hover:translate-y-0.5">
-                  ↓
-                </span>
-              </button>
-
               {/* GitHub */}
               <a
                 href={personalInfo.github}
