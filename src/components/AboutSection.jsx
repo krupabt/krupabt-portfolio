@@ -17,14 +17,17 @@ export default function AboutSection() {
           setIsVisible(true);
         }
       },
-      { threshold: 0.1, rootMargin: '40px 0px 0px 0px' }
+      { threshold: 0.01, rootMargin: '150px 0px 150px 0px' }
     );
 
     if (sectionRef.current) {
       observer.observe(sectionRef.current);
     }
 
+    const fallbackTimer = setTimeout(() => setIsVisible(true), 400);
+
     return () => {
+      clearTimeout(fallbackTimer);
       observer.disconnect();
       motionQuery.removeEventListener('change', handleMotionChange);
     };
@@ -52,9 +55,9 @@ export default function AboutSection() {
 
       <div className="max-w-3xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10">
         
-        {/* Single Main Heading: A little about me. (28-32px) */}
+        {/* Single Main Heading: A little about me. (30-36px) */}
         <h2
-          className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB] leading-[1.25] mb-8"
+          className="text-[28px] sm:text-[34px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB] leading-[1.22] mb-8"
           style={{
             transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible || isReducedMotion ? 1 : 0,
@@ -64,9 +67,9 @@ export default function AboutSection() {
           A little about me.
         </h2>
 
-        {/* Paragraph Content - 15px to 16px, comfortable line spacing */}
+        {/* Paragraph Content - 17-18px, comfortable line spacing */}
         <div
-          className="space-y-5 text-[#5F5750] dark:text-[#D1C8C0] text-[15px] sm:text-base leading-[1.8] max-w-2xl"
+          className="space-y-5 text-[#5F5750] dark:text-[#D1C8C0] text-[17px] sm:text-lg leading-[1.8] max-w-2xl"
           style={{
             transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1) 120ms, transform 800ms cubic-bezier(0.22, 1, 0.36, 1) 120ms',
             opacity: isVisible || isReducedMotion ? 1 : 0,
@@ -81,11 +84,6 @@ export default function AboutSection() {
           </p>
           <p>
             This portfolio reflects my projects, experiences and continuous learning journey.
-          </p>
-
-          {/* Small, subtle closing tagline using accent color */}
-          <p className="pt-2 text-sm sm:text-[15px] font-medium text-[#A8875A] dark:text-[#C4A67B] tracking-normal">
-            Curiosity. Creativity. Code.
           </p>
         </div>
 

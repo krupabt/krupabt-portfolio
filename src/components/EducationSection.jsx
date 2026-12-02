@@ -64,7 +64,7 @@ export default function EducationSection() {
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <h2 className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
             Education
           </h2>
         </div>

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { LayoutGroup, motion } from 'framer-motion';
 import CinematicIntro from '../components/CinematicIntro';
 import CinematicBackground from '../components/CinematicBackground';
 import Header from '../components/Header';
@@ -111,55 +112,67 @@ export default function LandingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F7F3ED] dark:bg-[#141210] text-[#5F5750] dark:text-[#D1C8C0] selection:bg-[#A8875A]/25 dark:selection:bg-[#C4A67B]/30 selection:text-[#292522] dark:selection:text-[#F5EFEB] relative overflow-x-hidden font-sans transition-colors duration-300">
+    <div
+      className={`min-h-screen selection:bg-[#A8875A]/25 dark:selection:bg-[#C4A67B]/30 selection:text-[#292522] dark:selection:text-[#F5EFEB] relative overflow-x-hidden transition-colors duration-700 ease-out ${
+        !hasEntered
+          ? 'bg-[#FFF2E7] dark:bg-[#30202E] text-[#30202E] dark:text-[#FFF2E7]'
+          : 'bg-[#F7F3ED] dark:bg-[#141210] text-[#5F5750] dark:text-[#D1C8C0]'
+      }`}
+    >
       {/* Premium Ambient Custom Cursor */}
       <CustomCursor />
 
-      {!hasEntered ? (
-        /* Dedicated First Screen (Intro Page) */
-        <CinematicIntro onStartEnter={handleEnterClick} />
-      ) : (
-        /* Main Portfolio Website (Revealed upon clicking Enter My Portfolio) */
-        <div>
-          {/* Global Cinematic Atmospheric Background System */}
-          <CinematicBackground />
+      <LayoutGroup>
+        {!hasEntered ? (
+          /* Dedicated First Screen (Editorial Rosewood & Champagne Welcome Page) */
+          <CinematicIntro onStartEnter={handleEnterClick} />
+        ) : (
+          /* Main Portfolio Website (Continuous shared-element reveal) */
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {/* Global Cinematic Atmospheric Background System */}
+            <CinematicBackground />
 
-          {/* Fixed Editorial Header — Always pinned to top of screen */}
-          <Header />
+            {/* Fixed Editorial Header — Always pinned to top of screen */}
+            <Header />
 
-          <main className="relative z-10 animate-main-reveal">
-            {/* Stage 1: Home / Personal Intro */}
-            <FirstScreenHero />
+            <main className="relative z-10">
+              {/* Stage 1: Home / Personal Intro */}
+              <FirstScreenHero />
 
-            {/* Stage 2: About Section */}
-            <AboutSection />
+              {/* Stage 2: About Section */}
+              <AboutSection />
 
-            {/* Stage 3: Selected Work */}
-            <ProjectsSection />
+              {/* Stage 3: Selected Work */}
+              <ProjectsSection />
 
-            {/* Stage 4: Open Source Contributions */}
-            <OpenSourceSection />
+              {/* Stage 4: Open Source Contributions */}
+              <OpenSourceSection />
 
-            {/* Stage 5: Coordinated Experience & Technical Skills */}
-            <div className="relative">
-              {/* Subsection 1: Experience */}
-              <ExperienceSection />
+              {/* Stage 5: Coordinated Experience & Technical Skills */}
+              <div className="relative">
+                {/* Subsection 1: Experience */}
+                <ExperienceSection />
 
-              {/* Subsection 2: Technical Skills */}
-              <SkillsSection />
-            </div>
+                {/* Subsection 2: Technical Skills */}
+                <SkillsSection />
+              </div>
 
-            {/* Stage 6: Education */}
-            <EducationSection />
+              {/* Stage 6: Education */}
+              <EducationSection />
 
-            {/* Stage 7: Certifications */}
-            <CertificationsSection />
+              {/* Stage 7: Certifications */}
+              <CertificationsSection />
 
-            {/* Stage 8: Contact Final Scene */}
-            <ContactSection />
-          </main>
-        </div>
-      )}
+              {/* Stage 8: Contact Final Scene */}
+              <ContactSection />
+            </main>
+          </motion.div>
+        )}
+      </LayoutGroup>
     </div>
   );
 }

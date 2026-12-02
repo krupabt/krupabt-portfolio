@@ -35,7 +35,7 @@ export default function Header() {
       targetId: 'experience',
       sectionIds: ['experience', 'skills', 'education'],
       subItems: [
-        { label: 'Experience', targetId: 'experience' },
+        { label: 'Experience & Resume', targetId: 'experience' },
         { label: 'Technical Skills', targetId: 'skills' },
         { label: 'Education', targetId: 'education' },
       ],
@@ -196,7 +196,7 @@ export default function Header() {
                   <a
                     href={`#${item.targetId}`}
                     onClick={(e) => scrollToSection(e, item.targetId)}
-                    className={`inline-flex items-center gap-1 text-sm font-medium tracking-normal py-1.5 transition-all duration-200 relative group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] rounded ${
+                    className={`inline-flex items-center gap-1 text-[15px] font-medium tracking-normal py-1.5 transition-all duration-200 relative group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] rounded ${
                       isItemActive
                         ? 'text-[#292522] dark:text-[#F5EFEB] font-semibold'
                         : 'text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB]'

@@ -224,16 +224,16 @@ function ProjectCard({ project, onSelectProject }) {
             {project.subtitle}
           </div>
 
-          {/* Title: 20-22px, semibold */}
+          {/* Title: 22-24px, semibold */}
           <h3
             onClick={() => onSelectProject(project)}
-            className="text-[20px] sm:text-[22px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB] leading-snug cursor-pointer group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-200"
+            className="text-[21px] sm:text-[23px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB] leading-snug cursor-pointer group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-200"
           >
             {project.title}
           </h3>
 
-          {/* Short 1-2 line description: 15-16px */}
-          <p className="text-[15px] sm:text-base text-[#5F5750] dark:text-[#D1C8C0] leading-relaxed line-clamp-2">
+          {/* Short 1-2 line description: 17px */}
+          <p className="text-[16px] sm:text-[17px] text-[#5F5750] dark:text-[#D1C8C0] leading-relaxed line-clamp-2">
             {project.description}
           </p>
 
@@ -343,9 +343,9 @@ export default function ProjectsSection() {
 
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
-        {/* Section Header: Single Main Heading (28-32px, semibold) */}
+        {/* Section Header: Single Main Heading (30-36px, semibold) */}
         <div ref={headerRef} className="mb-10 sm:mb-12">
-          <h2 className="text-[28px] sm:text-[32px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
             Projects
           </h2>
         </div>
