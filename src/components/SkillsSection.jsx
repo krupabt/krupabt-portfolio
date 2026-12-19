@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Code2, Database, Globe, Cpu, Wrench } from 'lucide-react';
+import { Code2, Database, Globe, Cpu, Wrench, Sparkles, Layers, Cloud } from 'lucide-react';
 import { skillsData } from '../data/portfolioData';
 import { getSkillLogo } from './TechLogos';
 
@@ -33,6 +33,15 @@ export default function SkillsSection() {
     }
     if (norm.includes('web')) {
       return <Globe className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    }
+    if (norm.includes('ai')) {
+      return <Sparkles className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    }
+    if (norm.includes('librar')) {
+      return <Layers className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    }
+    if (norm.includes('cloud')) {
+      return <Cloud className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
     }
     if (norm.includes('concept')) {
       return <Cpu className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;

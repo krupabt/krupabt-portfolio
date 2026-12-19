@@ -222,6 +222,97 @@ export function RestApiLogo({ className = "w-5 h-5" }) {
   );
 }
 
+export function NumPyLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <path d="M12 2L3.5 6.8v10.4L12 22l8.5-4.8V6.8L12 2z" fill="#4DABCF" fillOpacity="0.22" stroke="#4D77CF" strokeWidth="1.6" />
+      <path d="M8 16V8l8 8V8" stroke="#4D77CF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+export function PandasLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <rect x="6" y="4" width="2.8" height="7" rx="1" fill="#150458" className="dark:fill-[#A89AF8]" />
+      <rect x="6" y="13" width="2.8" height="2.8" rx="1" fill="#FFCA00" />
+      <rect x="6" y="17.5" width="2.8" height="2.5" rx="1" fill="#150458" className="dark:fill-[#A89AF8]" />
+      <rect x="11" y="7" width="2.8" height="10" rx="1" fill="#150458" className="dark:fill-[#A89AF8]" />
+      <rect x="16" y="4" width="2.8" height="2.8" rx="1" fill="#E70488" />
+      <rect x="16" y="8.5" width="2.8" height="11.5" rx="1" fill="#150458" className="dark:fill-[#A89AF8]" />
+    </svg>
+  );
+}
+
+export function MatplotlibLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="9" fill="#11557C" fillOpacity="0.18" stroke="#11557C" strokeWidth="1.6" />
+      <path d="M12 12L17.5 6.5A8 8 0 0 1 20 12h-8z" fill="#E66C37" />
+      <path d="M12 12l-6-4.5A7.5 7.5 0 0 0 4.5 13L12 12z" fill="#46A094" />
+      <path d="M12 12v8a8 8 0 0 1-7-4l7-4z" fill="#3B7EA1" />
+    </svg>
+  );
+}
+
+export function ScikitLearnLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <ellipse cx="10" cy="13" rx="6.5" ry="5" fill="#F89939" fillOpacity="0.28" stroke="#F89939" strokeWidth="1.6" />
+      <circle cx="16.5" cy="9.5" r="4" fill="#3499CD" fillOpacity="0.32" stroke="#3499CD" strokeWidth="1.6" />
+    </svg>
+  );
+}
+
+export function OpenCVLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <path d="M12 3a4.5 4.5 0 1 0 3.9 6.75L12 7.5V3z" fill="#FF2A2A" fillOpacity="0.85" />
+      <path d="M6.5 13a4.5 4.5 0 1 0 3.9 6.75L6.5 17.5V13z" fill="#2AD44D" fillOpacity="0.85" />
+      <path d="M17.5 13a4.5 4.5 0 1 0 3.9 6.75L17.5 17.5V13z" fill="#2A7FFF" fillOpacity="0.85" />
+    </svg>
+  );
+}
+
+export function AWSLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <path d="M6.5 15.5c3.5 2.4 7.8 2.4 11.2 0" stroke="#FF9900" strokeWidth="2" strokeLinecap="round" />
+      <path d="M16.2 14.5l2 0.7-.6 2" stroke="#FF9900" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M6 12.2l1.6-4.4 1.6 4.4M6.5 10.9h2.2M10.7 7.8l1 4.4 1.1-3.4 1.1 3.4 1-4.4M16.4 11.8c.4.3.9.4 1.4.4.7 0 1.2-.3 1.2-.8 0-.5-.4-.7-1.1-.9-.8-.2-1.3-.5-1.3-1.2 0-.7.6-1.2 1.4-1.2.5 0 .9.1 1.2.3" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+export function LangChainLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <path d="M8.5 14.5L6 17a3 3 0 0 0 4.2 4.2l2.5-2.5" stroke="#1C3C3C" className="dark:stroke-[#5EEAD4]" strokeWidth="1.9" strokeLinecap="round" />
+      <path d="M15.5 9.5L18 7a3 3 0 0 0-4.2-4.2l-2.5 2.5" stroke="#1C3C3C" className="dark:stroke-[#5EEAD4]" strokeWidth="1.9" strokeLinecap="round" />
+      <path d="M9 15l6-6" stroke="#10B981" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function AILogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z" fill="#A8875A" fillOpacity="0.25" stroke="#A8875A" strokeWidth="1.6" strokeLinejoin="round" />
+      <circle cx="18.5" cy="17.5" r="2" fill="#C4A67B" />
+    </svg>
+  );
+}
+
+export function VectorSearchLogo({ className = "w-5 h-5" }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none">
+      <circle cx="10.5" cy="10.5" r="6" fill="#00ADD8" fillOpacity="0.18" stroke="#00ADD8" strokeWidth="1.8" />
+      <path d="M15 15l5 5" stroke="#00ADD8" strokeWidth="2" strokeLinecap="round" />
+      <circle cx="10.5" cy="10.5" r="1.6" fill="#00ADD8" />
+    </svg>
+  );
+}
+
 // Master resolver function returning corresponding colored icon
 export function getSkillLogo(skillName, className = "w-5 h-5 flex-shrink-0") {
   const normalized = (skillName || "").trim().toLowerCase();
@@ -278,6 +369,27 @@ export function getSkillLogo(skillName, className = "w-5 h-5 flex-shrink-0") {
     case 'microsoft powerpoint':
     case 'powerpoint':
       return <PowerPointLogo className={className} />;
+    case 'numpy':
+      return <NumPyLogo className={className} />;
+    case 'pandas':
+      return <PandasLogo className={className} />;
+    case 'matplotlib':
+      return <MatplotlibLogo className={className} />;
+    case 'scikit-learn':
+    case 'sklearn':
+      return <ScikitLearnLogo className={className} />;
+    case 'opencv':
+      return <OpenCVLogo className={className} />;
+    case 'aws (basic)':
+    case 'aws':
+      return <AWSLogo className={className} />;
+    case 'langchain':
+      return <LangChainLogo className={className} />;
+    case 'llm apis':
+    case 'rag':
+      return <AILogo className={className} />;
+    case 'faiss':
+      return <VectorSearchLogo className={className} />;
     default:
       return null;
   }

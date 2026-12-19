@@ -31,6 +31,18 @@ export const skillsData = [
     skills: ["HTML5", "CSS3", "React.js", "Flask", "Django", "FastAPI"]
   },
   {
+    category: "AI Technologies",
+    skills: ["LLM APIs", "RAG", "LangChain", "FAISS"]
+  },
+  {
+    category: "Python Libraries",
+    skills: ["NumPy", "Pandas", "Matplotlib", "Scikit-learn", "OpenCV"]
+  },
+  {
+    category: "Cloud Computing",
+    skills: ["AWS (Basic)"]
+  },
+  {
     category: "Core Concepts",
     skills: ["Data Structures and Algorithms", "Object-Oriented Programming (OOP)", "REST APIs"]
   },
@@ -41,6 +53,19 @@ export const skillsData = [
 ];
 
 export const experienceData = [
+  {
+    role: "Data Analyst Intern",
+    company: "Cynaris Solutions",
+    period: "September 2026 – December 2026",
+    type: "Internship",
+    shortDesc: "Worked on TradeSight Export Analytics to analyze export business performance through data preprocessing, exploratory data analysis, KPI tracking, and interactive dashboards.",
+    bullets: [
+      "Worked on TradeSight Export Analytics to analyze export business performance.",
+      "Performed data preprocessing, exploratory data analysis, and KPI analysis.",
+      "Developed interactive dashboards to visualize shipment performance, inventory, revenue, and customer insights."
+    ],
+    technologies: ["Python", "SQL", "Pandas", "NumPy", "Data Visualization", "KPI Analysis", "EDA"]
+  },
   {
     role: "Python Intern",
     company: "Infosys Springboard",
@@ -255,6 +280,14 @@ export const educationData = [
 ];
 
 export const certificationsData = [
+  {
+    title: "Data Analyst Internship",
+    issuer: "Cynaris Solutions Private Limited",
+    issuerType: "Organization",
+    date: "December 2026",
+    icon: "TrendingUp",
+    image: "/certificates/cynaris-data-analyst-internship.png"
+  },
   {
     title: "Pragati: Path to Future – Cohort 9",
     issuer: "Infosys Springboard",

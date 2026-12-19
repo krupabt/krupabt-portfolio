@@ -139,10 +139,12 @@ export default function ExperienceSection() {
                         <Calendar className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] flex-shrink-0" />
                         <span className="font-semibold text-[#292522] dark:text-[#F5EFEB]">{exp.period}</span>
                       </div>
-                      <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] shadow-2xs">
-                        <MapPin className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] flex-shrink-0" />
-                        <span>{exp.location}</span>
-                      </div>
+                      {exp.location && (
+                        <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] shadow-2xs">
+                          <MapPin className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] flex-shrink-0" />
+                          <span>{exp.location}</span>
+                        </div>
+                      )}
                     </div>
                   </div>
 
