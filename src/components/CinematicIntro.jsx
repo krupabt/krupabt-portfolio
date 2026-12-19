@@ -41,7 +41,7 @@ export default function CinematicIntro({ onStartEnter }) {
       id="welcome"
       initial={isReducedMotion ? { opacity: 1 } : { opacity: 0 }}
       animate={{ opacity: 1 }}
-      exit={{ opacity: 0, transition: { duration: 0.22, ease: 'easeOut' } }}
+      exit={isReducedMotion ? { opacity: 0, transition: { duration: 0.1 } } : { opacity: 0, y: -18, transition: { duration: 0.3, ease: easeEditorial } }}
       transition={{ duration: 0.3, ease: easeEditorial }}
       className="relative min-h-screen w-full flex items-center justify-center bg-[#18181B] text-[#F1EEEB] select-none overflow-hidden"
       role="region"
@@ -117,7 +117,7 @@ export default function CinematicIntro({ onStartEnter }) {
           >
             <button
               onClick={handleEnter}
-              className="group inline-flex items-center gap-2.5 px-7 py-3.5 text-[15px] font-medium text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] border border-[#C68B96] hover:border-[#D9BD96] rounded-xl transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+              className="group inline-flex items-center gap-2.5 px-7 py-3.5 text-[15px] font-medium text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] border border-[#C68B96] hover:border-[#D9BD96] rounded-xl transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
               aria-label="Explore Portfolio"
             >
               <span>Explore Portfolio</span>

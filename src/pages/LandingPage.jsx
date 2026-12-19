@@ -1,7 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { LayoutGroup, motion } from 'framer-motion';
+import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import CinematicIntro from '../components/CinematicIntro';
 import CinematicBackground from '../components/CinematicBackground';
+import CustomCursor from '../components/CustomCursor';
+import ScrollProgressBar from '../components/ScrollProgressBar';
+import BackToTopButton from '../components/BackToTopButton';
 import Header from '../components/Header';
 import FirstScreenHero from '../components/FirstScreenHero';
 import ProjectsSection from '../components/ProjectsSection';
@@ -113,48 +116,55 @@ export default function LandingPage() {
     <div
       className="min-h-screen bg-[#18181B] text-[#F1EEEB] selection:bg-[#C68B96]/25 selection:text-[#F1EEEB] relative overflow-x-hidden"
     >
+      <CustomCursor />
       <LayoutGroup>
-        {!hasEntered ? (
-          <CinematicIntro onStartEnter={handleEnterClick} />
-        ) : (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <CinematicBackground />
-            <Header />
+        <AnimatePresence mode="wait">
+          {!hasEntered ? (
+            <CinematicIntro key="intro" onStartEnter={handleEnterClick} />
+          ) : (
+            <motion.div
+              key="main-portfolio"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+            >
+              <ScrollProgressBar />
+              <CinematicBackground />
+              <Header />
 
-            <main className="relative">
-              {/* Stage 1: Balanced 50:50 Hero & About Me */}
-              <FirstScreenHero />
+              <main className="relative">
+                {/* Stage 1: Balanced 50:50 Hero & About Me */}
+                <FirstScreenHero />
 
-              {/* Stage 2: Projects */}
-              <ProjectsSection />
+                {/* Stage 2: Projects */}
+                <ProjectsSection />
 
-              {/* Stage 4: Open Source Contributions */}
-              <OpenSourceSection />
+                {/* Stage 4: Open Source Contributions */}
+                <OpenSourceSection />
 
-              {/* Stage 5: Coordinated Experience & Technical Skills */}
-              <div className="relative">
-                {/* Subsection 1: Experience */}
-                <ExperienceSection />
+                {/* Stage 5: Coordinated Experience & Technical Skills */}
+                <div className="relative">
+                  {/* Subsection 1: Experience */}
+                  <ExperienceSection />
 
-                {/* Subsection 2: Technical Skills */}
-                <SkillsSection />
-              </div>
+                  {/* Subsection 2: Technical Skills */}
+                  <SkillsSection />
+                </div>
 
-              {/* Stage 6: Education */}
-              <EducationSection />
+                {/* Stage 6: Education */}
+                <EducationSection />
 
-              {/* Stage 7: Certifications */}
-              <CertificationsSection />
+                {/* Stage 7: Certifications */}
+                <CertificationsSection />
 
-              {/* Stage 8: Contact Final Scene */}
-              <ContactSection />
-            </main>
-          </motion.div>
-        )}
+                {/* Stage 8: Contact Final Scene */}
+                <ContactSection />
+              </main>
+
+              <BackToTopButton />
+            </motion.div>
+          )}
+        </AnimatePresence>
       </LayoutGroup>
     </div>
   );

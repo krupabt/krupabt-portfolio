@@ -118,7 +118,7 @@ export default function FirstScreenHero() {
             >
               <button
                 onClick={(e) => scrollToSection(e, 'projects')}
-                className="group inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl font-semibold text-[15px] text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] border border-[#C68B96] hover:border-[#D9BD96] transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                className="group inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl font-semibold text-[15px] text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] border border-[#C68B96] hover:border-[#D9BD96] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
               >
                 <span>View My Work</span>
                 <span className="inline-block transition-transform duration-200 group-hover:translate-y-0.5">↓</span>
@@ -128,7 +128,7 @@ export default function FirstScreenHero() {
                 href={personalInfo.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-[15px] text-[#F1EEEB] bg-[#242428] hover:bg-[#2C2C32] border border-[#34343A] hover:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                className="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-[15px] text-[#F1EEEB] bg-[#242428] hover:bg-[#2C2C32] border border-[#34343A] hover:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
                 aria-label="GitHub Profile"
               >
                 <GithubIcon className="w-4 h-4 text-[#D9BD96] group-hover:text-[#C68B96] transition-colors duration-200" />
@@ -140,7 +140,7 @@ export default function FirstScreenHero() {
                 href={personalInfo.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-[15px] text-[#F1EEEB] bg-[#242428] hover:bg-[#2C2C32] border border-[#34343A] hover:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                className="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-[15px] text-[#F1EEEB] bg-[#242428] hover:bg-[#2C2C32] border border-[#34343A] hover:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
                 aria-label="LinkedIn Profile"
               >
                 <LinkedinIcon className="w-4 h-4 text-[#D9BD96] group-hover:text-[#C68B96] transition-colors duration-200" />
@@ -152,7 +152,7 @@ export default function FirstScreenHero() {
                 href={personalInfo.leetcode}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-[15px] text-[#F1EEEB] bg-[#242428] hover:bg-[#2C2C32] border border-[#34343A] hover:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                className="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-[15px] text-[#F1EEEB] bg-[#242428] hover:bg-[#2C2C32] border border-[#34343A] hover:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
                 aria-label="LeetCode Profile"
               >
                 <LeetcodeIcon className="w-4 h-4 text-[#D9BD96] group-hover:text-[#C68B96] transition-colors duration-200" />
@@ -163,7 +163,12 @@ export default function FirstScreenHero() {
           </div>
 
           {/* RIGHT COLUMN (50%): Balanced Profile Image */}
-          <div className="order-1 lg:order-2 flex justify-center lg:justify-end items-center">
+          <motion.div
+            initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 14, scale: 0.97 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.45, delay: isReducedMotion ? 0 : 0.14, ease: easeEditorial }}
+            className="order-1 lg:order-2 flex justify-center lg:justify-end items-center"
+          >
             <div className="relative w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[400px] group">
               <div
                 className="hidden sm:block absolute -top-3.5 -right-3.5 w-full h-full rounded-2xl bg-[#242428] border border-[#34343A] pointer-events-none"
@@ -171,7 +176,7 @@ export default function FirstScreenHero() {
               />
               <motion.div
                 layoutId="hero-portrait-frame"
-                transition={{ duration: 0.55, ease: easeEditorial }}
+                transition={{ duration: 0.45, ease: easeEditorial }}
                 className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-[#34343A] group-hover:border-[#C68B96]/60 transition-colors duration-300 bg-[#242428]"
               >
                 <img
@@ -182,7 +187,7 @@ export default function FirstScreenHero() {
                 />
               </motion.div>
             </div>
-          </div>
+          </motion.div>
 
         </div>
       </div>

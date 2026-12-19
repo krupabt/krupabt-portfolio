@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Code2, Database, Globe, Cpu, Wrench, Sparkles, Layers, Cloud, X, ArrowUpRight } from 'lucide-react';
+import { CodeXml, Database, Globe, Network, Layers, Cloud, Workflow, Wrench, X, ArrowUpRight } from 'lucide-react';
 import { skillsData, projectsData } from '../data/portfolioData';
 import { getSkillLogo } from './TechLogos';
 
@@ -20,6 +20,12 @@ const skillApplications = {
     {
       projectId: 'resume-analyzer',
       explanation: 'Built the NLP text preprocessing, TF-IDF vectorization, and Cosine Similarity matching pipeline.'
+    },
+    {
+      title: 'BugFlow — Intelligent Software Defect Tracking System',
+      badge: 'Infosys Springboard Internship',
+      targetId: 'experience',
+      explanation: 'Developing the full-stack defect tracking backend with resolution assistance, JWT authentication, and role-based access control.'
     }
   ],
   SQL: [
@@ -34,6 +40,12 @@ const skillApplications = {
     {
       projectId: 'deepfake-detection',
       explanation: 'Used with MySQL for secure upload processing, media logging, and model output queues.'
+    },
+    {
+      title: 'TradeSight Export Analytics',
+      badge: 'Cynaris Solutions Internship',
+      targetId: 'experience',
+      explanation: 'Performed SQL-based data querying and KPI analysis for export shipment performance, inventory, and revenue insights.'
     }
   ],
   JavaScript: [
@@ -50,6 +62,20 @@ const skillApplications = {
     {
       projectId: 'deepfake-detection',
       explanation: 'Integrated MySQL for secure media upload processing, logging, and model output queues.'
+    },
+    {
+      title: 'Expense Tracker Application',
+      badge: 'Codtech IT Solutions Internship',
+      targetId: 'experience',
+      explanation: 'Managed structured expense records and CRUD data workflows using MySQL.'
+    }
+  ],
+  PostgreSQL: [
+    {
+      title: 'BugFlow — Intelligent Software Defect Tracking System',
+      badge: 'Infosys Springboard Internship',
+      targetId: 'experience',
+      explanation: 'Used as the relational database to store, assign, and track software defect records and role-based workflows.'
     }
   ],
   SQLite: [
@@ -82,12 +108,24 @@ const skillApplications = {
     {
       projectId: 'classic-online-shop',
       explanation: 'Built the responsive online shopping UI with product browsing, cart management, and order workflows.'
+    },
+    {
+      title: 'BugFlow — Intelligent Software Defect Tracking System',
+      badge: 'Infosys Springboard Internship',
+      targetId: 'experience',
+      explanation: 'Building role-specific frontend dashboards for defect reporting, assignment, and resolution tracking.'
     }
   ],
   Flask: [
     {
       projectId: 'smart-support-ai',
       explanation: 'Served the RAG customer support platform, ticket escalation pipelines, and administrative dashboard.'
+    },
+    {
+      title: 'BugFlow — Intelligent Software Defect Tracking System',
+      badge: 'Infosys Springboard Internship',
+      targetId: 'experience',
+      explanation: 'Developing Flask REST APIs, JWT authentication, and backend defect management workflows.'
     }
   ],
   Django: [
@@ -132,6 +170,12 @@ const skillApplications = {
     {
       projectId: 'deepfake-detection',
       explanation: 'Used for numerical preprocessing of facial frames and model evaluation data.'
+    },
+    {
+      title: 'TradeSight Export Analytics',
+      badge: 'Cynaris Solutions Internship',
+      targetId: 'experience',
+      explanation: 'Used for numerical data preprocessing and KPI computations on export performance datasets.'
     }
   ],
   Pandas: [
@@ -142,6 +186,12 @@ const skillApplications = {
     {
       projectId: 'deepfake-detection',
       explanation: 'Handled structured tabular data within the media forensics analysis pipeline.'
+    },
+    {
+      title: 'TradeSight Export Analytics',
+      badge: 'Cynaris Solutions Internship',
+      targetId: 'experience',
+      explanation: 'Used for data preprocessing, exploratory data analysis, and shipment/revenue KPI dashboards.'
     }
   ],
   'Scikit-learn': [
@@ -158,6 +208,12 @@ const skillApplications = {
     {
       projectId: 'classic-online-shop',
       explanation: 'Integrated React.js frontend and Node.js/Express.js backend workflows for products, cart, and orders.'
+    },
+    {
+      title: 'BugFlow — Intelligent Software Defect Tracking System',
+      badge: 'Infosys Springboard Internship',
+      targetId: 'experience',
+      explanation: 'Implementing secure REST APIs with JWT authentication and role-based access control.'
     }
   ],
   Git: [
@@ -186,10 +242,10 @@ export default function SkillsSection() {
     };
   }, [selectedSkill]);
 
-  const handleNavigateToProject = (projectId) => {
+  const handleNavigateToProject = (targetElementId) => {
     setSelectedSkill(null);
     setTimeout(() => {
-      const target = document.getElementById(`project-${projectId}`) || document.getElementById('projects');
+      const target = document.getElementById(targetElementId) || document.getElementById('projects');
       if (target) {
         const headerOffset = 84;
         const targetPos = target.getBoundingClientRect().top + window.pageYOffset - headerOffset;
@@ -203,6 +259,7 @@ export default function SkillsSection() {
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true);
+          observer.disconnect();
         }
       },
       { threshold: 0.05, rootMargin: '50px 0px 0px 0px' }
@@ -216,31 +273,32 @@ export default function SkillsSection() {
 
   const getCategoryIcon = (category) => {
     const norm = (category || '').toLowerCase();
+    const iconProps = { className: 'w-4 h-4 text-[#C68B96]', strokeWidth: 1.75 };
     if (norm.includes('programming')) {
-      return <Code2 className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <CodeXml {...iconProps} />;
     }
     if (norm.includes('database')) {
-      return <Database className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <Database {...iconProps} />;
     }
     if (norm.includes('web')) {
-      return <Globe className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <Globe {...iconProps} />;
     }
     if (norm.includes('ai')) {
-      return <Sparkles className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <Network {...iconProps} />;
     }
     if (norm.includes('librar')) {
-      return <Layers className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <Layers {...iconProps} />;
     }
     if (norm.includes('cloud')) {
-      return <Cloud className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <Cloud {...iconProps} />;
     }
     if (norm.includes('concept')) {
-      return <Cpu className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <Workflow {...iconProps} />;
     }
     if (norm.includes('tool')) {
-      return <Wrench className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+      return <Wrench {...iconProps} />;
     }
-    return <Code2 className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
+    return <CodeXml {...iconProps} />;
   };
 
   return (
@@ -393,22 +451,27 @@ export default function SkillsSection() {
 
             {/* Popup Body */}
             <div className="overflow-y-auto p-5 sm:p-6 space-y-3.5">
-              {skillApplications[selectedSkill].map((app) => {
-                const project = projectsData.find((p) => p.id === app.projectId);
-                if (!project) return null;
+              {skillApplications[selectedSkill].map((app, index) => {
+                const project = app.projectId
+                  ? projectsData.find((p) => p.id === app.projectId)
+                  : null;
+                const displayBadge = project ? `Project ${project.number}` : app.badge;
+                const displayTitle = project ? project.title : app.title;
+                const targetElementId = project ? `project-${project.id}` : app.targetId;
+                if (!displayTitle || !targetElementId) return null;
 
                 return (
                   <div
-                    key={app.projectId}
+                    key={app.projectId || `${app.title}-${index}`}
                     className="p-4 rounded-xl bg-[#18181B]/70 border border-[#34343A] hover:border-[#C68B96]/70 transition-colors duration-200 space-y-3"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div>
                         <span className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#C68B96]">
-                          Project {project.number}
+                          {displayBadge}
                         </span>
                         <h4 className="text-sm sm:text-base font-semibold text-[#F1EEEB] leading-snug mt-0.5">
-                          {project.title}
+                          {displayTitle}
                         </h4>
                       </div>
                     </div>
@@ -420,8 +483,8 @@ export default function SkillsSection() {
                     <div className="pt-1">
                       <button
                         type="button"
-                        onClick={() => handleNavigateToProject(project.id)}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] transition-colors duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                        onClick={() => handleNavigateToProject(targetElementId)}
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] active:scale-[0.98] transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
                       >
                         <span>View Project</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />

@@ -12,6 +12,7 @@ export default function EducationSection() {
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true);
+          observer.disconnect();
         }
       },
       { threshold: 0.05, rootMargin: '50px 0px 0px 0px' }

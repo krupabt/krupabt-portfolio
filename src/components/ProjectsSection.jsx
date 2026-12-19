@@ -307,11 +307,30 @@ function ProjectCard({ project, onSelectProject }) {
 
 export default function ProjectsSection() {
   const [selectedProject, setSelectedProject] = useState(null);
-  const headerRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.05, rootMargin: '50px 0px 0px 0px' }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <section
       id="projects"
+      ref={sectionRef}
       className="relative scroll-mt-20 sm:scroll-mt-24 pt-12 sm:pt-16 pb-24 sm:pb-32 lg:pb-36 bg-[#242428] dark:bg-[#242428] text-[#F1EEEB] dark:text-[#F1EEEB] transition-colors duration-300"
       role="region"
       aria-label="Selected Engineering Work"
@@ -329,7 +348,14 @@ export default function ProjectsSection() {
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
         {/* Section Header: Single Main Heading (30-36px, semibold) */}
-        <div ref={headerRef} className="mb-10 sm:mb-12">
+        <div
+          className="mb-10 sm:mb-12"
+          style={{
+            transition: 'opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 650ms cubic-bezier(0.22, 1, 0.36, 1)',
+            opacity: isVisible ? 1 : 0,
+            transform: isVisible ? 'translateY(0px)' : 'translateY(18px)',
+          }}
+        >
           <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB]">
             Projects
           </h2>
@@ -337,12 +363,21 @@ export default function ProjectsSection() {
 
         {/* 2-Column Project Gallery on Desktop, 1-Column on Mobile */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
-          {projectsData.map((project) => (
-            <ProjectCard
+          {projectsData.map((project, idx) => (
+            <div
               key={project.id}
-              project={project}
-              onSelectProject={(proj) => setSelectedProject(proj)}
-            />
+              style={{
+                transition: 'opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 650ms cubic-bezier(0.22, 1, 0.36, 1)',
+                transitionDelay: `${Math.min(idx * 70, 280)}ms`,
+                opacity: isVisible ? 1 : 0,
+                transform: isVisible ? 'translateY(0px)' : 'translateY(18px)',
+              }}
+            >
+              <ProjectCard
+                project={project}
+                onSelectProject={(proj) => setSelectedProject(proj)}
+              />
+            </div>
           ))}
         </div>
 
