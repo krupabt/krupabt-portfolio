@@ -164,14 +164,33 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 flex items-center justify-between">
         
-        {/* Left: Brand Full Name (Krupa B T) */}
+        {/* Left: Personalized KB Monogram + Full Name */}
         <a
           href="#home"
           onClick={(e) => scrollToSection(e, 'home')}
-          className="group flex items-center tracking-tight transition-all duration-200 hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96] rounded-lg py-1 pr-2 flex-shrink-0"
+          className="group flex items-center gap-3 tracking-tight transition-all duration-200 hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D9BD96] rounded-lg py-1 pr-2 flex-shrink-0"
           aria-label="Krupa B T Portfolio Home"
         >
-          <span className="text-base sm:text-[17px] font-semibold text-[#F1EEEB] dark:text-[#F1EEEB] group-hover:text-[#C68B96] dark:group-hover:text-[#C68B96] transition-colors duration-200">
+          <span
+            className="w-8 h-8 rounded-lg bg-[#502731] border border-[#D9BD96]/45 group-hover:border-[#D9BD96] flex items-center justify-center shadow-xs transition-colors duration-200"
+            aria-hidden="true"
+          >
+            <svg viewBox="0 0 36 36" className="w-6 h-6" fill="none">
+              <text
+                x="18"
+                y="23.5"
+                textAnchor="middle"
+                fill="#D9BD96"
+                fontSize="15.5"
+                fontWeight="600"
+                letterSpacing="-0.5"
+                style={{ fontFamily: '"Times New Roman", Times, Georgia, serif' }}
+              >
+                KB
+              </text>
+            </svg>
+          </span>
+          <span className="text-base sm:text-[17px] font-semibold text-[#F1EEEB] group-hover:text-[#D9BD96] transition-colors duration-200">
             Krupa B T
           </span>
         </a>

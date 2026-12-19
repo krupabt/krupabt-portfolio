@@ -43,7 +43,7 @@ export default function CinematicIntro({ onStartEnter }) {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 0.25, ease: easeEditorial } }}
       transition={{ duration: 0.4, ease: easeEditorial }}
-      className="relative min-h-screen w-full flex items-center justify-center bg-[#18181B] text-[#F1EEEB] select-none overflow-hidden"
+      className="relative min-h-screen w-full flex items-center justify-center bg-[#502731] text-[#FAF6F2] select-none overflow-hidden"
       role="region"
       aria-label="Welcome to Krupa B T's Portfolio"
     >
@@ -56,7 +56,7 @@ export default function CinematicIntro({ onStartEnter }) {
             initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45, delay: isReducedMotion ? 0 : 0.1, ease: easeEditorial }}
-            className="text-sm sm:text-base font-medium text-[#C68B96] mb-2.5"
+            className="text-sm sm:text-base font-medium text-[#D9BD96] mb-2.5"
           >
             Welcome to my portfolio
           </motion.p>
@@ -65,7 +65,7 @@ export default function CinematicIntro({ onStartEnter }) {
             initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: isReducedMotion ? 0 : 0.16, ease: easeEditorial }}
-            className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold tracking-[-0.02em] text-[#F1EEEB] leading-[1.08] mb-4 lg:whitespace-nowrap"
+            className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold tracking-[-0.02em] text-[#FAF6F2] leading-[1.08] mb-4 lg:whitespace-nowrap"
           >
             Krupa B T
           </motion.h1>
@@ -74,13 +74,13 @@ export default function CinematicIntro({ onStartEnter }) {
             initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: isReducedMotion ? 0 : 0.24, ease: easeEditorial }}
-            className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3.5 mb-8 text-[#BDB8BC]"
+            className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3.5 mb-8 text-[#E8DDD8]"
           >
-            <span className="text-base sm:text-lg font-medium text-[#F1EEEB]">
+            <span className="text-base sm:text-lg font-medium text-[#FAF6F2]">
               Information Science Engineering
             </span>
-            <span className="hidden sm:inline text-[#C68B96]/60">·</span>
-            <div className="inline-flex items-center gap-1.5 text-[15px] text-[#BDB8BC]">
+            <span className="hidden sm:inline text-[#D9BD96]/60">·</span>
+            <div className="inline-flex items-center gap-1.5 text-[15px] text-[#E8DDD8]">
               <MapPin className="w-4 h-4 text-[#D9BD96] flex-shrink-0" />
               <span>Bengaluru, India</span>
             </div>
@@ -93,7 +93,7 @@ export default function CinematicIntro({ onStartEnter }) {
           >
             <button
               onClick={handleEnter}
-              className="group inline-flex items-center gap-2.5 px-7 py-3.5 text-[15px] font-medium text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] border border-[#C68B96] hover:border-[#D9BD96] rounded-xl transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+              className="group inline-flex items-center gap-2.5 px-7 py-3.5 text-[15px] font-semibold text-[#502731] bg-[#D9BD96] hover:bg-[#FAF6F2] border border-[#D9BD96] hover:border-[#FAF6F2] rounded-xl transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D9BD96]"
               aria-label="Explore Portfolio"
             >
               <span>Explore Portfolio</span>
@@ -106,13 +106,13 @@ export default function CinematicIntro({ onStartEnter }) {
         <div className="order-1 lg:order-2 flex justify-center lg:justify-end items-center">
           <div className="relative w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[400px]">
             <div
-              className="hidden sm:block absolute -top-3.5 -right-3.5 w-full h-full rounded-2xl bg-[#242428] border border-[#34343A] pointer-events-none"
+              className="hidden sm:block absolute -top-3.5 -right-3.5 w-full h-full rounded-2xl bg-[#3D1D25] border border-[#D9BD96]/30 pointer-events-none"
               aria-hidden="true"
             />
             <motion.div
               layoutId="hero-portrait-frame"
               transition={{ duration: 0.55, ease: easeEditorial }}
-              className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-[#34343A] bg-[#242428]"
+              className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-[#D9BD96]/40 bg-[#3D1D25]"
             >
               <img
                 src="/profile.jpeg"
