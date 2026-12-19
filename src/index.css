@@ -170,25 +170,6 @@
     box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.4);
   }
 
-  /* Custom Cursor Integration (Desktop non-touch only) */
-  html.custom-cursor-active,
-  html.custom-cursor-active a,
-  html.custom-cursor-active button,
-  html.custom-cursor-active [role="button"],
-  html.custom-cursor-active [data-cursor="view-project"] {
-    cursor: none !important;
-  }
-
-  html.custom-cursor-active.custom-cursor-text,
-  html.custom-cursor-active.custom-cursor-text * {
-    cursor: text !important;
-  }
-
-  html.custom-cursor-active.custom-cursor-text a,
-  html.custom-cursor-active.custom-cursor-text button {
-    cursor: none !important;
-  }
-
   .pill-hover-effect {
     transition: transform 220ms ease,
                 border-color 220ms ease,

@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import CinematicIntro from '../components/CinematicIntro';
 import CinematicBackground from '../components/CinematicBackground';
-import CustomCursor from '../components/CustomCursor';
 import ScrollProgressBar from '../components/ScrollProgressBar';
 import BackToTopButton from '../components/BackToTopButton';
 import Header from '../components/Header';
@@ -116,7 +115,6 @@ export default function LandingPage() {
     <div
       className="min-h-screen bg-[#18181B] text-[#F1EEEB] selection:bg-[#C68B96]/25 selection:text-[#F1EEEB] relative overflow-x-hidden"
     >
-      <CustomCursor />
       <LayoutGroup>
         <AnimatePresence mode="wait">
           {!hasEntered ? (
