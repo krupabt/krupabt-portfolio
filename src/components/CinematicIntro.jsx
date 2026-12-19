@@ -43,7 +43,7 @@ export default function CinematicIntro({ onStartEnter }) {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 0.22, ease: 'easeOut' } }}
       transition={{ duration: 0.3, ease: easeEditorial }}
-      className="relative min-h-screen w-full flex items-center justify-center bg-[#DDB7C4] text-[#55303E] select-none overflow-hidden"
+      className="relative min-h-screen w-full flex items-center justify-center bg-[#18181B] text-[#F1EEEB] select-none overflow-hidden"
       role="region"
       aria-label="Welcome to Krupa B T's Portfolio"
     >
@@ -57,7 +57,7 @@ export default function CinematicIntro({ onStartEnter }) {
             initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, ease: easeEditorial }}
-            className="mb-5 w-11 h-11 rounded-xl bg-[#55303E] border border-[#55303E] flex items-center justify-center shadow-xs"
+            className="mb-5 w-11 h-11 rounded-xl bg-[#242428] border border-[#34343A] flex items-center justify-center shadow-xs"
             aria-hidden="true"
           >
             <svg viewBox="0 0 36 36" className="w-7 h-7" fill="none">
@@ -65,7 +65,7 @@ export default function CinematicIntro({ onStartEnter }) {
                 x="18"
                 y="23.5"
                 textAnchor="middle"
-                fill="#DDB7C4"
+                fill="#D9BD96"
                 fontSize="15.5"
                 fontWeight="600"
                 letterSpacing="-0.5"
@@ -80,7 +80,7 @@ export default function CinematicIntro({ onStartEnter }) {
             initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, delay: isReducedMotion ? 0 : 0.06, ease: easeEditorial }}
-            className="text-sm sm:text-base font-medium text-[#55303E]/85 mb-2"
+            className="text-sm sm:text-base font-medium text-[#C68B96] mb-2"
           >
             Welcome to my portfolio
           </motion.p>
@@ -89,7 +89,7 @@ export default function CinematicIntro({ onStartEnter }) {
             initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: isReducedMotion ? 0 : 0.1, ease: easeEditorial }}
-            className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold tracking-[-0.02em] text-[#55303E] leading-[1.08] mb-4 lg:whitespace-nowrap"
+            className="text-[40px] sm:text-[52px] lg:text-[60px] font-semibold tracking-[-0.02em] text-[#F1EEEB] leading-[1.08] mb-4 lg:whitespace-nowrap"
           >
             Krupa B T
           </motion.h1>
@@ -98,14 +98,14 @@ export default function CinematicIntro({ onStartEnter }) {
             initial={isReducedMotion ? { opacity: 1 } : { opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: isReducedMotion ? 0 : 0.15, ease: easeEditorial }}
-            className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3.5 mb-8 text-[#55303E]/90"
+            className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3.5 mb-8 text-[#BDB8BC]"
           >
-            <span className="text-base sm:text-lg font-medium text-[#55303E]">
+            <span className="text-base sm:text-lg font-medium text-[#F1EEEB]">
               Information Science Engineering
             </span>
-            <span className="hidden sm:inline text-[#55303E]/50">·</span>
-            <div className="inline-flex items-center gap-1.5 text-[15px] text-[#55303E]/85">
-              <MapPin className="w-4 h-4 text-[#55303E] flex-shrink-0" />
+            <span className="hidden sm:inline text-[#C68B96]/60">·</span>
+            <div className="inline-flex items-center gap-1.5 text-[15px] text-[#BDB8BC]">
+              <MapPin className="w-4 h-4 text-[#D9BD96] flex-shrink-0" />
               <span>Bengaluru, India</span>
             </div>
           </motion.div>
@@ -117,7 +117,7 @@ export default function CinematicIntro({ onStartEnter }) {
           >
             <button
               onClick={handleEnter}
-              className="group inline-flex items-center gap-2.5 px-7 py-3.5 text-[15px] font-semibold text-[#FAF6F2] bg-[#55303E] hover:bg-[#3F212C] border border-[#55303E] hover:border-[#3F212C] rounded-xl transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#55303E]"
+              className="group inline-flex items-center gap-2.5 px-7 py-3.5 text-[15px] font-medium text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] border border-[#C68B96] hover:border-[#D9BD96] rounded-xl transition-all duration-200 hover:-translate-y-0.5 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
               aria-label="Explore Portfolio"
             >
               <span>Explore Portfolio</span>
@@ -130,13 +130,13 @@ export default function CinematicIntro({ onStartEnter }) {
         <div className="order-1 lg:order-2 flex justify-center lg:justify-end items-center">
           <div className="relative w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[400px]">
             <div
-              className="hidden sm:block absolute -top-3.5 -right-3.5 w-full h-full rounded-2xl bg-[#55303E]/12 border border-[#55303E]/25 pointer-events-none"
+              className="hidden sm:block absolute -top-3.5 -right-3.5 w-full h-full rounded-2xl bg-[#242428] border border-[#34343A] pointer-events-none"
               aria-hidden="true"
             />
             <motion.div
               layoutId="hero-portrait-frame"
               transition={{ duration: 0.45, ease: easeEditorial }}
-              className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-[#55303E]/30 bg-[#55303E]/10"
+              className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden border border-[#34343A] bg-[#242428]"
             >
               <img
                 src="/profile.jpeg"

@@ -178,7 +178,10 @@ function ProjectCard({ project, onSelectProject }) {
   const primaryImage = hasImages ? project.images[0] : null;
 
   return (
-    <div className="group rounded-[24px] bg-[#242428] dark:bg-[#1E1B18] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] card-hover-subtle transition-all duration-300 shadow-[0_8px_30px_-6px_rgba(41,37,34,0.06)] dark:shadow-[0_8px_30px_-6px_rgba(0,0,0,0.35)] flex flex-col overflow-hidden h-full">
+    <div
+      id={`project-${project.id}`}
+      className="scroll-mt-24 group rounded-[24px] bg-[#242428] dark:bg-[#1E1B18] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] card-hover-subtle transition-all duration-300 shadow-[0_8px_30px_-6px_rgba(41,37,34,0.06)] dark:shadow-[0_8px_30px_-6px_rgba(0,0,0,0.35)] flex flex-col overflow-hidden h-full"
+    >
       {/* Screenshot Container with Subtle Zoom & Custom Cursor Indicator */}
       <div
         className="relative w-full aspect-[16/10] overflow-hidden bg-[#242428]/40 dark:bg-[#18181B] border-b border-[#34343A] dark:border-[#34343A] cursor-pointer"
