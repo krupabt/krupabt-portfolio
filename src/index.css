@@ -339,6 +339,40 @@
   animation: mainReveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+/* Lightweight Welcome Page Aurora & Star Twinkle Animations */
+@keyframes auroraDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(2%, -2%, 0) scale(1.04);
+    opacity: 0.92;
+  }
+}
+
+@keyframes starTwinkle {
+  0%, 100% {
+    opacity: 0.28;
+    transform: scale(0.88);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.12);
+  }
+}
+
+.animate-aurora-slow {
+  animation: auroraDrift 16s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-star-twinkle {
+  animation: starTwinkle var(--twinkle-dur, 4.5s) ease-in-out infinite;
+  animation-delay: var(--twinkle-delay, 0s);
+  will-change: transform, opacity;
+}
+
 /* Premium, silky-smooth theme switching transition */
 html.theme-transitioning,
 html.theme-transitioning *,
