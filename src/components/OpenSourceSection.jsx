@@ -36,30 +36,13 @@ export default function OpenSourceSection() {
     <section
       id="open-source"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 pt-12 sm:pt-16 pb-24 sm:pb-32 lg:pb-36 bg-[#F7F3ED] dark:bg-[#141210] text-[#292522] dark:text-[#F5EFEB] transition-colors duration-300"
+      className="relative scroll-mt-20 sm:scroll-mt-24 pt-12 sm:pt-16 pb-24 sm:pb-32 lg:pb-36 bg-[#18181B] dark:bg-[#18181B] text-[#F1EEEB] dark:text-[#F1EEEB] transition-colors duration-300"
       role="region"
       aria-label="Open Source Contributions"
     >
       {/* Subtle Top Section Transition Divider */}
       <div className="section-divider absolute top-0 left-0 right-0" />
-
-      {/* Atmospheric glows */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-        <div
-          className="absolute top-1/4 right-1/4 w-[550px] sm:w-[750px] h-[550px] sm:h-[750px] rounded-full blur-[170px] pointer-events-none dark:opacity-25"
-          style={{
-            background: 'radial-gradient(circle, rgba(168, 135, 90, 0.08) 0%, rgba(237, 228, 216, 0.40) 50%, transparent 80%)',
-          }}
-        />
-        <div
-          className="absolute bottom-1/4 left-1/4 w-[480px] h-[480px] rounded-full blur-[160px] pointer-events-none dark:opacity-25"
-          style={{
-            background: 'radial-gradient(circle, rgba(196, 166, 123, 0.06) 0%, rgba(247, 243, 237, 0.45) 50%, transparent 75%)',
-          }}
-        />
-      </div>
-
-      <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
+<div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
         {/* Section Header: Single Main Heading (28-32px, semibold) */}
         <div
@@ -70,7 +53,7 @@ export default function OpenSourceSection() {
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB]">
             Open Source Contributions
           </h2>
         </div>
@@ -83,7 +66,7 @@ export default function OpenSourceSection() {
             return (
               <div
                 key={item.id}
-                className="p-6 sm:p-8 md:p-10 lg:p-12 rounded-[24px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] card-hover-subtle transition-all duration-300 shadow-[0_10px_35px_-6px_rgba(41,37,34,0.06)] dark:shadow-[0_10px_35px_-6px_rgba(0,0,0,0.35)] space-y-6 group"
+                className="p-6 sm:p-8 md:p-10 lg:p-12 rounded-[24px] bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] card-hover-subtle transition-all duration-300 shadow-[0_10px_35px_-6px_rgba(41,37,34,0.06)] dark:shadow-[0_10px_35px_-6px_rgba(0,0,0,0.35)] space-y-6 group"
                 style={{
                   transition: 'opacity 850ms cubic-bezier(0.22, 1, 0.36, 1), transform 850ms cubic-bezier(0.22, 1, 0.36, 1)',
                   opacity: isVisible ? 1 : 0,
@@ -91,20 +74,20 @@ export default function OpenSourceSection() {
                 }}
               >
                 {/* Top Meta Row: Type Badge + Repo + Merged Status */}
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#DED3C5] dark:border-[#38332E] pb-6">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#34343A] dark:border-[#34343A] pb-6">
                   <div className="flex flex-wrap items-center gap-3">
-                    <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs text-[#A8875A] dark:text-[#C4A67B] font-bold uppercase tracking-wider shadow-2xs">
-                      <GitFork className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
+                    <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#242428]/80 dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] text-xs text-[#C68B96] dark:text-[#C68B96] font-bold uppercase tracking-wider shadow-2xs">
+                      <GitFork className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96]" />
                       <span>{item.type}</span>
                     </div>
 
-                    <span className="text-xs font-mono text-[#7D736A] dark:text-[#9E9389]">
+                    <span className="text-xs font-mono text-[#BDB8BC] dark:text-[#BDB8BC]">
                       {item.repoName}
                     </span>
                   </div>
 
                   {/* Clear Merged Status Badge */}
-                  <div className="inline-flex items-center gap-2 self-start sm:self-auto px-4 py-1.5 rounded-full bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#A8875A]/40 dark:border-[#C4A67B]/40 text-[#292522] dark:text-[#F5EFEB] text-xs font-bold shadow-xs">
+                  <div className="inline-flex items-center gap-2 self-start sm:self-auto px-4 py-1.5 rounded-full bg-[#242428] dark:bg-[#242428] border border-[#C68B96]/40 dark:border-[#C68B96]/40 text-[#F1EEEB] dark:text-[#F1EEEB] text-xs font-bold shadow-xs">
                     <span className="w-2 h-2 rounded-full bg-emerald-600 dark:bg-emerald-400" />
                     <GitMerge className="w-3.5 h-3.5 text-[#8957E5] dark:text-[#A371F7]" />
                     <span>Merged Pull Request</span>
@@ -113,13 +96,13 @@ export default function OpenSourceSection() {
 
                 {/* Title */}
                 <div>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-[#292522] dark:text-[#F5EFEB] tracking-tight group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-250">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-[#F1EEEB] dark:text-[#F1EEEB] tracking-tight group-hover:text-[#C68B96] dark:group-hover:text-[#C68B96] transition-colors duration-250">
                     {item.project}
                   </h3>
                 </div>
 
                 {/* Concise Summary */}
-                <p className="text-base sm:text-lg text-[#5F5750] dark:text-[#D1C8C0] font-normal leading-relaxed">
+                <p className="text-base sm:text-lg text-[#BDB8BC] dark:text-[#BDB8BC] font-normal leading-relaxed">
                   {item.description}
                 </p>
 
@@ -129,7 +112,7 @@ export default function OpenSourceSection() {
                     {item.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="px-3 py-1.5 text-xs text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-lg pill-hover-effect hover:border-[#A8875A] dark:hover:border-[#C4A67B] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824]"
+                        className="px-3 py-1.5 text-xs text-[#F1EEEB] dark:text-[#F1EEEB] bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] rounded-lg pill-hover-effect hover:border-[#C68B96] dark:hover:border-[#C68B96] hover:bg-[#242428] dark:hover:bg-[#2C2C32]"
                       >
                         {tech}
                       </span>
@@ -142,7 +125,7 @@ export default function OpenSourceSection() {
                   <div className="pt-2">
                     <button
                       onClick={() => toggleExpand(item.id)}
-                      className="inline-flex items-center gap-2 text-xs font-bold tracking-wider uppercase text-[#A8875A] dark:text-[#C4A67B] hover:text-[#292522] dark:hover:text-[#F5EFEB] transition-colors duration-200 cursor-pointer"
+                      className="inline-flex items-center gap-2 text-xs font-bold tracking-wider uppercase text-[#C68B96] dark:text-[#C68B96] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB] transition-colors duration-200 cursor-pointer"
                       aria-expanded={isExpanded}
                     >
                       <span>{isExpanded ? 'Hide Implementation Highlights' : 'View Implementation Highlights'}</span>
@@ -150,10 +133,10 @@ export default function OpenSourceSection() {
                     </button>
 
                     {isExpanded && (
-                      <div className="mt-4 space-y-3 p-5 rounded-xl bg-[#EDE4D8]/50 dark:bg-[#1C1917]/70 border border-[#DED3C5] dark:border-[#38332E] animate-in fade-in slide-in-from-top-2 duration-300">
+                      <div className="mt-4 space-y-3 p-5 rounded-xl bg-[#242428]/50 dark:bg-[#242428]/70 border border-[#34343A] dark:border-[#34343A] animate-in fade-in slide-in-from-top-2 duration-300">
                         {item.highlights.map((highlight, hIdx) => (
-                          <div key={hIdx} className="flex items-start gap-3 text-sm font-normal text-[#5F5750] dark:text-[#D1C8C0] leading-relaxed">
-                            <CheckCircle2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] mt-0.5 flex-shrink-0" />
+                          <div key={hIdx} className="flex items-start gap-3 text-sm font-normal text-[#BDB8BC] dark:text-[#BDB8BC] leading-relaxed">
+                            <CheckCircle2 className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96] mt-0.5 flex-shrink-0" />
                             <span>{highlight}</span>
                           </div>
                         ))}
@@ -163,18 +146,18 @@ export default function OpenSourceSection() {
                 )}
 
                 {/* Action Links */}
-                <div className="pt-4 border-t border-[#DED3C5] dark:border-[#38332E] flex flex-wrap items-center gap-3">
+                <div className="pt-4 border-t border-[#34343A] dark:border-[#34343A] flex flex-wrap items-center gap-3">
                   {/* View Merged PR — Primary Button */}
                   <a
                     href={item.prUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] hover:text-[#292522] dark:hover:text-[#141210] border border-[#292522] dark:border-[#C4A67B] hover:border-[#A8875A] dark:hover:border-[#D8BC93] shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+                    className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#F1EEEB] dark:text-[#18181B] bg-[#302B2D] dark:bg-[#C68B96] hover:bg-[#C68B96] dark:hover:bg-[#D9BD96] hover:text-[#F1EEEB] dark:hover:text-[#18181B] border border-[#302B2D] dark:border-[#C68B96] hover:border-[#C68B96] dark:hover:border-[#D9BD96] shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96]"
                     aria-label="View Merged Pull Request on GitHub"
                   >
-                    <GitMerge className="w-4 h-4 text-[#F7F3ED] dark:text-[#141210]" />
+                    <GitMerge className="w-4 h-4 text-[#F1EEEB] dark:text-[#18181B]" />
                     <span>VIEW MERGED PR</span>
-                    <ArrowUpRight className="w-3.5 h-3.5 text-[#F7F3ED] dark:text-[#141210] transition-transform duration-250 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                    <ArrowUpRight className="w-3.5 h-3.5 text-[#F1EEEB] dark:text-[#18181B] transition-transform duration-250 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                   </a>
 
                   {/* View Repository — Secondary Button */}
@@ -182,12 +165,12 @@ export default function OpenSourceSection() {
                     href={item.repoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#292522] dark:hover:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+                    className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#F1EEEB] dark:text-[#F1EEEB] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB] bg-[#242428] dark:bg-[#242428] hover:bg-[#242428] dark:hover:bg-[#2C2C32] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96]"
                     aria-label="View Original Repository on GitHub"
                   >
-                    <GithubIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
+                    <GithubIcon className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />
                     <span>VIEW REPOSITORY</span>
-                    <ArrowUpRight className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] transition-transform duration-250 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                    <ArrowUpRight className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96] transition-transform duration-250 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                   </a>
 
                   {/* View Contribution Branch — Button */}
@@ -196,13 +179,13 @@ export default function OpenSourceSection() {
                       href={item.branchUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] hover:text-[#292522] dark:hover:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+                      className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#F1EEEB] dark:text-[#F1EEEB] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB] bg-[#242428] dark:bg-[#242428] hover:bg-[#242428] dark:hover:bg-[#2C2C32] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96]"
                       title="View My Contribution Branch on GitHub"
                       aria-label="View My Contribution Branch on GitHub"
                     >
-                      <GitPullRequest className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
+                      <GitPullRequest className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />
                       <span>VIEW CONTRIBUTION BRANCH</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] transition-transform duration-250 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96] transition-transform duration-250 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                     </a>
                   )}
                 </div>

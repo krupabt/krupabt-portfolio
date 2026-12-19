@@ -37,7 +37,7 @@ export default function AboutSection() {
     <section
       id="about"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 py-20 sm:py-28 lg:py-32 bg-[#EDE4D8] dark:bg-[#1A1815] text-[#292522] dark:text-[#F5EFEB] overflow-hidden transition-colors duration-300"
+      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#EDE4D8] dark:bg-[#1A1815] text-[#292522] dark:text-[#F5EFEB] overflow-hidden transition-colors duration-300"
       role="region"
       aria-label="A little about me"
     >
@@ -46,7 +46,7 @@ export default function AboutSection() {
 
       {/* Atmospheric Ambient Glow */}
       <div
-        className="absolute top-1/4 right-1/4 w-[600px] h-[600px] rounded-full blur-[180px] pointer-events-none dark:opacity-25"
+        className="absolute top-1/4 right-1/4 w-[600px] h-[600px] rounded-full pointer-events-none dark:opacity-25"
         style={{
           background: 'radial-gradient(circle, rgba(168, 135, 90, 0.08) 0%, rgba(222, 211, 197, 0.35) 50%, transparent 80%)',
         }}

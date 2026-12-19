@@ -26,53 +26,43 @@ export default function SkillsSection() {
   const getCategoryIcon = (category) => {
     const norm = (category || '').toLowerCase();
     if (norm.includes('programming')) {
-      return <Code2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Code2 className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
     if (norm.includes('database')) {
-      return <Database className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Database className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
     if (norm.includes('web')) {
-      return <Globe className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Globe className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
     if (norm.includes('ai')) {
-      return <Sparkles className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Sparkles className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
     if (norm.includes('librar')) {
-      return <Layers className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Layers className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
     if (norm.includes('cloud')) {
-      return <Cloud className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Cloud className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
     if (norm.includes('concept')) {
-      return <Cpu className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Cpu className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
     if (norm.includes('tool')) {
-      return <Wrench className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+      return <Wrench className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
     }
-    return <Code2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />;
+    return <Code2 className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />;
   };
 
   return (
     <section
       id="skills"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 py-24 sm:py-32 lg:py-36 bg-[#EDE4D8] dark:bg-[#1A1815] text-[#292522] dark:text-[#F5EFEB] overflow-hidden transition-colors duration-300"
+      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#18181B] dark:bg-[#18181B] text-[#F1EEEB] dark:text-[#F1EEEB] overflow-hidden transition-colors duration-300"
       role="region"
       aria-label="Technical Skills"
     >
       {/* Subtle Top Section Transition Divider */}
       <div className="section-divider absolute top-0 left-0 right-0" />
-
-      {/* Atmospheric light glows */}
-      <div
-        className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] sm:w-[900px] h-[550px] rounded-full blur-[180px] pointer-events-none dark:opacity-25"
-        style={{
-          background: 'radial-gradient(ellipse at center, rgba(168, 135, 90, 0.08) 0%, rgba(222, 211, 197, 0.40) 50%, transparent 80%)',
-        }}
-        aria-hidden="true"
-      />
-
-      <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
+<div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
         {/* Subsection Header: Technical Skills (28-32px, semibold) */}
         <div
@@ -83,7 +73,7 @@ export default function SkillsSection() {
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB]">
             Technical Skills
           </h2>
         </div>
@@ -96,7 +86,7 @@ export default function SkillsSection() {
             return (
               <div
                 key={group.category}
-                className="p-6 sm:p-7 rounded-[20px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] card-hover-subtle transition-all duration-300 shadow-[0_6px_24px_-4px_rgba(41,37,34,0.06)] dark:shadow-[0_6px_24px_-4px_rgba(0,0,0,0.3)] flex flex-col justify-between group"
+                className="p-6 sm:p-7 rounded-[20px] bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] card-hover-subtle transition-all duration-300 shadow-[0_6px_24px_-4px_rgba(41,37,34,0.06)] dark:shadow-[0_6px_24px_-4px_rgba(0,0,0,0.3)] flex flex-col justify-between group"
                 style={{
                   transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
                   transitionDelay: `${staggerDelay}ms`,
@@ -106,16 +96,16 @@ export default function SkillsSection() {
               >
                 <div>
                   {/* Category Title & Badge */}
-                  <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#DED3C5] dark:border-[#38332E]">
+                  <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#34343A] dark:border-[#34343A]">
                     <div className="flex items-center gap-2.5">
-                      <div className="p-1.5 rounded-lg bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E]">
+                      <div className="p-1.5 rounded-lg bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A]">
                         {getCategoryIcon(group.category)}
                       </div>
-                      <h3 className="text-sm font-bold text-[#292522] dark:text-[#F5EFEB] uppercase tracking-[0.14em]">
+                      <h3 className="text-sm font-bold text-[#F1EEEB] dark:text-[#F1EEEB] uppercase tracking-[0.14em]">
                         {group.category}
                       </h3>
                     </div>
-                    <span className="text-[11px] text-[#7D736A] dark:text-[#9E9389] px-2 py-0.5 rounded-full bg-[#EDE4D8]/60 dark:bg-[#1C1917]">
+                    <span className="text-[11px] text-[#BDB8BC] dark:text-[#BDB8BC] px-2 py-0.5 rounded-full bg-[#242428]/60 dark:bg-[#242428]">
                       {group.skills.length}
                     </span>
                   </div>
@@ -127,10 +117,10 @@ export default function SkillsSection() {
                       return (
                         <div
                           key={skill}
-                          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#EDE4D8]/80 dark:bg-[#1C1917] hover:bg-[#FFFCF7] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] text-xs text-[#292522] dark:text-[#F5EFEB] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xs cursor-default shadow-2xs group/pill"
+                          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#242428]/80 dark:bg-[#242428] hover:bg-[#242428] dark:hover:bg-[#2C2C32] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] text-xs text-[#F1EEEB] dark:text-[#F1EEEB] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xs cursor-default shadow-2xs group/pill"
                         >
                           {logo}
-                          <span className="group-hover/pill:text-[#A8875A] dark:group-hover/pill:text-[#C4A67B] transition-colors duration-200">
+                          <span className="group-hover/pill:text-[#C68B96] dark:group-hover/pill:text-[#C68B96] transition-colors duration-200">
                             {skill}
                           </span>
                         </div>

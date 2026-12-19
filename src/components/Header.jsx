@@ -1,12 +1,10 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
-import { Menu, X, Sun, Moon, ChevronDown } from 'lucide-react';
+import { Menu, X, ChevronDown } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, LeetcodeIcon } from './Icons';
 import { personalInfo } from '../data/portfolioData';
-import { useTheme } from '../context/ThemeContext';
 
 export default function Header() {
-  const { theme, toggleTheme, isDark } = useTheme();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState(null);
@@ -159,8 +157,8 @@ export default function Header() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-out font-sans ${
         scrolled
-          ? 'py-3 sm:py-3.5 bg-[#F7F3ED]/95 dark:bg-[#141210]/95 backdrop-blur-md border-b border-[#DED3C5] dark:border-[#38332E] shadow-[0_4px_20px_-4px_rgba(41,37,34,0.06)] dark:shadow-[0_4px_20px_-4px_rgba(0,0,0,0.3)]'
-          : 'py-4 sm:py-4.5 bg-[#F7F3ED]/90 dark:bg-[#141210]/90 backdrop-blur-md border-b border-[#DED3C5]/40 dark:border-[#38332E]/40'
+          ? 'py-3 sm:py-3.5 bg-[#18181B]/95 dark:bg-[#18181B]/95 backdrop-blur-sm border-b border-[#34343A] dark:border-[#34343A] shadow-[0_4px_20px_-4px_rgba(41,37,34,0.06)] dark:shadow-[0_4px_20px_-4px_rgba(0,0,0,0.3)]'
+          : 'py-4 sm:py-4.5 bg-[#18181B]/90 dark:bg-[#18181B]/90 backdrop-blur-sm border-b border-[#34343A]/40 dark:border-[#34343A]/40'
       }`}
       role="banner"
     >
@@ -170,10 +168,10 @@ export default function Header() {
         <a
           href="#home"
           onClick={(e) => scrollToSection(e, 'home')}
-          className="group flex items-center tracking-tight transition-all duration-200 hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] rounded-lg py-1 pr-2 flex-shrink-0"
+          className="group flex items-center tracking-tight transition-all duration-200 hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96] rounded-lg py-1 pr-2 flex-shrink-0"
           aria-label="Krupa B T Portfolio Home"
         >
-          <span className="text-base sm:text-[17px] font-semibold text-[#292522] dark:text-[#F5EFEB] group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-200">
+          <span className="text-base sm:text-[17px] font-semibold text-[#F1EEEB] dark:text-[#F1EEEB] group-hover:text-[#C68B96] dark:group-hover:text-[#C68B96] transition-colors duration-200">
             Krupa B T
           </span>
         </a>
@@ -196,10 +194,10 @@ export default function Header() {
                   <a
                     href={`#${item.targetId}`}
                     onClick={(e) => scrollToSection(e, item.targetId)}
-                    className={`inline-flex items-center gap-1 text-[15px] font-medium tracking-normal py-1.5 transition-all duration-200 relative group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B] rounded ${
+                    className={`inline-flex items-center gap-1 text-[15px] font-medium tracking-normal py-1.5 transition-all duration-200 relative group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96] rounded ${
                       isItemActive
-                        ? 'text-[#292522] dark:text-[#F5EFEB] font-semibold'
-                        : 'text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB]'
+                        ? 'text-[#F1EEEB] dark:text-[#F1EEEB] font-semibold'
+                        : 'text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB]'
                     }`}
                     aria-haspopup={hasSubmenu ? 'true' : undefined}
                     aria-expanded={hasSubmenu ? isDropdownOpen : undefined}
@@ -207,14 +205,14 @@ export default function Header() {
                     <span>{item.label}</span>
                     {hasSubmenu && (
                       <ChevronDown
-                        className={`w-3.5 h-3.5 text-[#7D736A] dark:text-[#9E9389] transition-transform duration-200 ${
-                          isDropdownOpen ? 'rotate-180 text-[#A8875A] dark:text-[#C4A67B]' : ''
+                        className={`w-3.5 h-3.5 text-[#BDB8BC] dark:text-[#BDB8BC] transition-transform duration-200 ${
+                          isDropdownOpen ? 'rotate-180 text-[#C68B96] dark:text-[#C68B96]' : ''
                         }`}
                       />
                     )}
                     {/* Animated Underline */}
                     <span
-                      className={`absolute bottom-0 left-0 h-[2px] bg-[#A8875A] dark:bg-[#C4A67B] transition-all duration-250 ease-out ${
+                      className={`absolute bottom-0 left-0 h-[2px] bg-[#C68B96] dark:bg-[#C68B96] transition-all duration-250 ease-out ${
                         isItemActive
                           ? 'w-full opacity-100'
                           : 'w-0 opacity-0 group-hover:w-full group-hover:opacity-100'
@@ -229,7 +227,7 @@ export default function Header() {
                       onMouseEnter={() => handleMouseEnter(item.label)}
                       onMouseLeave={handleMouseLeave}
                     >
-                      <div className="bg-[#FFFCF7] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] rounded-xl shadow-[0_10px_30px_rgba(41,37,34,0.1)] dark:shadow-[0_10px_30px_rgba(0,0,0,0.5)] py-1.5 px-1 min-w-[170px]">
+                      <div className="bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] rounded-xl shadow-[0_10px_30px_rgba(41,37,34,0.1)] dark:shadow-[0_10px_30px_rgba(0,0,0,0.5)] py-1.5 px-1 min-w-[170px]">
                         {item.subItems.map((sub) => {
                           const isSubActive = activeSection === sub.targetId;
                           return (
@@ -239,8 +237,8 @@ export default function Header() {
                               onClick={(e) => scrollToSection(e, sub.targetId)}
                               className={`block px-3.5 py-2 text-[13px] rounded-lg transition-colors duration-150 ${
                                 isSubActive
-                                  ? 'text-[#A8875A] dark:text-[#C4A67B] font-semibold bg-[#EDE4D8]/50 dark:bg-[#25211D]'
-                                  : 'text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB] hover:bg-[#EDE4D8]/40 dark:hover:bg-[#25211D]/60'
+                                  ? 'text-[#C68B96] dark:text-[#C68B96] font-semibold bg-[#242428]/50 dark:bg-[#242428]'
+                                  : 'text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB] hover:bg-[#242428]/40 dark:hover:bg-[#242428]/60'
                               }`}
                             >
                               {sub.label}
@@ -255,7 +253,7 @@ export default function Header() {
             })}
           </nav>
 
-          <div className="w-[1px] h-4 bg-[#DED3C5] dark:bg-[#38332E]" />
+          <div className="w-[1px] h-4 bg-[#E2D9D2] dark:bg-[#34343A]" />
 
           {/* Social Icons */}
           <div className="flex items-center gap-1">
@@ -263,7 +261,7 @@ export default function Header() {
               href={personalInfo.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#24292E] dark:hover:text-[#F0F6FC] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:border-[#38332E] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+              className="btn-hover-effect text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#24292E] dark:hover:text-[#F0F6FC] hover:bg-[#242428]/60 dark:hover:bg-[#242428] border border-transparent hover:border-[#34343A] dark:border-[#34343A] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96]"
               title="GitHub Profile"
               aria-label="GitHub Profile"
             >
@@ -273,7 +271,7 @@ export default function Header() {
               href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#0A66C2] dark:hover:text-[#0A66C2] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:border-[#38332E] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+              className="btn-hover-effect text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#0A66C2] dark:hover:text-[#0A66C2] hover:bg-[#242428]/60 dark:hover:bg-[#242428] border border-transparent hover:border-[#34343A] dark:border-[#34343A] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96]"
               title="LinkedIn Profile"
               aria-label="LinkedIn Profile"
             >
@@ -283,44 +281,20 @@ export default function Header() {
               href={personalInfo.leetcode}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#FFA116] dark:hover:text-[#FFA116] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:border-[#38332E] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A] dark:focus-visible:ring-[#C4A67B]"
+              className="btn-hover-effect text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#FFA116] dark:hover:text-[#FFA116] hover:bg-[#242428]/60 dark:hover:bg-[#242428] border border-transparent hover:border-[#34343A] dark:border-[#34343A] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96] dark:focus-visible:ring-[#C68B96]"
               title="LeetCode Profile"
               aria-label="LeetCode Profile"
             >
               <LeetcodeIcon className="w-3.5 h-3.5" />
             </a>
           </div>
-
-          <div className="w-[1px] h-4 bg-[#DED3C5] dark:bg-[#38332E]" />
-
-          {/* Theme Toggle Button */}
-          <button
-            onClick={toggleTheme}
-            className="btn-hover-effect group p-2 text-[#5F5750] hover:text-[#292522] dark:text-[#D1C8C0] dark:hover:text-[#F5EFEB] hover:bg-[#EDE4D8]/70 dark:hover:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] rounded-xl cursor-pointer flex items-center justify-center shadow-2xs focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
-            aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
-            title={isDark ? "Switch to light theme" : "Switch to dark theme"}
-          >
-            {isDark ? (
-              <Sun className="w-4 h-4 text-[#C4A67B] transition-transform duration-250 group-hover:rotate-45" />
-            ) : (
-              <Moon className="w-4 h-4 text-[#A8875A] transition-transform duration-250 group-hover:-rotate-12" />
-            )}
-          </button>
         </div>
 
         {/* Mobile Header Actions */}
         <div className="lg:hidden flex items-center gap-2">
           <button
-            onClick={toggleTheme}
-            className="btn-hover-effect p-2 text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
-            aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
-          >
-            {isDark ? <Sun className="w-4 h-4 text-[#C4A67B]" /> : <Moon className="w-4 h-4 text-[#A8875A]" />}
-          </button>
-
-          <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="btn-hover-effect p-2.5 rounded-xl text-[#292522] dark:text-[#F5EFEB] hover:text-[#A8875A] dark:hover:text-[#C4A67B] hover:bg-[#EDE4D8]/60 dark:hover:bg-[#24201D] border border-transparent hover:border-[#DED3C5] dark:border-[#38332E] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A8875A]"
+            className="btn-hover-effect p-2.5 rounded-xl text-[#F1EEEB] hover:text-[#C68B96] hover:bg-[#242428] border border-transparent hover:border-[#34343A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
             aria-label="Toggle Navigation Menu"
             aria-expanded={mobileMenuOpen}
           >
@@ -332,7 +306,7 @@ export default function Header() {
 
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#FFFCF7]/98 dark:bg-[#1C1917]/98 backdrop-blur-xl border-b border-[#DED3C5] dark:border-[#38332E] px-6 sm:px-10 py-6 shadow-xl animate-in fade-in slide-in-from-top-3 duration-200">
+        <div className="lg:hidden bg-[#242428]/98 dark:bg-[#242428]/98 backdrop-blur-xl border-b border-[#34343A] dark:border-[#34343A] px-6 sm:px-10 py-6 shadow-xl animate-in fade-in slide-in-from-top-3 duration-200">
           <div className="flex flex-col gap-2 max-w-sm mx-auto">
             {navItems.map((item) => {
               const isItemActive = item.sectionIds.includes(activeSection);
@@ -340,15 +314,15 @@ export default function Header() {
               const isExpanded = mobileExpanded[item.label];
 
               return (
-                <div key={item.label} className="border-b border-[#DED3C5]/40 dark:border-[#38332E]/40 last:border-b-0 pb-1">
+                <div key={item.label} className="border-b border-[#34343A]/40 dark:border-[#34343A]/40 last:border-b-0 pb-1">
                   <div className="flex items-center justify-between">
                     <a
                       href={`#${item.targetId}`}
                       onClick={(e) => scrollToSection(e, item.targetId)}
                       className={`text-sm font-medium py-2.5 transition-colors duration-150 flex-1 ${
                         isItemActive
-                          ? 'text-[#A8875A] dark:text-[#C4A67B] font-semibold'
-                          : 'text-[#292522] dark:text-[#F5EFEB]'
+                          ? 'text-[#C68B96] dark:text-[#C68B96] font-semibold'
+                          : 'text-[#F1EEEB] dark:text-[#F1EEEB]'
                       }`}
                     >
                       {item.label}
@@ -356,7 +330,7 @@ export default function Header() {
                     {hasSubmenu && (
                       <button
                         onClick={() => toggleMobileSubmenu(item.label)}
-                        className="p-2 text-[#7D736A] dark:text-[#9E9389] hover:text-[#292522] dark:hover:text-[#F5EFEB]"
+                        className="p-2 text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB]"
                         aria-label={`Toggle ${item.label} submenu`}
                       >
                         <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}`} />
@@ -374,8 +348,8 @@ export default function Header() {
                           onClick={(e) => scrollToSection(e, sub.targetId)}
                           className={`block py-1.5 text-xs transition-colors duration-150 ${
                             activeSection === sub.targetId
-                              ? 'text-[#A8875A] dark:text-[#C4A67B] font-semibold'
-                              : 'text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB]'
+                              ? 'text-[#C68B96] dark:text-[#C68B96] font-semibold'
+                              : 'text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB]'
                           }`}
                         >
                           {sub.label}
@@ -388,12 +362,12 @@ export default function Header() {
             })}
 
             {/* Mobile Social Links */}
-            <div className="pt-4 mt-2 border-t border-[#DED3C5] dark:border-[#38332E] flex items-center justify-between px-2">
+            <div className="pt-4 mt-2 border-t border-[#34343A] dark:border-[#34343A] flex items-center justify-between px-2">
               <a
                 href={personalInfo.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-hover-effect flex items-center gap-2 text-xs text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] p-1.5 rounded-lg"
+                className="btn-hover-effect flex items-center gap-2 text-xs text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#C68B96] dark:hover:text-[#C68B96] p-1.5 rounded-lg"
               >
                 <GithubIcon className="w-4 h-4" />
                 <span>GitHub</span>
@@ -402,7 +376,7 @@ export default function Header() {
                 href={personalInfo.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-hover-effect flex items-center gap-2 text-xs text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] p-1.5 rounded-lg"
+                className="btn-hover-effect flex items-center gap-2 text-xs text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#C68B96] dark:hover:text-[#C68B96] p-1.5 rounded-lg"
               >
                 <LinkedinIcon className="w-4 h-4" />
                 <span>LinkedIn</span>
@@ -411,7 +385,7 @@ export default function Header() {
                 href={personalInfo.leetcode}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-hover-effect flex items-center gap-2 text-xs text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#A8875A] dark:hover:text-[#C4A67B] p-1.5 rounded-lg"
+                className="btn-hover-effect flex items-center gap-2 text-xs text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#C68B96] dark:hover:text-[#C68B96] p-1.5 rounded-lg"
               >
                 <LeetcodeIcon className="w-4 h-4" />
                 <span>LeetCode</span>

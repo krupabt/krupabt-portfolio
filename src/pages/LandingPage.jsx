@@ -4,7 +4,6 @@ import CinematicIntro from '../components/CinematicIntro';
 import CinematicBackground from '../components/CinematicBackground';
 import Header from '../components/Header';
 import FirstScreenHero from '../components/FirstScreenHero';
-import AboutSection from '../components/AboutSection';
 import ProjectsSection from '../components/ProjectsSection';
 import OpenSourceSection from '../components/OpenSourceSection';
 import SkillsSection from '../components/SkillsSection';
@@ -12,7 +11,6 @@ import ExperienceSection from '../components/ExperienceSection';
 import EducationSection from '../components/EducationSection';
 import CertificationsSection from '../components/CertificationsSection';
 import ContactSection from '../components/ContactSection';
-import CustomCursor from '../components/CustomCursor';
 
 export default function LandingPage() {
   const [hasEntered, setHasEntered] = useState(() => {
@@ -113,40 +111,25 @@ export default function LandingPage() {
 
   return (
     <div
-      className={`min-h-screen selection:bg-[#A8875A]/25 dark:selection:bg-[#C4A67B]/30 selection:text-[#292522] dark:selection:text-[#F5EFEB] relative overflow-x-hidden transition-colors duration-700 ease-out ${
-        !hasEntered
-          ? 'bg-[#FFF2E7] dark:bg-[#30202E] text-[#30202E] dark:text-[#FFF2E7]'
-          : 'bg-[#F7F3ED] dark:bg-[#141210] text-[#5F5750] dark:text-[#D1C8C0]'
-      }`}
+      className="min-h-screen bg-[#18181B] text-[#F1EEEB] selection:bg-[#C68B96]/25 selection:text-[#F1EEEB] relative overflow-x-hidden"
     >
-      {/* Premium Ambient Custom Cursor */}
-      <CustomCursor />
-
       <LayoutGroup>
         {!hasEntered ? (
-          /* Dedicated First Screen (Editorial Rosewood & Champagne Welcome Page) */
           <CinematicIntro onStartEnter={handleEnterClick} />
         ) : (
-          /* Main Portfolio Website (Continuous shared-element reveal) */
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           >
-            {/* Global Cinematic Atmospheric Background System */}
             <CinematicBackground />
-
-            {/* Fixed Editorial Header — Always pinned to top of screen */}
             <Header />
 
-            <main className="relative z-10">
-              {/* Stage 1: Home / Personal Intro */}
+            <main className="relative">
+              {/* Stage 1: Balanced 50:50 Hero & About Me */}
               <FirstScreenHero />
 
-              {/* Stage 2: About Section */}
-              <AboutSection />
-
-              {/* Stage 3: Selected Work */}
+              {/* Stage 2: Projects */}
               <ProjectsSection />
 
               {/* Stage 4: Open Source Contributions */}

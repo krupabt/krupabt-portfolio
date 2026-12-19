@@ -115,9 +115,9 @@ export function ReactLogo({ className = "w-5 h-5" }) {
 export function FlaskLogo({ className = "w-5 h-5" }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M10 2v7.31L4.69 19.3A2 2 0 0 0 6.44 22h11.12a2 2 0 0 0 1.75-2.7L14 9.31V2" stroke="#000000" className="dark:stroke-[#F5EFEB]" />
-      <path d="M8.5 2h7" stroke="#000000" className="dark:stroke-[#F5EFEB]" />
-      <path d="M6.5 17h11" stroke="#A8875A" strokeWidth="2.5" />
+      <path d="M10 2v7.31L4.69 19.3A2 2 0 0 0 6.44 22h11.12a2 2 0 0 0 1.75-2.7L14 9.31V2" stroke="#000000" className="dark:stroke-[#F1EEEB]" />
+      <path d="M8.5 2h7" stroke="#000000" className="dark:stroke-[#F1EEEB]" />
+      <path d="M6.5 17h11" stroke="#C68B96" strokeWidth="2.5" />
     </svg>
   );
 }
@@ -193,10 +193,10 @@ export function PowerPointLogo({ className = "w-5 h-5" }) {
 export function DSALogo({ className = "w-5 h-5" }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <circle cx="12" cy="5" r="2.5" fill="#A8875A" fillOpacity="0.25" stroke="#A8875A" />
-      <circle cx="6" cy="18" r="2.5" fill="#A8875A" fillOpacity="0.25" stroke="#A8875A" />
-      <circle cx="18" cy="18" r="2.5" fill="#A8875A" fillOpacity="0.25" stroke="#A8875A" />
-      <path d="M10.5 7.2L7.5 15.5M13.5 7.2l3 8.3" stroke="#A8875A" strokeWidth="1.75" />
+      <circle cx="12" cy="5" r="2.5" fill="#C68B96" fillOpacity="0.25" stroke="#C68B96" />
+      <circle cx="6" cy="18" r="2.5" fill="#C68B96" fillOpacity="0.25" stroke="#C68B96" />
+      <circle cx="18" cy="18" r="2.5" fill="#C68B96" fillOpacity="0.25" stroke="#C68B96" />
+      <path d="M10.5 7.2L7.5 15.5M13.5 7.2l3 8.3" stroke="#C68B96" strokeWidth="1.75" />
     </svg>
   );
 }
@@ -204,9 +204,9 @@ export function DSALogo({ className = "w-5 h-5" }) {
 export function OOPLogo({ className = "w-5 h-5" }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="#C4A67B" fill="#C4A67B" fillOpacity="0.15" />
-      <polyline points="3.27 6.96 12 12.01 20.73 6.96" stroke="#C4A67B" />
-      <line x1="12" y1="22.08" x2="12" y2="12" stroke="#C4A67B" />
+      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="#C68B96" fill="#C68B96" fillOpacity="0.15" />
+      <polyline points="3.27 6.96 12 12.01 20.73 6.96" stroke="#C68B96" />
+      <line x1="12" y1="22.08" x2="12" y2="12" stroke="#C68B96" />
     </svg>
   );
 }
@@ -214,10 +214,10 @@ export function OOPLogo({ className = "w-5 h-5" }) {
 export function RestApiLogo({ className = "w-5 h-5" }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <circle cx="6" cy="12" r="3" fill="#A8875A" fillOpacity="0.2" stroke="#A8875A" />
-      <circle cx="18" cy="6" r="3" fill="#A8875A" fillOpacity="0.2" stroke="#A8875A" />
-      <circle cx="18" cy="18" r="3" fill="#A8875A" fillOpacity="0.2" stroke="#A8875A" />
-      <path d="M8.7 10.7l6.6-3.4M8.7 13.3l6.6 3.4" stroke="#A8875A" strokeWidth="1.75" />
+      <circle cx="6" cy="12" r="3" fill="#C68B96" fillOpacity="0.2" stroke="#C68B96" />
+      <circle cx="18" cy="6" r="3" fill="#C68B96" fillOpacity="0.2" stroke="#C68B96" />
+      <circle cx="18" cy="18" r="3" fill="#C68B96" fillOpacity="0.2" stroke="#C68B96" />
+      <path d="M8.7 10.7l6.6-3.4M8.7 13.3l6.6 3.4" stroke="#C68B96" strokeWidth="1.75" />
     </svg>
   );
 }
@@ -297,8 +297,8 @@ export function LangChainLogo({ className = "w-5 h-5" }) {
 export function AILogo({ className = "w-5 h-5" }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none">
-      <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z" fill="#A8875A" fillOpacity="0.25" stroke="#A8875A" strokeWidth="1.6" strokeLinejoin="round" />
-      <circle cx="18.5" cy="17.5" r="2" fill="#C4A67B" />
+      <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z" fill="#C68B96" fillOpacity="0.25" stroke="#C68B96" strokeWidth="1.6" strokeLinejoin="round" />
+      <circle cx="18.5" cy="17.5" r="2" fill="#C68B96" />
     </svg>
   );
 }

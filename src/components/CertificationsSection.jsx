@@ -48,7 +48,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
 
   return (
     <div
-      className="fixed inset-0 z-[70] flex items-center justify-center p-3 sm:p-6 md:p-8 bg-[#292522]/95 dark:bg-[#0E0C0B]/95 backdrop-blur-xl transition-all duration-300 select-none"
+      className="fixed inset-0 z-[70] flex items-center justify-center p-3 sm:p-6 md:p-8 bg-[#302B2D]/95 dark:bg-[#18181B]/95 backdrop-blur-xl transition-all duration-300 select-none"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -60,14 +60,14 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
         onClick={(e) => e.stopPropagation()}
       >
         {currentIndex !== -1 && (
-          <span className="text-xs font-bold text-[#DED3C5] px-3 py-1.5 rounded-full bg-[#FFFCF7]/10 border border-[#DED3C5]/20">
+          <span className="text-xs font-bold text-[#E2D9D2] px-3 py-1.5 rounded-full bg-[#242428]/10 border border-[#34343A]/20">
             {currentIndex + 1} / {certList.length}
           </span>
         )}
 
         <button
           onClick={() => setIsZoomed((prev) => !prev)}
-          className="p-2.5 sm:p-3 rounded-full bg-[#FFFCF7]/10 hover:bg-[#FFFCF7]/20 text-[#F7F3ED] border border-[#DED3C5]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#A8875A] cursor-pointer"
+          className="p-2.5 sm:p-3 rounded-full bg-[#242428]/10 hover:bg-[#242428]/20 text-[#F1EEEB] border border-[#34343A]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#C68B96] cursor-pointer"
           aria-label={isZoomed ? "Zoom Out" : "Zoom In"}
           title={isZoomed ? "Zoom Out" : "Zoom In"}
         >
@@ -76,7 +76,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
 
         <button
           onClick={onClose}
-          className="p-2.5 sm:p-3 rounded-full bg-[#FFFCF7]/10 hover:bg-[#FFFCF7]/20 text-[#F7F3ED] border border-[#DED3C5]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#A8875A] cursor-pointer"
+          className="p-2.5 sm:p-3 rounded-full bg-[#242428]/10 hover:bg-[#242428]/20 text-[#F1EEEB] border border-[#34343A]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#C68B96] cursor-pointer"
           aria-label="Close Preview (Esc)"
           title="Close Preview (Esc)"
         >
@@ -90,7 +90,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
           e.stopPropagation();
           onNavigate(-1);
         }}
-        className="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 z-20 p-2.5 sm:p-3.5 rounded-full bg-[#FFFCF7]/10 hover:bg-[#FFFCF7]/25 text-[#F7F3ED] border border-[#DED3C5]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#A8875A] cursor-pointer"
+        className="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 z-20 p-2.5 sm:p-3.5 rounded-full bg-[#242428]/10 hover:bg-[#242428]/25 text-[#F1EEEB] border border-[#34343A]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#C68B96] cursor-pointer"
         aria-label="Previous Certificate"
         title="Previous Certificate (Left Arrow)"
       >
@@ -103,7 +103,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
           e.stopPropagation();
           onNavigate(1);
         }}
-        className="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 z-20 p-2.5 sm:p-3.5 rounded-full bg-[#FFFCF7]/10 hover:bg-[#FFFCF7]/25 text-[#F7F3ED] border border-[#DED3C5]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#A8875A] cursor-pointer"
+        className="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 z-20 p-2.5 sm:p-3.5 rounded-full bg-[#242428]/10 hover:bg-[#242428]/25 text-[#F1EEEB] border border-[#34343A]/20 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#C68B96] cursor-pointer"
         aria-label="Next Certificate"
         title="Next Certificate (Right Arrow)"
       >
@@ -116,7 +116,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
         onClick={(e) => e.stopPropagation()}
       >
         <div
-          className={`relative rounded-xl overflow-hidden border border-[#DED3C5]/30 shadow-2xl bg-[#1C1917] transition-transform duration-300 ${
+          className={`relative rounded-xl overflow-hidden border border-[#34343A]/30 shadow-2xl bg-[#242428] transition-transform duration-300 ${
             isZoomed ? 'scale-125 cursor-zoom-out' : 'cursor-zoom-in'
           }`}
           onClick={() => setIsZoomed((prev) => !prev)}
@@ -130,10 +130,10 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
 
         {/* Caption */}
         <div className="mt-4 text-center px-4">
-          <h4 className="text-base sm:text-lg font-bold text-[#F7F3ED] tracking-tight">
+          <h4 className="text-base sm:text-lg font-bold text-[#F1EEEB] tracking-tight">
             {cert.title}
           </h4>
-          <p className="text-xs sm:text-sm text-[#DED3C5] font-normal mt-0.5">
+          <p className="text-xs sm:text-sm text-[#E2D9D2] font-normal mt-0.5">
             {cert.issuer} • Issued {cert.date}
           </p>
         </div>
@@ -183,30 +183,13 @@ export default function CertificationsSection() {
     <section
       id="certifications"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 py-24 sm:py-32 lg:py-36 bg-[#F7F3ED] dark:bg-[#141210] text-[#292522] dark:text-[#F5EFEB] overflow-hidden transition-colors duration-300"
+      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#18181B] dark:bg-[#18181B] text-[#F1EEEB] dark:text-[#F1EEEB] overflow-hidden transition-colors duration-300"
       role="region"
       aria-label="Verified Certifications"
     >
       {/* Subtle Top Section Transition Divider */}
       <div className="section-divider absolute top-0 left-0 right-0" />
-
-      {/* Atmospheric light sources */}
-      <div
-        className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full blur-[170px] pointer-events-none dark:opacity-25"
-        style={{
-          background: 'radial-gradient(circle, rgba(168, 135, 90, 0.08) 0%, rgba(237, 228, 216, 0.40) 50%, transparent 80%)',
-        }}
-        aria-hidden="true"
-      />
-      <div
-        className="absolute bottom-1/4 right-1/4 w-[480px] h-[480px] rounded-full blur-[160px] pointer-events-none dark:opacity-25"
-        style={{
-          background: 'radial-gradient(circle, rgba(196, 166, 123, 0.06) 0%, rgba(247, 243, 237, 0.45) 50%, transparent 75%)',
-        }}
-        aria-hidden="true"
-      />
-
-      <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
+<div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
         {/* Section Header: Single Main Heading (28-32px, semibold) */}
         <div
@@ -217,7 +200,7 @@ export default function CertificationsSection() {
             transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
           }}
         >
-          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB]">
             Certifications
           </h2>
         </div>
@@ -231,7 +214,7 @@ export default function CertificationsSection() {
             return (
               <div
                 key={cert.title}
-                className="p-6 sm:p-7 rounded-[22px] bg-[#FFFCF7] dark:bg-[#24201D] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] hover:-translate-y-1 hover:shadow-[0_12px_32px_-4px_rgba(41,37,34,0.1)] dark:hover:shadow-[0_12px_32px_-4px_rgba(0,0,0,0.45)] transition-all duration-250 flex flex-col justify-between group"
+                className="p-6 sm:p-7 rounded-[22px] bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] hover:-translate-y-1 hover:shadow-[0_12px_32px_-4px_rgba(41,37,34,0.1)] dark:hover:shadow-[0_12px_32px_-4px_rgba(0,0,0,0.45)] transition-all duration-250 flex flex-col justify-between group"
                 style={{
                   transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
                   transitionDelay: `${staggerDelay}ms`,
@@ -243,35 +226,35 @@ export default function CertificationsSection() {
                   {/* Top Bar: Icon + Platform/Org + Completion Date */}
                   <div className="flex items-center justify-between gap-3 mb-4">
                     <div className="flex items-center gap-3">
-                      <div className="w-9 h-9 rounded-xl bg-[#EDE4D8] dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] flex items-center justify-center text-[#A8875A] dark:text-[#C4A67B] shadow-2xs group-hover:scale-105 transition-transform duration-250">
+                      <div className="w-9 h-9 rounded-xl bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] flex items-center justify-center text-[#C68B96] dark:text-[#C68B96] shadow-2xs group-hover:scale-105 transition-transform duration-250">
                         <IconComponent className="w-4 h-4" />
                       </div>
                       <div>
-                        <span className="text-xs font-bold text-[#A8875A] dark:text-[#C4A67B] uppercase tracking-wider block">
+                        <span className="text-xs font-bold text-[#C68B96] dark:text-[#C68B96] uppercase tracking-wider block">
                           {cert.issuer}
                         </span>
-                        <span className="text-[11px] text-[#7D736A] dark:text-[#9E9389] font-sans">
+                        <span className="text-[11px] text-[#BDB8BC] dark:text-[#BDB8BC] font-sans">
                           {cert.issuerType || 'Platform'}
                         </span>
                       </div>
                     </div>
 
                     {/* Date Pill */}
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDE4D8]/80 dark:bg-[#1C1917] border border-[#DED3C5] dark:border-[#38332E] text-xs text-[#292522] dark:text-[#F5EFEB] shadow-2xs whitespace-nowrap">
-                      <Calendar className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
+                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#242428]/80 dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] text-xs text-[#F1EEEB] dark:text-[#F1EEEB] shadow-2xs whitespace-nowrap">
+                      <Calendar className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96]" />
                       <span className="font-semibold">{cert.date}</span>
                     </div>
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-lg sm:text-xl font-bold text-[#292522] dark:text-[#F5EFEB] tracking-tight leading-snug group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-250">
+                  <h3 className="text-lg sm:text-xl font-bold text-[#F1EEEB] dark:text-[#F1EEEB] tracking-tight leading-snug group-hover:text-[#C68B96] dark:group-hover:text-[#C68B96] transition-colors duration-250">
                     {cert.title}
                   </h3>
 
                   {/* Compact Certificate Thumbnail if available */}
                   {cert.image && (
                     <div
-                      className="mt-4 relative group/img cursor-pointer rounded-xl overflow-hidden border border-[#DED3C5] dark:border-[#38332E] bg-[#EDE4D8]/30 dark:bg-[#1C1917]/60 aspect-[16/9] max-h-44 flex items-center justify-center transition-all duration-300 group-hover/img:border-[#A8875A] dark:group-hover/img:border-[#C4A67B] shadow-2xs"
+                      className="mt-4 relative group/img cursor-pointer rounded-xl overflow-hidden border border-[#34343A] dark:border-[#34343A] bg-[#242428]/30 dark:bg-[#242428]/60 aspect-[16/9] max-h-44 flex items-center justify-center transition-all duration-300 group-hover/img:border-[#C68B96] dark:group-hover/img:border-[#C68B96] shadow-2xs"
                       onClick={() => setActiveCertificate(cert)}
                       role="button"
                       tabIndex={0}
@@ -290,9 +273,9 @@ export default function CertificationsSection() {
                         loading="lazy"
                       />
                       {/* Hover Overlay */}
-                      <div className="absolute inset-0 bg-[#292522]/35 dark:bg-[#141210]/45 backdrop-blur-[2px] opacity-0 group-hover/img:opacity-100 transition-opacity duration-250 flex items-center justify-center">
-                        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFFCF7] dark:bg-[#24201D] text-[#292522] dark:text-[#F5EFEB] text-xs font-semibold shadow-lg border border-[#DED3C5] dark:border-[#38332E]">
-                          <Maximize2 className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
+                      <div className="absolute inset-0 bg-[#18181B]/45 opacity-0 group-hover/img:opacity-100 transition-opacity duration-200 flex items-center justify-center">
+                        <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#242428] dark:bg-[#242428] text-[#F1EEEB] dark:text-[#F1EEEB] text-xs font-semibold shadow-lg border border-[#34343A] dark:border-[#34343A]">
+                          <Maximize2 className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96]" />
                           <span>View Certificate</span>
                         </span>
                       </div>
@@ -301,12 +284,12 @@ export default function CertificationsSection() {
                 </div>
 
                 {/* Footer Details: Verified Pill & Link */}
-                <div className="mt-5 pt-3.5 border-t border-[#DED3C5] dark:border-[#38332E] flex items-center justify-between text-xs">
-                  <span className="text-[#7D736A] dark:text-[#9E9389]">
-                    {cert.issuerType === 'Organization' ? 'Organization' : 'Platform'}: <strong className="font-semibold text-[#292522] dark:text-[#F5EFEB]">{cert.issuer}</strong>
+                <div className="mt-5 pt-3.5 border-t border-[#34343A] dark:border-[#34343A] flex items-center justify-between text-xs">
+                  <span className="text-[#BDB8BC] dark:text-[#BDB8BC]">
+                    {cert.issuerType === 'Organization' ? 'Organization' : 'Platform'}: <strong className="font-semibold text-[#F1EEEB] dark:text-[#F1EEEB]">{cert.issuer}</strong>
                   </span>
                   
-                  <div className="inline-flex items-center gap-1.5 text-[#A8875A] dark:text-[#C4A67B] font-medium">
+                  <div className="inline-flex items-center gap-1.5 text-[#C68B96] dark:text-[#C68B96] font-medium">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                     <span>Verified</span>
                   </div>
@@ -321,11 +304,11 @@ export default function CertificationsSection() {
           <div className="mt-12 text-center">
             <button
               onClick={() => setShowAll((prev) => !prev)}
-              className="btn-hover-effect inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-xs font-bold tracking-[0.16em] uppercase text-[#292522] dark:text-[#F5EFEB] bg-[#FFFCF7] dark:bg-[#24201D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] shadow-sm transition-all duration-200 cursor-pointer"
+              className="btn-hover-effect inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-xs font-bold tracking-[0.16em] uppercase text-[#F1EEEB] dark:text-[#F1EEEB] bg-[#242428] dark:bg-[#242428] hover:bg-[#242428] dark:hover:bg-[#2C2C32] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] shadow-sm transition-all duration-200 cursor-pointer"
               aria-expanded={showAll}
             >
               <span>{showAll ? 'Show Fewer Certifications' : `View All Certifications (${certificationsData.length})`}</span>
-              {showAll ? <ChevronUp className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" /> : <ChevronDown className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />}
+              {showAll ? <ChevronUp className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" /> : <ChevronDown className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />}
             </button>
           </div>
         )}

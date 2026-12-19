@@ -28,30 +28,30 @@ function ProjectDetailModal({ project, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-[80] flex items-center justify-center p-4 sm:p-6 md:p-10 bg-[#141210]/80 backdrop-blur-md transition-all duration-300 animate-in fade-in"
+      className="fixed inset-0 z-[80] flex items-center justify-center p-4 sm:p-6 md:p-10 bg-[#18181B]/80 backdrop-blur-md transition-all duration-300 animate-in fade-in"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-label={`${project.title} Details`}
     >
       <div
-        className="relative w-full max-w-4xl max-h-[90vh] bg-[#FFFCF7] dark:bg-[#1E1B18] text-[#292522] dark:text-[#F5EFEB] rounded-[28px] border border-[#DED3C5] dark:border-[#38332E] shadow-2xl flex flex-col overflow-hidden font-sans"
+        className="relative w-full max-w-4xl max-h-[90vh] bg-[#242428] dark:bg-[#1E1B18] text-[#F1EEEB] dark:text-[#F1EEEB] rounded-[28px] border border-[#34343A] dark:border-[#34343A] shadow-2xl flex flex-col overflow-hidden font-sans"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header Bar with Close Button */}
-        <div className="flex items-center justify-between px-6 sm:px-8 py-5 border-b border-[#DED3C5] dark:border-[#38332E] bg-[#EDE4D8]/40 dark:bg-[#181513]">
+        <div className="flex items-center justify-between px-6 sm:px-8 py-5 border-b border-[#34343A] dark:border-[#34343A] bg-[#242428]/40 dark:bg-[#181513]">
           <div className="flex items-center gap-3">
-            <span className="text-xs font-bold text-[#A8875A] dark:text-[#C4A67B] uppercase tracking-[0.2em] px-3 py-1 rounded-full bg-[#EDE4D8] dark:bg-[#25211D] border border-[#DED3C5] dark:border-[#38332E]">
+            <span className="text-xs font-bold text-[#C68B96] dark:text-[#C68B96] uppercase tracking-[0.2em] px-3 py-1 rounded-full bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A]">
               PROJECT {project.number}
             </span>
-            <span className="text-xs text-[#7D736A] dark:text-[#9E9389] uppercase tracking-wider hidden sm:inline">
+            <span className="text-xs text-[#BDB8BC] dark:text-[#BDB8BC] uppercase tracking-wider hidden sm:inline">
               {project.subtitle}
             </span>
           </div>
 
           <button
             onClick={onClose}
-            className="p-2.5 rounded-full text-[#5F5750] dark:text-[#D1C8C0] hover:text-[#292522] dark:hover:text-[#F5EFEB] hover:bg-[#EDE4D8] dark:hover:bg-[#2A2622] transition-colors focus:outline-none focus:ring-2 focus:ring-[#A8875A] cursor-pointer"
+            className="p-2.5 rounded-full text-[#BDB8BC] dark:text-[#BDB8BC] hover:text-[#F1EEEB] dark:hover:text-[#F1EEEB] hover:bg-[#242428] dark:hover:bg-[#2A2622] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C68B96] cursor-pointer"
             aria-label="Close Project Details (Esc)"
             title="Close (Esc)"
           >
@@ -63,7 +63,7 @@ function ProjectDetailModal({ project, onClose }) {
         <div className="overflow-y-auto p-6 sm:p-8 md:p-10 space-y-8">
           {/* Main Visual Screenshot */}
           {primaryImage && (
-            <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border border-[#DED3C5] dark:border-[#38332E] bg-[#EDE4D8]/20 dark:bg-[#141210] shadow-md group">
+            <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border border-[#34343A] dark:border-[#34343A] bg-[#242428]/20 dark:bg-[#18181B] shadow-md group">
               <img
                 src={primaryImage}
                 alt={`${project.title} Interface Screenshot`}
@@ -75,18 +75,18 @@ function ProjectDetailModal({ project, onClose }) {
           {/* Title & Metadata */}
           <div>
             <div className="flex flex-wrap items-center gap-3 mb-2">
-              <span className="text-xs tracking-[0.18em] uppercase text-[#7D736A] dark:text-[#9E9389] font-medium sm:hidden">
+              <span className="text-xs tracking-[0.18em] uppercase text-[#BDB8BC] dark:text-[#BDB8BC] font-medium sm:hidden">
                 {project.subtitle}
               </span>
               {project.stat && (
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EDE4D8] dark:bg-[#25211D] border border-[#DED3C5] dark:border-[#38332E] text-xs text-[#A8875A] dark:text-[#C4A67B] font-medium">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] text-xs text-[#C68B96] dark:text-[#C68B96] font-medium">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96]" />
                   <span>{project.stat}</span>
                 </div>
               )}
             </div>
 
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-[#292522] dark:text-[#F5EFEB] leading-snug">
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB] leading-snug">
               {project.title}
             </h3>
 
@@ -97,7 +97,7 @@ function ProjectDetailModal({ project, onClose }) {
                   href={project.demoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] hover:text-[#292522] dark:hover:text-[#141210] transition-colors shadow-md cursor-pointer"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#F1EEEB] dark:text-[#18181B] bg-[#302B2D] dark:bg-[#C68B96] hover:bg-[#C68B96] dark:hover:bg-[#D9BD96] hover:text-[#F1EEEB] dark:hover:text-[#18181B] transition-colors shadow-md cursor-pointer"
                 >
                   <span>LIVE DEMO</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -109,11 +109,11 @@ function ProjectDetailModal({ project, onClose }) {
                   href={project.githubUrl || project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8]/80 dark:bg-[#25211D] hover:bg-[#EDE4D8] dark:hover:bg-[#2F2A25] border border-[#DED3C5] dark:border-[#38332E] transition-colors shadow-xs cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs font-bold tracking-[0.14em] uppercase text-[#F1EEEB] dark:text-[#F1EEEB] bg-[#242428]/80 dark:bg-[#242428] hover:bg-[#242428] dark:hover:bg-[#2F2A25] border border-[#34343A] dark:border-[#34343A] transition-colors shadow-xs cursor-pointer"
                 >
-                  <GithubIcon className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B]" />
+                  <GithubIcon className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96]" />
                   <span>GITHUB REPO</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
+                  <ArrowUpRight className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96]" />
                 </a>
               )}
             </div>
@@ -121,24 +121,24 @@ function ProjectDetailModal({ project, onClose }) {
 
           {/* Description */}
           <div className="space-y-3">
-            <h4 className="text-xs tracking-[0.2em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
+            <h4 className="text-xs tracking-[0.2em] uppercase text-[#C68B96] dark:text-[#C68B96] font-bold">
               OVERVIEW
             </h4>
-            <p className="text-base sm:text-lg text-[#5F5750] dark:text-[#D1C8C0] font-normal leading-relaxed">
+            <p className="text-base sm:text-lg text-[#BDB8BC] dark:text-[#BDB8BC] font-normal leading-relaxed">
               {project.description}
             </p>
           </div>
 
           {/* Features and Engineering Highlights */}
           {project.details && project.details.length > 0 && (
-            <div className="space-y-4 pt-4 border-t border-[#DED3C5] dark:border-[#38332E]">
-              <h4 className="text-xs tracking-[0.2em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
+            <div className="space-y-4 pt-4 border-t border-[#34343A] dark:border-[#34343A]">
+              <h4 className="text-xs tracking-[0.2em] uppercase text-[#C68B96] dark:text-[#C68B96] font-bold">
                 KEY FEATURES & TECHNICAL IMPLEMENTATION
               </h4>
               <div className="space-y-3">
                 {project.details.map((detail, idx) => (
-                  <div key={idx} className="flex items-start gap-3.5 text-sm sm:text-base text-[#5F5750] dark:text-[#D1C8C0] leading-relaxed">
-                    <CheckCircle2 className="w-4 h-4 text-[#A8875A] dark:text-[#C4A67B] mt-1 flex-shrink-0" />
+                  <div key={idx} className="flex items-start gap-3.5 text-sm sm:text-base text-[#BDB8BC] dark:text-[#BDB8BC] leading-relaxed">
+                    <CheckCircle2 className="w-4 h-4 text-[#C68B96] dark:text-[#C68B96] mt-1 flex-shrink-0" />
                     <span>{detail}</span>
                   </div>
                 ))}
@@ -148,15 +148,15 @@ function ProjectDetailModal({ project, onClose }) {
 
           {/* Full Tech Stack */}
           {project.tech && project.tech.length > 0 && (
-            <div className="space-y-3 pt-4 border-t border-[#DED3C5] dark:border-[#38332E]">
-              <h4 className="text-xs tracking-[0.2em] uppercase text-[#A8875A] dark:text-[#C4A67B] font-bold">
+            <div className="space-y-3 pt-4 border-t border-[#34343A] dark:border-[#34343A]">
+              <h4 className="text-xs tracking-[0.2em] uppercase text-[#C68B96] dark:text-[#C68B96] font-bold">
                 TECHNOLOGY STACK
               </h4>
               <div className="flex flex-wrap gap-2">
                 {project.tech.map((t) => (
                   <span
                     key={t}
-                    className="px-3.5 py-1.5 text-xs text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8]/80 dark:bg-[#25211D] border border-[#DED3C5] dark:border-[#38332E] rounded-lg"
+                    className="px-3.5 py-1.5 text-xs text-[#F1EEEB] dark:text-[#F1EEEB] bg-[#242428]/80 dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] rounded-lg"
                   >
                     {t}
                   </span>
@@ -178,10 +178,10 @@ function ProjectCard({ project, onSelectProject }) {
   const primaryImage = hasImages ? project.images[0] : null;
 
   return (
-    <div className="group rounded-[24px] bg-[#FFFCF7] dark:bg-[#1E1B18] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] card-hover-subtle transition-all duration-300 shadow-[0_8px_30px_-6px_rgba(41,37,34,0.06)] dark:shadow-[0_8px_30px_-6px_rgba(0,0,0,0.35)] flex flex-col overflow-hidden h-full">
+    <div className="group rounded-[24px] bg-[#242428] dark:bg-[#1E1B18] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] card-hover-subtle transition-all duration-300 shadow-[0_8px_30px_-6px_rgba(41,37,34,0.06)] dark:shadow-[0_8px_30px_-6px_rgba(0,0,0,0.35)] flex flex-col overflow-hidden h-full">
       {/* Screenshot Container with Subtle Zoom & Custom Cursor Indicator */}
       <div
-        className="relative w-full aspect-[16/10] overflow-hidden bg-[#EDE4D8]/40 dark:bg-[#141210] border-b border-[#DED3C5] dark:border-[#38332E] cursor-pointer"
+        className="relative w-full aspect-[16/10] overflow-hidden bg-[#242428]/40 dark:bg-[#18181B] border-b border-[#34343A] dark:border-[#34343A] cursor-pointer"
         data-cursor="view-project"
         onClick={() => onSelectProject(project)}
       >
@@ -190,28 +190,30 @@ function ProjectCard({ project, onSelectProject }) {
             <img
               src={primaryImage}
               alt={`${project.title} Preview`}
+              loading="lazy"
+              decoding="async"
               onLoad={() => setImgLoaded(true)}
               onError={() => setImgError(true)}
-              className={`w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.04] ${
+              className={`w-full h-full object-cover object-top transition-transform duration-300 ease-out group-hover:scale-[1.03] ${
                 imgLoaded ? 'opacity-100' : 'opacity-0'
               }`}
             />
             {/* Hover overlay hint */}
-            <div className="absolute inset-0 bg-[#292522]/40 dark:bg-[#141210]/50 opacity-0 group-hover:opacity-100 transition-opacity duration-250 flex items-center justify-center pointer-events-none">
-              <span className="px-4 py-2 rounded-xl bg-[#FFFCF7]/95 dark:bg-[#24201D]/95 text-[#292522] dark:text-[#F5EFEB] text-xs font-bold tracking-wider flex items-center gap-2 shadow-lg">
-                <Maximize2 className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B]" />
+            <div className="absolute inset-0 bg-[#302B2D]/40 dark:bg-[#18181B]/50 opacity-0 group-hover:opacity-100 transition-opacity duration-250 flex items-center justify-center pointer-events-none">
+              <span className="px-4 py-2 rounded-xl bg-[#242428]/95 dark:bg-[#242428]/95 text-[#F1EEEB] dark:text-[#F1EEEB] text-xs font-bold tracking-wider flex items-center gap-2 shadow-lg">
+                <Maximize2 className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96]" />
                 VIEW DETAILS
               </span>
             </div>
           </>
         ) : (
-          <div className="w-full h-full flex items-center justify-center text-xs text-[#7D736A] dark:text-[#9E9389]">
+          <div className="w-full h-full flex items-center justify-center text-xs text-[#BDB8BC] dark:text-[#BDB8BC]">
             {project.title}
           </div>
         )}
 
         {/* Project Number Pill */}
-        <div className="absolute top-4 left-4 z-10 px-3 py-1 rounded-full bg-[#FFFCF7]/90 dark:bg-[#24201D]/90 backdrop-blur-md border border-[#DED3C5] dark:border-[#38332E] text-[11px] font-bold text-[#A8875A] dark:text-[#C4A67B] shadow-xs">
+        <div className="absolute top-4 left-4 z-10 px-3 py-1 rounded-full bg-[#242428]/90 dark:bg-[#242428]/90 backdrop-blur-md border border-[#34343A] dark:border-[#34343A] text-[11px] font-bold text-[#C68B96] dark:text-[#C68B96] shadow-xs">
           {project.number}
         </div>
       </div>
@@ -220,20 +222,20 @@ function ProjectCard({ project, onSelectProject }) {
       <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between space-y-5">
         <div className="space-y-2.5">
           {/* Subtitle */}
-          <div className="text-[11px] tracking-[0.16em] uppercase text-[#7D736A] dark:text-[#9E9389] font-medium">
+          <div className="text-[11px] tracking-[0.16em] uppercase text-[#BDB8BC] dark:text-[#BDB8BC] font-medium">
             {project.subtitle}
           </div>
 
           {/* Title: 22-24px, semibold */}
           <h3
             onClick={() => onSelectProject(project)}
-            className="text-[21px] sm:text-[23px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB] leading-snug cursor-pointer group-hover:text-[#A8875A] dark:group-hover:text-[#C4A67B] transition-colors duration-200"
+            className="text-[21px] sm:text-[23px] font-semibold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB] leading-snug cursor-pointer group-hover:text-[#C68B96] dark:group-hover:text-[#C68B96] transition-colors duration-200"
           >
             {project.title}
           </h3>
 
           {/* Short 1-2 line description: 17px */}
-          <p className="text-[16px] sm:text-[17px] text-[#5F5750] dark:text-[#D1C8C0] leading-relaxed line-clamp-2">
+          <p className="text-[16px] sm:text-[17px] text-[#BDB8BC] dark:text-[#BDB8BC] leading-relaxed line-clamp-2">
             {project.description}
           </p>
 
@@ -242,13 +244,13 @@ function ProjectCard({ project, onSelectProject }) {
             {project.tech.slice(0, 4).map((t) => (
               <span
                 key={t}
-                className="px-2.5 py-1 text-[11px] text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8]/70 dark:bg-[#25211D] border border-[#DED3C5] dark:border-[#38332E] rounded-md"
+                className="px-2.5 py-1 text-[11px] text-[#F1EEEB] dark:text-[#F1EEEB] bg-[#242428]/70 dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] rounded-md"
               >
                 {t}
               </span>
             ))}
             {project.tech.length > 4 && (
-              <span className="px-2 py-1 text-[11px] text-[#7D736A] dark:text-[#9E9389]">
+              <span className="px-2 py-1 text-[11px] text-[#BDB8BC] dark:text-[#BDB8BC]">
                 +{project.tech.length - 4} more
               </span>
             )}
@@ -256,18 +258,17 @@ function ProjectCard({ project, onSelectProject }) {
         </div>
 
         {/* Action Buttons Row */}
-        <div className="pt-4 border-t border-[#DED3C5]/60 dark:border-[#38332E]/60 flex flex-wrap items-center gap-2.5">
+        <div className="pt-4 border-t border-[#34343A]/60 dark:border-[#34343A]/60 flex flex-wrap items-center gap-2.5">
           {/* GitHub button */}
           {(project.githubUrl || project.github) && (
             <a
               href={project.githubUrl || project.github}
               target="_blank"
               rel="noopener noreferrer"
-              data-magnetic="true"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase text-[#292522] dark:text-[#F5EFEB] bg-[#EDE4D8]/80 dark:bg-[#25211D] hover:bg-[#EDE4D8] dark:hover:bg-[#2D2824] border border-[#DED3C5] dark:border-[#38332E] hover:border-[#A8875A] dark:hover:border-[#C4A67B] transition-all duration-200 hover:-translate-y-0.5 shadow-2xs group/btn"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase text-[#F1EEEB] dark:text-[#F1EEEB] bg-[#242428]/80 dark:bg-[#242428] hover:bg-[#242428] dark:hover:bg-[#2C2C32] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 shadow-2xs group/btn"
               aria-label={`View ${project.title} on GitHub`}
             >
-              <GithubIcon className="w-3.5 h-3.5 text-[#A8875A] dark:text-[#C4A67B] transition-colors group-hover/btn:text-[#24292E] dark:group-hover/btn:text-[#F0F6FC]" />
+              <GithubIcon className="w-3.5 h-3.5 text-[#C68B96] dark:text-[#C68B96] transition-colors group-hover/btn:text-[#24292E] dark:group-hover/btn:text-[#F0F6FC]" />
               <span>GitHub</span>
             </a>
           )}
@@ -278,8 +279,7 @@ function ProjectCard({ project, onSelectProject }) {
               href={project.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              data-magnetic="true"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase text-[#F7F3ED] dark:text-[#141210] bg-[#292522] dark:bg-[#C4A67B] hover:bg-[#A8875A] dark:hover:bg-[#D8BC93] hover:text-[#292522] dark:hover:text-[#141210] border border-[#292522] dark:border-[#C4A67B] transition-all duration-200 hover:-translate-y-0.5 shadow-xs group/demo"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase text-[#F1EEEB] dark:text-[#18181B] bg-[#302B2D] dark:bg-[#C68B96] hover:bg-[#C68B96] dark:hover:bg-[#D9BD96] hover:text-[#F1EEEB] dark:hover:text-[#18181B] border border-[#302B2D] dark:border-[#C68B96] transition-all duration-200 hover:-translate-y-0.5 shadow-xs group/demo"
               aria-label={`Open live demo of ${project.title}`}
             >
               <span>Live Demo</span>
@@ -290,8 +290,7 @@ function ProjectCard({ project, onSelectProject }) {
           {/* View Details button */}
           <button
             onClick={() => onSelectProject(project)}
-            data-magnetic="true"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase text-[#A8875A] dark:text-[#C4A67B] bg-transparent hover:bg-[#EDE4D8]/50 dark:hover:bg-[#25211D] border border-transparent hover:border-[#DED3C5] dark:hover:border-[#38332E] transition-all duration-200 hover:-translate-y-0.5 ml-auto cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase text-[#C68B96] dark:text-[#C68B96] bg-transparent hover:bg-[#242428]/50 dark:hover:bg-[#242428] border border-transparent hover:border-[#34343A] dark:hover:border-[#34343A] transition-all duration-200 hover:-translate-y-0.5 ml-auto cursor-pointer"
             aria-label={`View full details of ${project.title}`}
           >
             <span>View Details</span>
@@ -310,7 +309,7 @@ export default function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="relative scroll-mt-20 sm:scroll-mt-24 pt-12 sm:pt-16 pb-24 sm:pb-32 lg:pb-36 bg-[#F7F3ED] dark:bg-[#141210] text-[#292522] dark:text-[#F5EFEB] transition-colors duration-300"
+      className="relative scroll-mt-20 sm:scroll-mt-24 pt-12 sm:pt-16 pb-24 sm:pb-32 lg:pb-36 bg-[#242428] dark:bg-[#242428] text-[#F1EEEB] dark:text-[#F1EEEB] transition-colors duration-300"
       role="region"
       aria-label="Selected Engineering Work"
     >
@@ -318,24 +317,7 @@ export default function ProjectsSection() {
       <div id="work" className="absolute -top-24 left-0 pointer-events-none" aria-hidden="true" />
       {/* Subtle Top Section Transition Divider */}
       <div className="section-divider absolute top-0 left-0 right-0" />
-
-      {/* Atmospheric Background Lighting */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-        <div
-          className="absolute top-1/4 right-0 w-[600px] sm:w-[800px] h-[600px] sm:h-[800px] rounded-full blur-[170px] pointer-events-none dark:opacity-25"
-          style={{
-            background: 'radial-gradient(circle, rgba(168, 135, 90, 0.08) 0%, rgba(237, 228, 216, 0.4) 50%, transparent 80%)',
-          }}
-        />
-        <div
-          className="absolute top-2/3 left-0 w-[550px] h-[550px] rounded-full blur-[160px] pointer-events-none dark:opacity-25"
-          style={{
-            background: 'radial-gradient(circle, rgba(196, 166, 123, 0.06) 0%, rgba(247, 243, 237, 0.5) 50%, transparent 75%)',
-          }}
-        />
-      </div>
-
-      {/* Project Details Modal */}
+{/* Project Details Modal */}
       <ProjectDetailModal
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
@@ -345,7 +327,7 @@ export default function ProjectsSection() {
         
         {/* Section Header: Single Main Heading (30-36px, semibold) */}
         <div ref={headerRef} className="mb-10 sm:mb-12">
-          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#292522] dark:text-[#F5EFEB]">
+          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB]">
             Projects
           </h2>
         </div>
