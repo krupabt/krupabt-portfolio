@@ -64,7 +64,11 @@ export const experienceData = [
       "Performed data preprocessing, exploratory data analysis, and KPI analysis.",
       "Developed interactive dashboards to visualize shipment performance, inventory, revenue, and customer insights."
     ],
-    technologies: ["Python", "SQL", "Pandas", "NumPy", "Data Visualization", "KPI Analysis", "EDA"]
+    technologies: ["Python", "SQL", "Pandas", "NumPy", "Data Visualization", "KPI Analysis", "EDA"],
+    projectLink: {
+      label: "TradeSight Export Analytics",
+      url: "https://tradesight-export-analytics.vercel.app"
+    }
   },
   {
     role: "Python Intern",
@@ -78,21 +82,11 @@ export const experienceData = [
       "Implementing JWT authentication, role-based access control, REST APIs, and role-specific dashboards for secure access and efficient issue management.",
       "Developing resolution-assistance features to support software defect handling and improve issue-tracking workflows."
     ],
-    technologies: ["Python", "Flask", "React.js", "PostgreSQL", "JWT", "REST APIs", "NumPy", "Pandas"]
-  },
-  {
-    role: "Python Full Stack Development Intern",
-    company: "Codtech IT Solutions Pvt. Ltd.",
-    period: "Jan 2026 – Apr 2026",
-    location: "Bengaluru, India",
-    type: "Internship",
-    shortDesc: "Engineered a Python-based Expense Tracker application featuring robust CRUD operations, MySQL data pipelines, and automated debugging.",
-    bullets: [
-      "Developed a Python-based Expense Tracker application with CRUD functionality and CSV-based data management.",
-      "Implemented data handling and application logic using Python, SQL, and MySQL to organize and manage structured data.",
-      "Performed testing, debugging, and issue resolution to improve application functionality, reliability, and code quality."
-    ],
-    technologies: ["Python", "SQL", "MySQL", "CRUD", "CSV Data Management", "Debugging"]
+    technologies: ["Python", "Flask", "React.js", "PostgreSQL", "JWT", "REST APIs", "NumPy", "Pandas"],
+    projectLink: {
+      label: "BugFlow",
+      url: "https://bugflow-nu.vercel.app"
+    }
   }
 ];
 

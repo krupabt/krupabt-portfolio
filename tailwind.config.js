@@ -43,13 +43,10 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['"Times New Roman"', 'Times', 'Georgia', 'serif'],
-        display: ['"Times New Roman"', 'Times', 'Georgia', 'serif'],
-        mono: ['"Times New Roman"', 'Times', 'serif'],
-        serif: ['"Times New Roman"', 'Times', 'Georgia', 'serif'],
-        clean: ['"Times New Roman"', 'Times', 'Georgia', 'serif'],
-        manrope: ['"Times New Roman"', 'Times', 'Georgia', 'serif'],
-        inter: ['"Times New Roman"', 'Times', 'Georgia', 'serif'],
+        sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+        serif: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
       boxShadow: {
         'soft': '0 4px 20px -2px rgba(41, 37, 34, 0.05)',

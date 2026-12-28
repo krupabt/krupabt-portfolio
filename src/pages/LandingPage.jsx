@@ -113,7 +113,7 @@ export default function LandingPage() {
 
   return (
     <div
-      className="min-h-screen bg-[#18181B] text-[#F1EEEB] selection:bg-[#C68B96]/25 selection:text-[#F1EEEB] relative overflow-x-hidden"
+      className="min-h-screen bg-[#171316] text-[#F2EAE5] selection:bg-[#754C59]/35 selection:text-[#F2EAE5] relative overflow-x-hidden"
     >
       <LayoutGroup>
         <AnimatePresence mode="wait">
@@ -127,35 +127,29 @@ export default function LandingPage() {
               transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
             >
               <ScrollProgressBar />
-              <CinematicBackground />
               <Header />
 
               <main className="relative">
-                {/* Stage 1: Balanced 50:50 Hero & About Me */}
+                {/* 1. About Me (Warm Ivory) */}
                 <FirstScreenHero />
 
-                {/* Stage 2: Projects */}
-                <ProjectsSection />
+                {/* 2. Technical Skills (Deep Rosewood) */}
+                <SkillsSection />
 
-                {/* Stage 4: Open Source Contributions */}
+                {/* 3. Experience (Warm Ivory) */}
+                <ExperienceSection />
+
+                {/* 4. Work: Projects (Deep Rosewood) & Open Source (Warm Ivory) */}
+                <ProjectsSection />
                 <OpenSourceSection />
 
-                {/* Stage 5: Coordinated Experience & Technical Skills */}
-                <div className="relative">
-                  {/* Subsection 1: Experience */}
-                  <ExperienceSection />
-
-                  {/* Subsection 2: Technical Skills */}
-                  <SkillsSection />
-                </div>
-
-                {/* Stage 6: Education */}
+                {/* 5. Education (Deep Rosewood) */}
                 <EducationSection />
 
-                {/* Stage 7: Certifications */}
+                {/* 6. Credentials: Certifications (Warm Ivory) */}
                 <CertificationsSection />
 
-                {/* Stage 8: Contact Final Scene */}
+                {/* 7. Contact (Deep Rosewood) */}
                 <ContactSection />
               </main>
 

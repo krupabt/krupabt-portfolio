@@ -62,12 +62,6 @@ const skillApplications = {
     {
       projectId: 'deepfake-detection',
       explanation: 'Integrated MySQL for secure media upload processing, logging, and model output queues.'
-    },
-    {
-      title: 'Expense Tracker Application',
-      badge: 'Codtech IT Solutions Internship',
-      targetId: 'experience',
-      explanation: 'Managed structured expense records and CRUD data workflows using MySQL.'
     }
   ],
   PostgreSQL: [
@@ -273,7 +267,7 @@ export default function SkillsSection() {
 
   const getCategoryIcon = (category) => {
     const norm = (category || '').toLowerCase();
-    const iconProps = { className: 'w-4 h-4 text-[#C68B96]', strokeWidth: 1.75 };
+    const iconProps = { className: 'w-4 h-4 text-[#C6A18B]', strokeWidth: 1.75 };
     if (norm.includes('programming')) {
       return <CodeXml {...iconProps} />;
     }
@@ -305,64 +299,67 @@ export default function SkillsSection() {
     <section
       id="skills"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#18181B] dark:bg-[#18181B] text-[#F1EEEB] dark:text-[#F1EEEB] overflow-hidden transition-colors duration-300"
+      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#302027] text-[#F2EAE5] overflow-hidden transition-colors duration-300 border-b border-[#513C46]"
       role="region"
       aria-label="Technical Skills"
     >
-      {/* Subtle Top Section Transition Divider */}
-      <div className="section-divider absolute top-0 left-0 right-0" />
-<div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
-        {/* Subsection Header: Technical Skills (28-32px, semibold) */}
+        {/* Section Header */}
         <div
-          className="mb-10 sm:mb-12"
+          className="mb-10 sm:mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4"
           style={{
-            transition: 'opacity 800ms cubic-bezier(0.22, 1, 0.36, 1), transform 800ms cubic-bezier(0.22, 1, 0.36, 1)',
+            transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
             opacity: isVisible ? 1 : 0,
-            transform: isVisible ? 'translateY(0px)' : 'translateY(25px)',
+            transform: isVisible ? 'translateY(0px)' : 'translateY(20px)',
           }}
         >
-          <h2 className="text-[30px] sm:text-[34px] font-semibold tracking-tight text-[#F1EEEB] dark:text-[#F1EEEB]">
-            Technical Skills
-          </h2>
-          <p className="mt-2 text-sm text-[#BDB8BC]">
-            Click any highlighted skill to explore where I&apos;ve applied it in my projects.
+          <div>
+            <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#C6A18B] block mb-2">
+              02 / Capabilities
+            </span>
+            <h2 className="font-display text-[32px] sm:text-[38px] font-bold tracking-tight text-[#F2EAE5]">
+              Technical Skills
+            </h2>
+          </div>
+          <p className="text-sm text-[#BDAFB4] max-w-md">
+            Click any highlighted skill to explore where I&apos;ve applied it across my projects.
           </p>
         </div>
 
-        {/* Skill Categories Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+        {/* 2-Column Architectural Matrix */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
           {skillsData.map((group, idx) => {
-            const staggerDelay = 100 + idx * 80;
+            const staggerDelay = 60 + idx * 55;
 
             return (
               <div
                 key={group.category}
-                className="p-6 sm:p-7 rounded-[20px] bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] card-hover-subtle transition-all duration-300 shadow-[0_6px_24px_-4px_rgba(41,37,34,0.06)] dark:shadow-[0_6px_24px_-4px_rgba(0,0,0,0.3)] flex flex-col justify-between group"
+                className="p-6 rounded-2xl bg-[#3A2932] border border-[#513C46] hover:border-[#C6A18B] card-hover-subtle transition-all duration-300 flex flex-col justify-between group"
                 style={{
-                  transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
+                  transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1)',
                   transitionDelay: `${staggerDelay}ms`,
                   opacity: isVisible ? 1 : 0,
-                  transform: isVisible ? 'translateY(0px)' : 'translateY(20px)',
+                  transform: isVisible ? 'translateY(0px)' : 'translateY(16px)',
                 }}
               >
                 <div>
                   {/* Category Title & Badge */}
-                  <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#34343A] dark:border-[#34343A]">
-                    <div className="flex items-center gap-2.5">
-                      <div className="p-1.5 rounded-lg bg-[#242428] dark:bg-[#242428] border border-[#34343A] dark:border-[#34343A]">
+                  <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#513C46]">
+                    <div className="flex items-center gap-3">
+                      <div className="p-2 rounded-lg bg-[#171316] border border-[#513C46]">
                         {getCategoryIcon(group.category)}
                       </div>
-                      <h3 className="text-sm font-bold text-[#F1EEEB] dark:text-[#F1EEEB] uppercase tracking-[0.14em]">
+                      <h3 className="font-display text-sm font-semibold text-[#F2EAE5] uppercase tracking-[0.12em]">
                         {group.category}
                       </h3>
                     </div>
-                    <span className="text-[11px] text-[#BDB8BC] dark:text-[#BDB8BC] px-2 py-0.5 rounded-full bg-[#242428]/60 dark:bg-[#242428]">
-                      {group.skills.length}
+                    <span className="text-[11px] font-mono text-[#BDAFB4] px-2.5 py-0.5 rounded-full bg-[#171316] border border-[#513C46]">
+                      0{idx + 1} · {group.skills.length}
                     </span>
                   </div>
 
-                  {/* Skills Grid/Pills with Official Colored Logos */}
+                  {/* Skills Chips */}
                   <div className="flex flex-wrap gap-2.5 pt-1">
                     {group.skills.map((skill) => {
                       const logo = getSkillLogo(skill, "w-4 h-4 flex-shrink-0 transition-transform duration-200 ease-out group-hover/pill:scale-110");
@@ -375,14 +372,14 @@ export default function SkillsSection() {
                             key={skill}
                             type="button"
                             onClick={() => setSelectedSkill(skill)}
-                            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#242428] hover:bg-[#2C2C32] border border-[#34343A] hover:border-[#C68B96] text-xs text-[#F1EEEB] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xs cursor-pointer shadow-2xs group/pill focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#171316] hover:bg-[#302027] border border-[#513C46] hover:border-[#C6A18B] text-xs text-[#F2EAE5] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer group/pill focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                             aria-label={`Explore projects using ${skill}`}
                           >
                             {logo}
-                            <span className="group-hover/pill:text-[#C68B96] transition-colors duration-200">
+                            <span className="group-hover/pill:text-[#C6A18B] transition-colors duration-200">
                               {skill}
                             </span>
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#C68B96]/70 group-hover/pill:bg-[#C68B96] transition-colors duration-200" aria-hidden="true" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#754C59] group-hover/pill:bg-[#C6A18B] transition-colors duration-200" aria-hidden="true" />
                           </button>
                         );
                       }
@@ -390,10 +387,10 @@ export default function SkillsSection() {
                       return (
                         <div
                           key={skill}
-                          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#242428]/80 dark:bg-[#242428] hover:bg-[#242428] dark:hover:bg-[#2C2C32] border border-[#34343A] dark:border-[#34343A] hover:border-[#C68B96] dark:hover:border-[#C68B96] text-xs text-[#F1EEEB] dark:text-[#F1EEEB] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xs cursor-default shadow-2xs group/pill"
+                          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#171316]/75 border border-[#513C46]/80 text-xs text-[#BDAFB4] font-medium transition-colors duration-200 cursor-default group/pill"
                         >
                           {logo}
-                          <span className="group-hover/pill:text-[#C68B96] dark:group-hover/pill:text-[#C68B96] transition-colors duration-200">
+                          <span>
                             {skill}
                           </span>
                         </div>
@@ -411,27 +408,27 @@ export default function SkillsSection() {
       {/* Interactive Skill Explorer Popup */}
       {selectedSkill && skillApplications[selectedSkill] && (
         <div
-          className="fixed inset-0 z-[80] flex items-center justify-center p-4 sm:p-6 bg-[#18181B]/80 backdrop-blur-sm transition-opacity duration-200"
+          className="fixed inset-0 z-[80] flex items-center justify-center p-4 sm:p-6 bg-[#171316]/85 backdrop-blur-sm transition-opacity duration-200"
           onClick={() => setSelectedSkill(null)}
           role="dialog"
           aria-modal="true"
           aria-label={`${selectedSkill} Project Applications`}
         >
           <div
-            className="relative w-full max-w-lg max-h-[85vh] flex flex-col rounded-2xl bg-[#242428] border border-[#34343A] text-[#F1EEEB] shadow-2xl overflow-hidden font-sans transition-all duration-200"
+            className="relative w-full max-w-lg max-h-[85vh] flex flex-col rounded-2xl bg-[#3A2932] border border-[#513C46] text-[#F2EAE5] shadow-2xl overflow-hidden font-sans transition-all duration-200"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Popup Header */}
-            <div className="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-[#34343A] bg-[#1E1E22]">
+            <div className="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-[#513C46] bg-[#302027]">
               <div className="flex items-center gap-3 min-w-0">
-                <div className="p-2 rounded-xl bg-[#242428] border border-[#34343A] flex-shrink-0">
+                <div className="p-2 rounded-xl bg-[#171316] border border-[#513C46] flex-shrink-0">
                   {getSkillLogo(selectedSkill, 'w-5 h-5')}
                 </div>
                 <div className="min-w-0">
-                  <h3 className="text-base sm:text-lg font-semibold text-[#F1EEEB] truncate">
+                  <h3 className="font-display text-base sm:text-lg font-semibold text-[#F2EAE5] truncate">
                     {selectedSkill}
                   </h3>
-                  <p className="text-xs text-[#C68B96]">
+                  <p className="text-xs text-[#C6A18B]">
                     Applied in {skillApplications[selectedSkill].length}{' '}
                     {skillApplications[selectedSkill].length === 1 ? 'project' : 'projects'}
                   </p>
@@ -441,7 +438,7 @@ export default function SkillsSection() {
               <button
                 type="button"
                 onClick={() => setSelectedSkill(null)}
-                className="p-2 rounded-lg text-[#BDB8BC] hover:text-[#F1EEEB] hover:bg-[#2C2C32] transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                className="p-2 rounded-lg text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#171316] transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                 aria-label="Close Skill Explorer"
                 title="Close (Esc)"
               >
@@ -463,20 +460,20 @@ export default function SkillsSection() {
                 return (
                   <div
                     key={app.projectId || `${app.title}-${index}`}
-                    className="p-4 rounded-xl bg-[#18181B]/70 border border-[#34343A] hover:border-[#C68B96]/70 transition-colors duration-200 space-y-3"
+                    className="p-4 rounded-xl bg-[#171316] border border-[#513C46] hover:border-[#C6A18B] transition-colors duration-200 space-y-3"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div>
-                        <span className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#C68B96]">
+                        <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#C6A18B]">
                           {displayBadge}
                         </span>
-                        <h4 className="text-sm sm:text-base font-semibold text-[#F1EEEB] leading-snug mt-0.5">
+                        <h4 className="font-display text-sm sm:text-base font-semibold text-[#F2EAE5] leading-snug mt-0.5">
                           {displayTitle}
                         </h4>
                       </div>
                     </div>
 
-                    <p className="text-xs sm:text-sm text-[#BDB8BC] leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#BDAFB4] leading-relaxed">
                       {app.explanation}
                     </p>
 
@@ -484,7 +481,7 @@ export default function SkillsSection() {
                       <button
                         type="button"
                         onClick={() => handleNavigateToProject(targetElementId)}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-[#18181B] bg-[#C68B96] hover:bg-[#D9BD96] active:scale-[0.98] transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C68B96]"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold text-[#171316] bg-[#C6A18B] hover:bg-[#F2EAE5] active:scale-[0.98] transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                       >
                         <span>View Project</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />
