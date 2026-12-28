@@ -53,7 +53,7 @@ export default function OpenSourceSection() {
           }}
         >
           <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#C6A18B] block mb-2">
-            04 / Work — Open Source
+            Work — Open Source
           </span>
           <h2 className="font-display text-[32px] sm:text-[38px] font-bold tracking-tight text-[#F2EAE5]">
             Open Source Contributions

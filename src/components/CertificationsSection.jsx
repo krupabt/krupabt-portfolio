@@ -187,7 +187,7 @@ export default function CertificationsSection() {
           }}
         >
           <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#C6A18B] block mb-2">
-            06 / Credentials
+            Credentials
           </span>
           <h2 className="font-display text-[32px] sm:text-[38px] font-bold tracking-tight text-[#F2EAE5]">
             Certifications

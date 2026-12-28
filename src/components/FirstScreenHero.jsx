@@ -52,7 +52,7 @@ export default function FirstScreenHero() {
               transition={{ duration: 0.4, delay: isReducedMotion ? 0 : 0.05, ease: easeEditorial }}
               className="inline-flex items-center gap-2.5 text-xs font-mono uppercase tracking-[0.2em] text-[#C6A18B] mb-3"
             >
-              <span>01 / About Me</span>
+              <span>About</span>
               <span className="text-[#513C46]">—</span>
               <span className="text-[#BDAFB4]">Information Science Engineering</span>
             </motion.div>
