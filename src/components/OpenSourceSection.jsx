@@ -68,7 +68,7 @@ export default function OpenSourceSection() {
             return (
               <div
                 key={item.id}
-                className="p-6 sm:p-8 lg:p-10 rounded-2xl bg-[#3A2932] border border-[#513C46] hover:border-[#C6A18B] card-hover-subtle transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 gap-8 group"
+                className="p-6 sm:p-8 lg:p-10 rounded-2xl bg-[#30232A] border border-[#513C46] hover:border-[#986B79] card-hover-subtle transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 gap-8 group"
                 style={{
                   transition: 'opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1)',
                   opacity: isVisible ? 1 : 0,
@@ -76,7 +76,7 @@ export default function OpenSourceSection() {
                 }}
               >
                 {/* Left Rail: Status & Repository Metadata */}
-                <div className="lg:col-span-4 flex flex-col justify-between space-y-5 lg:border-r lg:border-[#513C46] lg:pr-8">
+                <div className="lg:col-span-4 flex flex-col justify-between space-y-5 p-5 rounded-xl bg-[#241B20] border border-[#513C46]">
                   <div className="space-y-3">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#171316] border border-[#754C59] text-[#F2EAE5] text-xs font-semibold">
                       <span className="w-2 h-2 rounded-full bg-[#C6A18B]" />
@@ -154,7 +154,7 @@ export default function OpenSourceSection() {
                       href={item.prUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold tracking-[0.12em] uppercase text-[#171316] bg-[#C6A18B] hover:bg-[#F2EAE5] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+                      className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold tracking-[0.12em] uppercase text-[#F2EAE5] bg-[#754C59] hover:bg-[#986B79] shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                       aria-label="View Merged Pull Request on GitHub"
                     >
                       <GitMerge className="w-4 h-4" />
@@ -166,7 +166,7 @@ export default function OpenSourceSection() {
                       href={item.repoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold tracking-[0.12em] uppercase text-[#F2EAE5] bg-[#171316] hover:bg-[#302027] border border-[#513C46] hover:border-[#C6A18B] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+                      className="btn-hover-effect group/btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold tracking-[0.12em] uppercase text-[#F2EAE5] bg-[#171316] hover:bg-[#392932] border border-[#513C46] hover:border-[#986B79] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                       aria-label="View Original GitHub Repository"
                     >
                       <GithubIcon className="w-4 h-4 text-[#C6A18B]" />

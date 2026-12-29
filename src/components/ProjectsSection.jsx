@@ -35,11 +35,11 @@ function ProjectDetailModal({ project, onClose }) {
       aria-label={`${project.title} Details`}
     >
       <div
-        className="relative w-full max-w-4xl max-h-[90vh] bg-[#3A2932] text-[#F2EAE5] rounded-2xl border border-[#513C46] shadow-2xl flex flex-col overflow-hidden font-sans"
+        className="relative w-full max-w-4xl max-h-[90vh] bg-[#392932] text-[#F2EAE5] rounded-2xl border border-[#513C46] shadow-2xl flex flex-col overflow-hidden font-sans"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header Bar */}
-        <div className="flex items-center justify-between px-6 sm:px-8 py-5 border-b border-[#513C46] bg-[#302027]">
+        <div className="flex items-center justify-between px-6 sm:px-8 py-5 border-b border-[#513C46] bg-[#241B20]">
           <div className="flex items-center gap-3">
             <span className="text-xs font-mono font-semibold text-[#C6A18B] uppercase tracking-[0.2em] px-3 py-1 rounded-full bg-[#171316] border border-[#513C46]">
               PROJECT {project.number}
@@ -106,7 +106,7 @@ function ProjectDetailModal({ project, onClose }) {
                   href={project.githubUrl || project.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold tracking-[0.12em] uppercase text-[#F2EAE5] bg-[#171316] hover:bg-[#302027] border border-[#513C46] hover:border-[#C6A18B] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold tracking-[0.12em] uppercase text-[#F2EAE5] bg-[#171316] hover:bg-[#392932] border border-[#513C46] hover:border-[#986B79] transition-colors cursor-pointer"
                 >
                   <GithubIcon className="w-4 h-4 text-[#C6A18B]" />
                   <span>GITHUB REPO</span>
@@ -174,7 +174,7 @@ function ProjectCard({ project, onSelectProject, featured = false }) {
   return (
     <div
       id={`project-${project.id}`}
-      className={`scroll-mt-24 group rounded-2xl bg-[#3A2932] border border-[#513C46] hover:border-[#C6A18B] card-hover-subtle transition-all duration-300 overflow-hidden h-full ${
+      className={`scroll-mt-24 group rounded-2xl bg-[#30232A] border border-[#513C46] hover:border-[#986B79] card-hover-subtle transition-all duration-300 overflow-hidden h-full ${
         featured ? 'grid grid-cols-1 lg:grid-cols-12' : 'flex flex-col'
       }`}
     >
@@ -269,7 +269,7 @@ function ProjectCard({ project, onSelectProject, featured = false }) {
               href={project.githubUrl || project.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold tracking-wider uppercase text-[#F2EAE5] bg-[#171316] hover:bg-[#302027] border border-[#513C46] hover:border-[#C6A18B] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold tracking-wider uppercase text-[#F2EAE5] bg-[#171316] hover:bg-[#392932] border border-[#513C46] hover:border-[#986B79] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
               aria-label={`View ${project.title} on GitHub`}
             >
               <GithubIcon className="w-3.5 h-3.5 text-[#C6A18B]" />
@@ -282,7 +282,7 @@ function ProjectCard({ project, onSelectProject, featured = false }) {
               href={project.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase text-[#171316] bg-[#C6A18B] hover:bg-[#F2EAE5] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] group/demo"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase text-[#F2EAE5] bg-[#754C59] hover:bg-[#986B79] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] group/demo"
               aria-label={`Open live demo of ${project.title}`}
             >
               <span>Live Demo</span>
@@ -332,7 +332,7 @@ export default function ProjectsSection() {
     <section
       id="projects"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#302027] text-[#F2EAE5] transition-colors duration-300 border-b border-[#513C46]"
+      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#241B20] text-[#F2EAE5] transition-colors duration-300 border-b border-[#513C46]"
       role="region"
       aria-label="Selected Engineering Work"
     >

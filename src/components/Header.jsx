@@ -162,27 +162,15 @@ export default function Header() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-out font-sans ${
         scrolled
-          ? 'py-3 sm:py-3.5 bg-[#171316]/95 backdrop-blur-md border-b border-[#513C46] shadow-[0_10px_30px_-10px_rgba(0,0,0,0.45)]'
-          : 'py-3.5 sm:py-4 bg-[#171316]/90 backdrop-blur-md border-b border-[#513C46]/70'
+          ? 'py-3 sm:py-3.5 bg-[#171316]/90 backdrop-blur-xl border-b border-[#513C46] shadow-[0_12px_36px_-12px_rgba(0,0,0,0.65)]'
+          : 'py-3.5 sm:py-4 bg-[#171316]/80 backdrop-blur-lg border-b border-[#513C46]/60'
       }`}
       role="banner"
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-end lg:justify-between">
         
-        {/* Left: Krupa B T Personal Identity (No Logo) */}
-        <a
-          href="#home"
-          onClick={(e) => scrollToSection(e, 'home')}
-          className="group flex items-center tracking-tight transition-all duration-200 hover:-translate-y-0.5 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B] rounded-lg py-1 pr-2 flex-shrink-0"
-          aria-label="Krupa B T Portfolio Home"
-        >
-          <span className="font-display text-base sm:text-[18px] font-bold tracking-[-0.02em] text-[#F2EAE5] group-hover:text-[#C6A18B] transition-colors duration-200">
-            Krupa B T
-          </span>
-        </a>
-
-        {/* Center/Right: Desktop Navigation */}
-        <div className="hidden lg:flex items-center gap-5 xl:gap-7">
+        {/* Desktop Navigation */}
+        <div className="hidden lg:flex items-center justify-between w-full gap-6">
           <nav className="flex items-center gap-5 xl:gap-6" aria-label="Main Navigation">
             {navItems.map((item) => {
               const isItemActive = item.sectionIds.includes(activeSection);
@@ -232,7 +220,7 @@ export default function Header() {
                       onMouseEnter={() => handleMouseEnter(item.label)}
                       onMouseLeave={handleMouseLeave}
                     >
-                      <div className="bg-[#3A2932] border border-[#513C46] rounded-xl shadow-xl py-1.5 px-1.5 min-w-[165px]">
+                      <div className="bg-[#392932] border border-[#513C46] rounded-xl shadow-xl py-1.5 px-1.5 min-w-[165px]">
                         {item.subItems.map((sub) => {
                           const isSubActive = activeSection === sub.targetId;
                           return (
@@ -242,8 +230,8 @@ export default function Header() {
                               onClick={(e) => scrollToSection(e, sub.targetId)}
                               className={`block px-3.5 py-2 text-[13px] rounded-lg transition-colors duration-150 ${
                                 isSubActive
-                                  ? 'text-[#171316] font-semibold bg-[#C6A18B]'
-                                  : 'text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#302027]'
+                                  ? 'text-[#F2EAE5] font-semibold bg-[#754C59]'
+                                  : 'text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#30232A]'
                               }`}
                             >
                               {sub.label}
@@ -258,15 +246,13 @@ export default function Header() {
             })}
           </nav>
 
-          <div className="w-[1px] h-4 bg-[#513C46]" />
-
           {/* Social Icons */}
           <div className="flex items-center gap-1">
             <a
               href={personalInfo.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#3A2932] border border-transparent hover:border-[#513C46] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+              className="btn-hover-effect text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#30232A] border border-transparent hover:border-[#513C46] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
               title="GitHub Profile"
               aria-label="GitHub Profile"
             >
@@ -276,7 +262,7 @@ export default function Header() {
               href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#3A2932] border border-transparent hover:border-[#513C46] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+              className="btn-hover-effect text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#30232A] border border-transparent hover:border-[#513C46] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
               title="LinkedIn Profile"
               aria-label="LinkedIn Profile"
             >
@@ -286,7 +272,7 @@ export default function Header() {
               href={personalInfo.leetcode}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-hover-effect text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#3A2932] border border-transparent hover:border-[#513C46] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+              className="btn-hover-effect text-[#BDAFB4] hover:text-[#F2EAE5] hover:bg-[#30232A] border border-transparent hover:border-[#513C46] p-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
               title="LeetCode Profile"
               aria-label="LeetCode Profile"
             >
@@ -299,7 +285,7 @@ export default function Header() {
         <div className="lg:hidden flex items-center gap-2">
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="btn-hover-effect p-2.5 rounded-xl text-[#F2EAE5] hover:text-[#C6A18B] hover:bg-[#3A2932] border border-transparent hover:border-[#513C46] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+            className="btn-hover-effect p-2.5 rounded-xl text-[#F2EAE5] hover:text-[#C6A18B] hover:bg-[#30232A] border border-transparent hover:border-[#513C46] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
             aria-label="Toggle Navigation Menu"
             aria-expanded={mobileMenuOpen}
           >

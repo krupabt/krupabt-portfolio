@@ -10,7 +10,7 @@ export const personalInfo = {
   location: "Bengaluru, India",
   supportingStatement: "Building practical AI and software solutions while continuously improving my DSA and development skills.",
   aboutStatement: "I like turning ideas into things that actually work.",
-  email: "krupabt83@gmail.com",
+  email: "krupabt838@gmail.com",
   github: "https://github.com/krupabt",
   linkedin: "https://linkedin.com/in/krupa-b-t-26a153331",
   leetcode: "https://leetcode.com/u/Krupa_B_T/",

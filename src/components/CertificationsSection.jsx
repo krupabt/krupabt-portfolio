@@ -55,10 +55,10 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
       aria-label={`${cert.title} Certificate Preview`}
     >
       <div
-        className="relative w-full max-w-5xl max-h-[92vh] bg-[#3A2932] rounded-2xl border border-[#513C46] shadow-2xl overflow-hidden flex flex-col font-sans"
+        className="relative w-full max-w-5xl max-h-[92vh] bg-[#392932] rounded-2xl border border-[#513C46] shadow-2xl overflow-hidden flex flex-col font-sans"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex flex-wrap items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b border-[#513C46] bg-[#302027]">
+        <div className="flex flex-wrap items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b border-[#513C46] bg-[#241B20]">
           <div className="min-w-0 flex-1">
             <h3 className="font-display text-sm sm:text-base font-bold text-[#F2EAE5] truncate">
               {cert.title}
@@ -71,7 +71,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setIsZoomed(!isZoomed)}
-              className="p-2 rounded-xl text-[#BDAFB4] hover:text-[#F2EAE5] bg-[#3A2932] border border-[#513C46] transition-colors cursor-pointer"
+              className="p-2 rounded-xl text-[#BDAFB4] hover:text-[#F2EAE5] bg-[#30232A] hover:bg-[#392932] border border-[#513C46] transition-colors cursor-pointer"
               aria-label={isZoomed ? 'Zoom Out' : 'Zoom In'}
               title={isZoomed ? 'Zoom Out' : 'Zoom In'}
             >
@@ -82,7 +82,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
               <>
                 <button
                   onClick={() => onNavigate(-1)}
-                  className="p-2 rounded-xl text-[#BDAFB4] hover:text-[#F2EAE5] bg-[#3A2932] border border-[#513C46] transition-colors cursor-pointer"
+                  className="p-2 rounded-xl text-[#BDAFB4] hover:text-[#F2EAE5] bg-[#30232A] hover:bg-[#392932] border border-[#513C46] transition-colors cursor-pointer"
                   aria-label="Previous Certificate"
                   title="Previous (Left Arrow)"
                 >
@@ -90,7 +90,7 @@ function CertificateLightbox({ cert, certList, onClose, onNavigate }) {
                 </button>
                 <button
                   onClick={() => onNavigate(1)}
-                  className="p-2 rounded-xl text-[#BDAFB4] hover:text-[#F2EAE5] bg-[#3A2932] border border-[#513C46] transition-colors cursor-pointer"
+                  className="p-2 rounded-xl text-[#BDAFB4] hover:text-[#F2EAE5] bg-[#30232A] hover:bg-[#392932] border border-[#513C46] transition-colors cursor-pointer"
                   aria-label="Next Certificate"
                   title="Next (Right Arrow)"
                 >
@@ -203,7 +203,7 @@ export default function CertificationsSection() {
             return (
               <div
                 key={cert.title}
-                className="p-6 sm:p-7 rounded-2xl bg-[#3A2932] border border-[#513C46] hover:border-[#C6A18B]/75 card-hover-subtle transition-all duration-250 flex flex-col justify-between group"
+                className="p-6 sm:p-7 rounded-2xl bg-[#30232A] border border-[#513C46] hover:border-[#986B79] card-hover-subtle transition-all duration-250 flex flex-col justify-between group"
                 style={{
                   transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1)',
                   transitionDelay: `${staggerDelay}ms`,
@@ -287,7 +287,7 @@ export default function CertificationsSection() {
           <div className="mt-12 text-center">
             <button
               onClick={() => setShowAll((prev) => !prev)}
-              className="btn-hover-effect inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-xs font-semibold tracking-[0.14em] uppercase text-[#F2EAE5] bg-[#3A2932] hover:bg-[#754C59] border border-[#513C46] hover:border-[#C6A18B] shadow-sm transition-all duration-200 active:scale-[0.98] cursor-pointer"
+              className="btn-hover-effect inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-xs font-semibold tracking-[0.14em] uppercase text-[#F2EAE5] bg-[#754C59] hover:bg-[#986B79] border border-[#513C46] hover:border-[#C6A18B] shadow-sm transition-all duration-200 active:scale-[0.98] cursor-pointer"
               aria-expanded={showAll}
             >
               <span>{showAll ? 'Show Fewer Certifications' : `View All Certifications (${certificationsData.length})`}</span>

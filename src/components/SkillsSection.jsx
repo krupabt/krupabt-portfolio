@@ -299,7 +299,7 @@ export default function SkillsSection() {
     <section
       id="skills"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#302027] text-[#F2EAE5] overflow-hidden transition-colors duration-300 border-b border-[#513C46]"
+      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#241B20] text-[#F2EAE5] overflow-hidden transition-colors duration-300 border-b border-[#513C46]"
       role="region"
       aria-label="Technical Skills"
     >
@@ -335,7 +335,7 @@ export default function SkillsSection() {
             return (
               <div
                 key={group.category}
-                className="p-6 rounded-2xl bg-[#3A2932] border border-[#513C46] hover:border-[#C6A18B] card-hover-subtle transition-all duration-300 flex flex-col justify-between group"
+                className="p-6 rounded-2xl bg-[#30232A] border border-[#513C46] hover:border-[#986B79] card-hover-subtle transition-all duration-300 flex flex-col justify-between group"
                 style={{
                   transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1)',
                   transitionDelay: `${staggerDelay}ms`,
@@ -347,16 +347,13 @@ export default function SkillsSection() {
                   {/* Category Title & Badge */}
                   <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#513C46]">
                     <div className="flex items-center gap-3">
-                      <div className="p-2 rounded-lg bg-[#171316] border border-[#513C46]">
+                      <div className="p-2.5 rounded-xl bg-[#392932] border border-[#513C46]">
                         {getCategoryIcon(group.category)}
                       </div>
                       <h3 className="font-display text-sm font-semibold text-[#F2EAE5] uppercase tracking-[0.12em]">
                         {group.category}
                       </h3>
                     </div>
-                    <span className="text-[11px] font-mono text-[#BDAFB4] px-2.5 py-0.5 rounded-full bg-[#171316] border border-[#513C46]">
-                      0{idx + 1} · {group.skills.length}
-                    </span>
                   </div>
 
                   {/* Skills Chips */}
@@ -372,7 +369,7 @@ export default function SkillsSection() {
                             key={skill}
                             type="button"
                             onClick={() => setSelectedSkill(skill)}
-                            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#171316] hover:bg-[#302027] border border-[#513C46] hover:border-[#C6A18B] text-xs text-[#F2EAE5] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer group/pill focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+                            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#171316] hover:bg-[#392932] border border-[#513C46] hover:border-[#986B79] text-xs text-[#F2EAE5] font-medium pill-hover-effect transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer group/pill focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                             aria-label={`Explore projects using ${skill}`}
                           >
                             {logo}
@@ -415,11 +412,11 @@ export default function SkillsSection() {
           aria-label={`${selectedSkill} Project Applications`}
         >
           <div
-            className="relative w-full max-w-lg max-h-[85vh] flex flex-col rounded-2xl bg-[#3A2932] border border-[#513C46] text-[#F2EAE5] shadow-2xl overflow-hidden font-sans transition-all duration-200"
+            className="relative w-full max-w-lg max-h-[85vh] flex flex-col rounded-2xl bg-[#392932] border border-[#513C46] text-[#F2EAE5] shadow-2xl overflow-hidden font-sans transition-all duration-200"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Popup Header */}
-            <div className="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-[#513C46] bg-[#302027]">
+            <div className="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-[#513C46] bg-[#241B20]">
               <div className="flex items-center gap-3 min-w-0">
                 <div className="p-2 rounded-xl bg-[#171316] border border-[#513C46] flex-shrink-0">
                   {getSkillLogo(selectedSkill, 'w-5 h-5')}

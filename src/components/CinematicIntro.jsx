@@ -81,43 +81,144 @@ export default function CinematicIntro({ onStartEnter }) {
           : { opacity: 0, y: -24, transition: { duration: 0.35, ease: easeEditorial } }
       }
       transition={{ duration: 0.4, ease: easeEditorial }}
-      className="relative min-h-screen w-full flex flex-col justify-between bg-[#171316] text-[#F2EAE5] select-none overflow-hidden"
+      className="relative min-h-screen w-full flex flex-col justify-between bg-[#1D1018] text-[#F2EAE5] select-none overflow-hidden"
       role="region"
       aria-label="Welcome to Krupa B T's Portfolio"
     >
-      {/* Subtle Cursor-Responsive Ambient Light & Architectural Grid */}
-      <div
-        className="pointer-events-none absolute inset-0 transition-opacity duration-700"
-        style={{
-          background: `radial-gradient(640px circle at ${lightPos.x}% ${lightPos.y}%, rgba(117, 76, 89, 0.16), rgba(48, 32, 39, 0.08) 42%, transparent 72%)`,
-        }}
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.035]"
-        style={{
-          backgroundImage:
-            'linear-gradient(to right, #C6A18B 1px, transparent 1px), linear-gradient(to bottom, #C6A18B 1px, transparent 1px)',
-          backgroundSize: '80px 80px',
-        }}
-        aria-hidden="true"
-      />
+      {/* Burgundy Silk Atmosphere Background */}
+      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        {/* Deep Plum, Wine & Burgundy Base Gradient */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(135deg, #171316 0%, #241B20 34%, #392932 68%, #171316 100%)',
+          }}
+        />
 
-      {/* Abstract Geometric Hairline Motion */}
-      {!isReducedMotion && (
+        {/* Slow Flowing Burgundy & Muted Wine Silk Gradient Layers */}
         <motion.div
-          animate={{ rotate: 360 }}
-          transition={{ duration: 90, repeat: Infinity, ease: 'linear' }}
-          className="pointer-events-none absolute -top-44 -right-44 w-[540px] h-[540px] rounded-full border border-[#513C46]/35"
-          aria-hidden="true"
+          animate={
+            isReducedMotion
+              ? undefined
+              : {
+                  x: ['-2%', '2%', '-2%'],
+                  y: ['-1.5%', '1.5%', '-1.5%'],
+                  scale: [1, 1.04, 1],
+                }
+          }
+          transition={{ duration: 28, repeat: Infinity, ease: 'easeInOut' }}
+          className="absolute -inset-[12%]"
+          style={{
+            background:
+              'radial-gradient(64% 54% at 78% 26%, rgba(117, 76, 89, 0.44) 0%, rgba(57, 41, 50, 0.46) 44%, rgba(23, 19, 22, 0) 78%), radial-gradient(58% 48% at 18% 82%, rgba(152, 107, 121, 0.24) 0%, rgba(48, 35, 42, 0.38) 50%, rgba(23, 19, 22, 0) 80%)',
+          }}
+        />
+
+        <motion.div
+          animate={
+            isReducedMotion
+              ? undefined
+              : {
+                  x: ['2%', '-2%', '2%'],
+                  y: ['1.5%', '-1.5%', '1.5%'],
+                }
+          }
+          transition={{ duration: 34, repeat: Infinity, ease: 'easeInOut' }}
+          className="absolute -inset-[10%]"
+          style={{
+            background:
+              'linear-gradient(126deg, rgba(23, 19, 22, 0.88) 8%, rgba(48, 35, 42, 0.62) 38%, rgba(117, 76, 89, 0.26) 62%, rgba(23, 19, 22, 0.92) 92%)',
+          }}
+        />
+
+        {/* Smooth Silk-Like Curves & Flowing Abstract Drapery */}
+        <motion.svg
+          viewBox="0 0 1440 900"
+          preserveAspectRatio="xMidYMid slice"
+          animate={
+            isReducedMotion
+              ? undefined
+              : {
+                  y: [0, -14, 0],
+                  scale: [1.02, 1.05, 1.02],
+                }
+          }
+          transition={{ duration: 26, repeat: Infinity, ease: 'easeInOut' }}
+          className="absolute inset-0 w-full h-full opacity-90"
         >
-          <div className="absolute inset-10 rounded-full border border-dashed border-[#C6A18B]/15" />
-        </motion.div>
-      )}
-      <div
-        className="pointer-events-none absolute -bottom-36 -left-24 w-[420px] h-[420px] rounded-full bg-[#302027]/50 blur-3xl"
-        aria-hidden="true"
-      />
+          <defs>
+            <linearGradient id="silkFoldPrimary" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#241B20" stopOpacity="0" />
+              <stop offset="42%" stopColor="#754C59" stopOpacity="0.24" />
+              <stop offset="68%" stopColor="#C6A18B" stopOpacity="0.1" />
+              <stop offset="100%" stopColor="#171316" stopOpacity="0" />
+            </linearGradient>
+            <linearGradient id="silkFoldSecondary" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="#171316" stopOpacity="0" />
+              <stop offset="45%" stopColor="#513C46" stopOpacity="0.28" />
+              <stop offset="72%" stopColor="#986B79" stopOpacity="0.16" />
+              <stop offset="100%" stopColor="#171316" stopOpacity="0" />
+            </linearGradient>
+            <linearGradient id="roseGoldCrest" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stopColor="#C6A18B" stopOpacity="0" />
+              <stop offset="35%" stopColor="#C6A18B" stopOpacity="0.2" />
+              <stop offset="65%" stopColor="#F2EAE5" stopOpacity="0.1" />
+              <stop offset="100%" stopColor="#C6A18B" stopOpacity="0" />
+            </linearGradient>
+          </defs>
+
+          <path
+            d="M-120,680 C220,520 520,760 880,540 C1160,368 1340,420 1560,260 L1560,960 L-120,960 Z"
+            fill="url(#silkFoldPrimary)"
+          />
+          <path
+            d="M-140,290 C240,440 540,180 920,340 C1200,458 1360,280 1580,190 L1580,0 L-140,0 Z"
+            fill="url(#silkFoldSecondary)"
+          />
+          <path
+            d="M-80,620 C260,460 560,700 910,490 C1180,328 1360,380 1540,220"
+            fill="none"
+            stroke="url(#roseGoldCrest)"
+            strokeWidth="1.5"
+          />
+          <path
+            d="M-60,330 C280,470 590,220 960,370 C1210,470 1380,310 1540,240"
+            fill="none"
+            stroke="url(#roseGoldCrest)"
+            strokeWidth="1"
+            opacity="0.7"
+          />
+        </motion.svg>
+
+        {/* Subtle Cursor-Responsive Rose Gold & Muted Wine Highlight */}
+        <div
+          className="absolute inset-0 transition-opacity duration-700"
+          style={{
+            background: `radial-gradient(620px circle at ${lightPos.x}% ${lightPos.y}%, rgba(198, 161, 139, 0.12), rgba(117, 76, 89, 0.16) 40%, transparent 72%)`,
+          }}
+        />
+
+        {/* Refined Editorial Grain Texture */}
+        <div
+          className="absolute inset-0 opacity-[0.045] mix-blend-soft-light"
+          style={{
+            backgroundImage:
+              "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E\")",
+            backgroundRepeat: 'repeat',
+            backgroundSize: '180px 180px',
+          }}
+        />
+
+        {/* Soft Corner Vignette for Contrast & Readability */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(90% 85% at 50% 50%, transparent 45%, rgba(23, 19, 22, 0.6) 100%)',
+          }}
+        />
+      </div>
 
       {/* Top Editorial Bar */}
       <header className="relative z-10 w-full border-b border-[#513C46]/70">

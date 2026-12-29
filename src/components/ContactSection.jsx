@@ -45,8 +45,12 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10 font-sans">
         
         {/* Editorial Closing Band */}
-        <div className="p-8 sm:p-10 lg:p-12 rounded-3xl bg-[#302027] border border-[#513C46] mb-12">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+        <div className="relative overflow-hidden p-8 sm:p-10 lg:p-12 rounded-3xl bg-[#241B20] border border-[#513C46] shadow-2xl shadow-black/35 mb-12">
+          <div
+            className="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-[#754C59]/15 blur-3xl"
+            aria-hidden="true"
+          />
+          <div className="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
             <div className="space-y-4 max-w-2xl">
               <span
                 className="text-xs font-mono uppercase tracking-[0.2em] text-[#C6A18B] block"
@@ -97,7 +101,7 @@ export default function ContactSection() {
             >
               <a
                 href={`mailto:${personalInfo.email}`}
-                className="btn-hover-effect group inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-semibold text-[14px] text-[#F2EAE5] bg-[#754C59] hover:bg-[#C6A18B] hover:text-[#171316] shadow-md transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+                className="btn-hover-effect group inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-semibold text-[14px] text-[#F2EAE5] bg-[#754C59] hover:bg-[#986B79] shadow-md transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                 aria-label="Send an email"
               >
                 <Mail className="w-4 h-4 text-inherit transition-transform duration-200 group-hover:scale-105" />
@@ -109,7 +113,7 @@ export default function ContactSection() {
                 href={personalInfo.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-hover-effect group inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-medium text-[14px] text-[#F2EAE5] bg-[#3A2932] hover:bg-[#754C59]/40 border border-[#513C46] hover:border-[#C6A18B] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+                className="btn-hover-effect group inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-medium text-[14px] text-[#F2EAE5] bg-[#30232A] hover:bg-[#392932] border border-[#513C46] hover:border-[#986B79] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                 aria-label="LinkedIn Profile"
               >
                 <LinkedinIcon className="w-4 h-4 text-[#C6A18B] transition-colors duration-200 group-hover:text-[#F2EAE5]" />
@@ -121,7 +125,7 @@ export default function ContactSection() {
                 href={personalInfo.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-hover-effect group inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-medium text-[14px] text-[#F2EAE5] bg-[#3A2932] hover:bg-[#754C59]/40 border border-[#513C46] hover:border-[#C6A18B] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+                className="btn-hover-effect group inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-medium text-[14px] text-[#F2EAE5] bg-[#30232A] hover:bg-[#392932] border border-[#513C46] hover:border-[#986B79] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                 aria-label="GitHub Profile"
               >
                 <GithubIcon className="w-4 h-4 text-[#C6A18B] transition-colors duration-200 group-hover:text-[#F2EAE5]" />
@@ -133,7 +137,7 @@ export default function ContactSection() {
                 href={personalInfo.leetcode}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-hover-effect group inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-medium text-[14px] text-[#F2EAE5] bg-[#3A2932] hover:bg-[#754C59]/40 border border-[#513C46] hover:border-[#C6A18B] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
+                className="btn-hover-effect group inline-flex items-center gap-2.5 px-5 py-3 rounded-full font-medium text-[14px] text-[#F2EAE5] bg-[#30232A] hover:bg-[#392932] border border-[#513C46] hover:border-[#986B79] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A18B]"
                 aria-label="LeetCode Profile"
               >
                 <LeetcodeIcon className="w-4 h-4 text-[#C6A18B] transition-colors duration-200 group-hover:text-[#F2EAE5]" />

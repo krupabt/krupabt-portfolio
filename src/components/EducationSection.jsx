@@ -28,7 +28,7 @@ export default function EducationSection() {
     <section
       id="education"
       ref={sectionRef}
-      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#302027] text-[#F2EAE5] overflow-hidden transition-colors duration-300 border-b border-[#513C46]"
+      className="relative scroll-mt-20 sm:scroll-mt-24 py-16 sm:py-20 lg:py-24 bg-[#241B20] text-[#F2EAE5] overflow-hidden transition-colors duration-300 border-b border-[#513C46]"
       role="region"
       aria-label="Academic Education"
     >
@@ -59,7 +59,7 @@ export default function EducationSection() {
             return (
               <div
                 key={idx}
-                className="p-6 sm:p-8 rounded-2xl bg-[#3A2932] border border-[#513C46] hover:border-[#C6A18B]/75 card-hover-subtle transition-all duration-300 flex flex-col justify-between space-y-5"
+                className="relative overflow-hidden p-6 sm:p-8 rounded-2xl bg-[#30232A] border border-[#513C46] hover:border-[#986B79] card-hover-subtle transition-all duration-300 flex flex-col justify-between space-y-5 shadow-lg shadow-black/20"
                 style={{
                   transition: 'opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1)',
                   transitionDelay: `${staggerDelay}ms`,
@@ -73,7 +73,7 @@ export default function EducationSection() {
                       {edu.period}
                     </span>
                     {edu.score && (
-                      <span className="px-3.5 py-1 rounded-full bg-[#171316] border border-[#C6A18B]/40 text-[#C6A18B] text-xs font-semibold whitespace-nowrap">
+                      <span className="px-3.5 py-1 rounded-full bg-[#392932] border border-[#C6A18B]/40 text-[#C6A18B] text-xs font-semibold whitespace-nowrap">
                         {edu.score}
                       </span>
                     )}
