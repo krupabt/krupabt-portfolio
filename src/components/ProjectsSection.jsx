@@ -61,13 +61,25 @@ function ProjectDetailModal({ project, onClose }) {
 
         {/* Scrollable Body */}
         <div className="overflow-y-auto p-6 sm:p-8 md:p-10 space-y-8">
-          {primaryImage && (
-            <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-xl overflow-hidden border border-[#513C46] bg-[#171316] shadow-md">
-              <img
-                src={primaryImage}
-                alt={`${project.title} Interface Screenshot`}
-                className="w-full h-full object-cover object-top"
-              />
+          {project.images && project.images.length > 0 && (
+            <div
+              className={`grid gap-4 ${
+                project.images.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'
+              }`}
+            >
+              {project.images.map((imgSrc, imgIdx) => (
+                <div
+                  key={imgSrc}
+                  className="relative w-full aspect-[16/10] rounded-xl overflow-hidden border border-[#513C46] bg-[#171316] shadow-md"
+                >
+                  <img
+                    src={imgSrc}
+                    alt={`${project.title} Screenshot ${imgIdx + 1}`}
+                    className="w-full h-full object-cover object-top"
+                    loading="lazy"
+                  />
+                </div>
+              ))}
             </div>
           )}
 
