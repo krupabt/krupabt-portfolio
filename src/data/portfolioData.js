@@ -177,8 +177,8 @@ export const projectsData = [
     demoUrl: "",
     demoVideo: "",
     images: [
-      "/projects/deepfake/home.png",
-      "/projects/deepfake/result.png"
+      "/projects/deepfake/home.jpg",
+      "/projects/deepfake/result.jpg"
     ],
     schematicType: "neural-frames"
   },
